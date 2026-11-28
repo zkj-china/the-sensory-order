@@ -251,3 +251,17 @@
 由于事件的特定秩序（现象秩序），仅仅在某种有机体对事件的反应中显现，而不是在这些事件彼此的关系中显现，很自然，我们要在有机体的结构特征中寻找这种秩序的解释。我们最终会发现，解释蕴含于如下事实：这些有机体能在其自身中再生或再现（reproduce）它所在环境的事件关系（或是“为它们建立模型”）。
 </details>
 <br><br>
+
+1.21. The fact that the problem of psychology is the converse of the problem of the physical sciences means that while for the latter the facts of the phenomenal world are the data and the order of the physical world the *quaesitum*, psychology must take the physical world as represented by modern physics as given and try to reconstruct the process by which the organism classifies the physical events in the manner which is familiar to us as the order of sensory qualities. In other words: psychology must start from stimuli defined in physical terms and proceed to show why and how the senses classify similar physical stimuli sometimes as alike and sometimes as different, and why different physical stimuli will sometimes appear as similar and sometimes as different.<sup>[11]</sup>
+<br>
+
+[11] Cf., E. G. Boring, 1942, p. 120: 'Nowadays we consider first the dimensions of the stimulus, and then seek to discover what phenomenal consequences they yield. We used to inquire about the physical causes of hue: now we ask about the effects of monochromatic light.'
+<br>
+
+<details>
+<summary></summary>
+心理学的问题是物理学问题的逆问题，这意味着，物理学把现象世界的事实作为其材料（data），把物理世界的秩序作为其目标（quaesitum）。心理学则正好相反，它把现代物理学所提供的物理世界视为给定材料，力图重建有机体所熟知的、以感觉质的秩序对物理事件作出分类的过程。换言之，心理学必须从物理学定义的刺激出发，表明感觉为什么和怎样把相似的物理刺激分类为相似或不同的，以及为什么和怎样把不同的物理刺激分类为相似或不同的。<sup>[11]</sup>
+<br><br>
+[11] 参见E. G. Boring，1942年，第120页：“今天人们先考虑某个刺激的一些维度，然后寻求它们导致的现象效应。我们过去曾经探索色彩的物理原因，而现在我们则询问单色光的效果.”
+</details>
+<br><br>
