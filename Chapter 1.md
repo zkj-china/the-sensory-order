@@ -141,3 +141,113 @@
 [6] 为了防止混淆，或许应该指出，逻辑实证主义者所说的物理语言指的是现象的而不是物理的秩序。
 </details>
 <br><br>
+
+1.11. It is important not to identify the distinction between the phenomenal and the physical order with the distinction between either of these and what in ordinary language is described as the 'real' world. The contrast with which we are concerned is not between 'appearance' and 'reality' but between the differences of events in their effects upon each other and the differences in their effects on us. It is indeed doubtful whether on the plane on which we must examine these problems the term 'real' still has any clear meaning.<sup>[7]</sup> For the purposes of our discussion, at any rate, we shall not be interested in what a thing 'is' or 'really is' (whatever that may mean), but solely in how a particular object or event differs from other objects or events belonging to the same order or universe of discourse. It seems that a question like 'what is x?' has meaning only within a given order, and that within this limit it must always refer to the relation of one particular event to other events belonging to the same order. We shall see that the mental and the physical world are in this sense two different orders in which the same elements can be arranged; though ultimately we shall recognize the mental order as part of the physical order, a part, however, whose *precise* position in that larger order we shall never be able to determine.
+<br>
+
+[7] These doubts have not been dispelled by the careful distinction of various kinds and degrees of 'reality' (*Wirklichkeit*) by W. Metzger, 1941, Chapter 2.
+<br>
+
+<details>
+<summary></summary>
+重要的是，不要将“现象秩序”和“物理秩序”的差别，当作是其中任何一个秩序与日常语言中“真实”世界的差别。我们所关心的，不是“表象（appearance）”和“真实（reality）”的差异，而是事件相互作用的效果差异及事件作用于人的效果差异。的确，在我们所考察的层面上，“真实”这个词还是否有清晰的意义，是值得怀疑的<sup>[7]</sup>。无论如何，出于本研究的目的，我们并不对一件事“是”什么或“真的是”什么这样的问题（不管它们意味着什么）感兴趣，而仅对一个特定对象或事件是怎样区别于同一秩序或语境下其他对象或事件的问题感兴趣。例如，“什么是X？”这样的问题，似乎只在一个给定的秩序内才有意义，并且在此限度内，它必须总是指同一秩序中一个特定事件和其他事件的关系。我们会看到，在此意义上心理世界和物理世界是两种不同的秩序，同样一些元素可以按不同的方式被安置在这两种秩序中。虽然，我们最终要承认心理秩序是物理秩序的一部分，但它是一个特殊的部分——心理世界在更大的物理秩序中的精确位置，永远不能确定。
+<br><br>
+[7] 这些疑间还没有被W. Metzger（1941年）第二章所做的、对不同种类和程度的“真实（wirklichkeit）”的仔细区分所消除。
+</details>
+<br><br>
+
+1.12. Historically the concept of the 'real' has been formed in contradistinction to mere 'illusions' based on sense deceptions or on other experiences of purely mental origin. There is, however, no fundamental difference between such corrections of one sense experience by others, as we employ, e.g., to discover an optical illusion, and the procedure employed by the physical sciences when they ascertain that two objects which may to all our senses appear to be alike do not behave in the same way in relation to others. To accept this latter test as the criterion of 'reality' would force us to regard the various constructs of physics as more 'real' than the things we can touch and see, or even to reserve the term 'reality' to something which by definition we can never fully know. Such a use of the term 'real' would clearly pervert its original meaning and the conclusion to be drawn from this is probably that it should be altogether avoided in scientific discussion.<sup>[8]</sup>
+<br>
+
+[8] On the gradual evolution of the scientific world picture from the efforts of the child, and on the use of the term 'real', see M. Planck, 1949 (1941), especially pp. 90 and 95–105.
+<br>
+
+<details>
+<summary></summary>
+从历史上看，“真实”这个概念，是在同错觉（sense deception）或其他纯粹心理缘由所导致的“幻觉”的对比中形成的。但是，借助一种感觉经验来纠正另一种感觉经验的做法（就如在揭穿某种视觉幻觉时所做的那样），与物理科学的做法之间并无根本区别。两个物理对象如果对我们所有的感官都相似，但是相对于其他物理对象的关系却又不同，物理学便使用相同的程序对这两个对象加以区分。如果说物理学的检验才是“真实”的标准，无异于说，物理学的各种概念比人们所触摸的或所看见的东西更加“真实”，甚至，“真实性”这个术语只能留给我们从定义上永远不能了解的某种东西——这显然和“真实”术语原本的意义相违背。由此得出的结论可能是，该术语在科学讨论中应当完全避免使用。<sup>[8]</sup>
+<br><br>
+[8] 关于从儿童努力开始的科学的世界图像的逐渐演变，以及关于“真实”这个术语的使用，见M. Planck，1949年（1941年），尤其第90页和第95页至第105页。
+</details>
+<br><br>
+
+1.13. The relation between the physical and the phenomenal order raises two distinct but related problems. The first of these problems presents the task of the physical sciences while the second creates the central problem of theoretical psychology. The task of the physical sciences is to replace that classification of events which our senses perform but which proves inadequate to describe the regularities in these events, by a classification which will put us in a better position to do so. The task of theoretical psychology is the converse one of explaining why these events, which on the basis of their relations to each other can be arranged in a certain (physical) order, manifest a different order in their effect on our senses.
+<br>
+
+<details>
+<summary></summary>
+物理秩序和现象秩序之间的关系，向我们提出两个不同但相关的问题。其中，第一个同题给出了物理科学的任务，而第二个问题给出了理论心理学的任务。物理科学的任务，是用一种更好的事件分类来替代感觉所执行的事件分类，因为后者被证明不足以描述这些事件的规律性。而理论心理学的任务恰好反过来，它要解释：为什么这些事件按照彼此关系而安排为一定（物理）秩序，却在人的感觉中展现为另一套秩序。
+</details>
+<br><br>
+
+1.14. The problems of the physical sciences arise thus from the fact that objects which appear alike to us do not always prove to behave in the same way towards other objects; or that objects which phenomenally resemble each other need not be physically similar to each other, and that sometimes objects which appear to us to be altogether different may prove to be physically very similar.
+<br>
+
+<details>
+<summary></summary>
+因此，物理学的问题产生于如下事实：我们感觉相似的对象，并不以相同的方式作用于其他对象，亦即现象上类似的事件，在物理上不一定是相似的；反之，对人来说完全不同的对象，在物理上却可能非常相似。
+</details>
+<br><br>
+
+1.15. It is this fact which has made it necessary, in order to build up a science capable of predicting events, to replace the classification of objects or events which our senses effect by a new classification which corresponds more perfectly to the manner in which those objects or events resemble or differ from each other in the effects which they have upon each other. But this progressive substitution of a purely relational for a qualitative or sensory order of events provides the answer to only one part of the problem which is raised by the existence of the two orders. Even if we had fully answered this problem we should still not know why the different physical objects appear to us as they do.
+<br>
+
+<details>
+<summary></summary>
+上述事实使得有必要用一个新的事件分类方式代替基于感觉效果的分类，以便建立一种能够预测事件的科学。这个新的分类方式，可以更加符合物理对象或事件相互作用所产生的效果的异同。但是，这种用纯粹事件相互关系的秩序（物理秩序），逐步替代事件的感觉质或感觉秩序，只能回答由于两种秩序的存在而引起的问题之一。即使完全回答了这个问题，我们还是不知道，为什么这些物理对象是（如其所是的）那样呈现在我们面前。
+</details>
+<br><br>
+
+1.16. It is because the physical sciences have shown that the objects of the external world do not regularly differ in their effects upon each other in the same way in which they differ in their effects upon our senses that the question why they appear to us as they do becomes a legitimate problem and indeed the central problem of theoretical psychology. In so far as the similarities or differences of the phenomena as perceived by us do not correspond with the similarities or differences which the perceived events manifest in their relations to each other, we are not entitled to assume that the world appears to us as it does because it is like that; the question why it appears to us as it does becomes a genuine problem.<sup>[9]</sup>
+<br>
+
+[9] Cf., K. Koffka, 1934, pp. 75ff.
+<br>
+
+<details>
+<summary></summary>
+由于物理科学已经表明，外部世界的对象可以通过相互作用所产生不同的效果而得到区分，同时这些对象也作用于我们的感官而产生效果差异，但是，这两类作用的方式往往不同，所以，我们可以合理地问：为什么外部世界以这种方式呈现给我们？实际上，该问题是理论心理学的中心问题。我们所感知的现象异同，并不对应于事件在彼此关系中所表现出来的异同，因此，我们不能说，世界对我们呈现出这样的面貌是因为它本来就是这样的。从而，“世界为何这样呈现给我们？”成为一个真正的问题。<sup>[9]</sup>
+<br><br>
+[9] 参见K. Koffka，1934年，第75页以下。
+</details>
+<br><br>
+
+1.17. It is, perhaps, still true that psychologists in general have not yet become fully aware of the fact that, as a result of the development of the physical sciences, the explanation of the qualitative order of the phenomenal world has become the exclusive task of psychology. What psychology has to explain is not something known solely through that special technique known as 'introspection', but something which we experience whenever we learn anything about the external world and through which indeed we know about the external world; and which yet has no place in our scientific picture of the external world and is in no way explained by the sciences dealing with the external world: qualities. Whenever we study qualitative differences between experiences we are studying mental and not physical events, and much that we believe to know about the external world is, in fact, knowledge about ourselves.<sup>[10]</sup>
+<br>
+
+[10] Cf., F. A. Hayek, 1942, p. 279.
+<br>
+
+<details>
+<summary></summary>
+或许，心理学家一般还未充分意识到：随着物理科学的发展，解释现象世界的质的秩序（qualitative order）这个任务，责无旁贷地成为心理学任务。心理学要解释的，并不是仅仅借助所谓“内省（introspection）”的特殊方法而得知的某些东西，而是每当我们要了解外部世界所必需体验的，并且我们的确可以由此理解外部世界的那些东西。这些东西就是一些质（qualities），这些质是那些关于外部世界的（物理）科学理论中所没有的，也未被那种（物理）科学所解释。每当我们研究经验的质的差异的时候，我们就是在研究心理事件而非物理事件，而且我们相信，人关于外部世界的很多知识其实是关于他自己的知识。<sup>[10]</sup>
+<br><br>
+[10] 参见F. A. Hayek，1942年，第279页。
+</details>
+<br><br>
+
+1.18. It is thus the existence of an order of sensory qualities and not a reproduction of qualities existing outside the perceiving mind which is the basic problem raised by all mental events. Psychology must concern itself, in other words, with those aspects of what we naïvely regard as the external world which find no place in the account of that world which the physical sciences give us.
+<br>
+
+<details>
+<summary></summary>
+因此，所有心理事件所提出的基本问题是：感觉质并不是对外部世界的性质的复制。换言之，心理学必须关注的是，普通人天真地当作是外部世界的、然而却在物理学关于外部世界的画面中又找不到位置的那些方面。
+</details>
+<br><br>
+
+1.19. This reformulation of the central problem of psychology has thus been made necessary by the fact that the physical sciences, even in their ideal perfect development, give us only a partial explanation of the world as we know it through our senses and must always leave an unexplained residue. After we have learnt to distinguish events in the external world according to the different effects they have upon each other, and irrespective of whether they appear to us as alike or different, the question of what makes them appear alike or different to us still remains to be solved. The empirical establishment of correspondences between certain phenomenal and certain physical constellations of events is no sufficient answer to this question. We want to know the kind of process by which a given physical situation is transformed into a certain phenomenal picture.
+<br>
+
+<details>
+<summary></summary>
+心理学的中心问题的重构变得必要，是因为下面的事实：即使物理科学取得了完全理想的进步，它也只能对我们所感知世界给出部分解释，必定会留下一个没有解释的剩余（residue）。在我们学会按照其相互作用的效果的异同、而不管其呈现给人的异同来区分外部世界的事件（event）后，到底是什么令事件对我们呈现为相似或不同的问题，仍然有待解决。在某些现象事件组和某些物理事件组之间建立起经验的对应关系，并不足以回答这个问题。我们想知道，一个给定的物理情形（situation）是通过何种过程被转换为某种（我们感知到的）现象图画。
+</details>
+<br><br>
+
+1.20. Since the peculiar order of events which we have called the phenomenal order manifests itself only in the responses of certain kinds of organisms to these events, and not in the relation of those events to each other, it is natural to search for an explanation of this order in some feature of the structure of these organisms. We shall eventually find it in the fact that these organisms are able within themselves to reproduce (or 'build models of') some of the relations which exist between the events in their environment.
+<br>
+
+<details>
+<summary></summary>
+由于事件的特定秩序（现象秩序），仅仅在某种有机体对事件的反应中显现，而不是在这些事件彼此的关系中显现，很自然，我们要在有机体的结构特征中寻找这种秩序的解释。我们最终会发现，解释蕴含于如下事实：这些有机体能在其自身中再生或再现（reproduce）它所在环境的事件关系（或是“为它们建立模型”）。
+</details>
+<br><br>
