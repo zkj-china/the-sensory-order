@@ -1,5 +1,4 @@
 # Preface
-<br>
 
 <details>
 <summary></summary>
