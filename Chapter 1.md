@@ -667,8 +667,169 @@
 
 <details>
 <summary></summary>
-这个主张意味着，如果解释了所有各种感觉质是怎样按照其产生的效果而相互区分，我们就解释了所有有待解释的东西；或者说，整个感觉质的秩序能用存在于它们之间的所有关系来加以完全描述 [28]（或者说只包含这些关系，除此之外别无所有）。感觉质的问题就是不同的质是怎样相互区分的问题，此外再没有其他的问题。而感觉质之间的差异唯一地存在于，这些感觉质在激发其他的感觉质、或者在决定行为上效果的差异。
+这个主张意味着，如果解释了所有各种感觉质是怎样按照其产生的效果而相互区分，我们就解释了所有有待解释的东西；或者说，整个感觉质的秩序能用存在于它们之间的所有关系来加以完全描述<sup>[28]</sup>（或者说只包含这些关系，除此之外别无所有）。感觉质的问题就是不同的质是怎样相互区分的问题，此外再没有其他的问题。而感觉质之间的差异唯一地存在于，这些感觉质在激发其他的感觉质、或者在决定行为上效果的差异。
 <br><br>
 [28] 这是对John Locke 所开创的方法的继承发展，T.H.Green 清楚地看到这一点，他说（T.H.Green，1884年），第23页：“如果我们接受他（Locke）所说的话，并从我们视为真实的东西中排除所有由关系构成的质，我们发现什么都没有留下来。除开关系，任何简单观念将无法同别的一些简单观念区分，被它在宇宙中的环境所侵蚀。”又见同上，第31页。
+</details>
+<br><br>
+
+## 5. The Unitary Character of the Sensory Order
+
+<details>
+<summary></summary>
+感觉的秩序的统一性
+</details>
+<br><br>
+
+1.56. The conclusion to which we have been led means that the order of sensory qualities no less than the order of physical events is a relational order—even though to us, whose mind is the totality of the relations constituting that order, it may not appear as such. The difference between the physical order of events and the phenomenal order in which we perceive the same events is thus not that only the former is purely relational, but that the relations existing between corresponding events and groups of events in the two orders will be different.
+<br>
+
+<details>
+<summary></summary>
+前面的结论意味着，感觉质的秩序同物理事件的秩序一样，也是一个关系秩序，尽管对于我们——其心智就是组成感觉秩序的关系总和——感觉的秩序看起来好像并非如此。因此，在事件的物理秩序同人们感知这些事件的现象秩序之间的区别，并不在于前者是纯粹关系的（而后者不是），而在于相应的事件或事件组之间的关系在两种秩序中有所不同。
+</details>
+<br><br>
+
+1.57. The order of the sensory qualities is difficult to describe, not only because we are not explicitly aware of the relations between the different qualities but merely manifest these relations in the discriminations which we perform,<sup>[29]</sup> and because the number and complexity of these relations is probably greater than anything which we could ever explicitly state or exhaustively describe, but also because, as we shall see, it is not a stable but a variable order. Yet we must attempt here to describe at least certain general characteristics of that order, because our problem is whether we can account for at least the kind of properties which it possesses, even if we cannot explain its detailed arrangement.
+<br>
+
+[29] This distinction is probably the same as, or closely related to, that between 'Knowing How' and 'Knowing That' so well brought out by G. Ryle, 1945 and 1949.
+<br>
+
+<details>
+<summary></summary>
+感觉质的秩序很难描述，不仅因为我们无法明显地意识到不同感觉质之间的关系，而只能在我们对感觉质所做的区分中表现这些关系<sup>[29]</sup>，并因为这些关系的数量和复杂性可能超过了我们任何时候可以明确陈述或详尽描述过的任何东西，以及（如我们会看到的）感觉质的秩序并不是稳定不变的关系，而是变动的秩序。然而，在这里，我们必须试图描述至少该秩序的某些一般特征，因为我们的问题在于，我们能否至少解释这种秩序所拥有的特性的种类（即使我们不能够解释该秩序的详细排列）。
+<br><br>
+[29] G. Ryle，（1945，1949年）很好地阐述“关于如何做的知识（Knowing How）”和“关于是什么的知识（Knowing That）”之间的区分，或许与这种区分相同或密切相关。
+</details>
+<br><br>
+
+1.58. One main point about this order is that, in spite of its division into the different modalities, it is still a unitary order, in the sense that any two events belonging to it may in certain definite ways resemble each other or differ from each other. Any colour and any smell, any tone and any temperature, or any tactual sensation such as smoothness or wetness and any experience of shape or rhythm may yet have something in common, or be at least in some sense akin to or in contrast with one another. Experiments have shown that these experienced similarities extend much further than we are usually aware of and that, e.g., even a person who at first thinks such an attempt nonsense, has no difficulty, once he can bring himself to try, to find a tone whose brightness is the same as that of the smell of lilac.<sup>[30]</sup>
+<br>
+
+[30] E. M. von Hornbostel, 1925, p. 290.
+<br>
+
+<details>
+<summary></summary>
+关于这种秩序的一个主要观点是：尽管它划分为很多模块，它仍然是一种统一的秩序，因为隶属于该秩序的任何两个事件，都会以某些确定的方式彼此相似或彼此不同。任何颜色和气味，任何音调和温度，或者任何触觉如光滑、潮湿，或者关于形状或节奏的经验，都会有些东西是共同的，或者至少在某种意义上相互近似或相对。实验显示了这些经验的相似性比我们通常意识到的多得多，例如，即使一个人在刚开始认为这种尝试没有意义，只要他愿意尝试，就可以轻而易举地找出一个音色，其亮度（brightness）同丁香花气味的亮度是一样的<sup>[30]</sup>。
+<br><br>
+[30] E. M. von Hornbostel，1925年，第290页。
+</details>
+<br><br>
+
+1.59. Some qualities, especially those which, like colours or tones, are connected into qualitative continua and which, since Helmholtz, we describe as forming distinct modalities, probably always seem to belong more closely together than others such as, e.g., the sensations of pressure, pain, and temperature, which used to be regarded as belonging to the one sense of touch but do not form one modality in the sense just defined. But when we try to describe the differences between different qualities belonging to the same modality, such as different colours, we find that in order to do so we usually resort to expressions borrowed from other modalities. One colour may be warmer or heavier or louder than another, one tone brighter or rougher or thicker than another. This indicates that, though in some respects one particular colour or one particular tone may be most closely related to other colours or other tones respectively, yet in other respects they may be closer to qualities belonging to different modalities.
+<br>
+
+<details>
+<summary></summary>
+某些质，尤其是像颜色或音调那样的质，连接成一个质的连续体。从Helmholtz开始，人们把这样的质描述为一个不同的模块。这些同一模块的质可能比其他一些质更加紧密地联系在一起。那些其他的质，如压力感、疼痛感、温度感等，曾被认为属于同一触觉，但不形成上述定义的模块。但是，当试图描述同一模块内不同质的区别，比如不同颜色的差别，我们发现，常常要借助于其他模块的表达才能做到。一个颜色可能比另一个颜色“暖”“重”或“高调”，一个音调可能比另一个“亮”“粗”或“厚”。这个事实表明，尽管在某些方面，一个颜色（音调）可能同其他颜色（音调）关系最密切，但在有些方面，它可能同其他模块的质更相近。
+</details>
+<br><br>
+
+1.60. Although within any given modality qualities vary continuously<sup>[31]</sup> they need not vary in a constant direction or dimension. While it is true of tones that if one tone is higher than a second, and a third higher than the first, the third will also be higher than the second, we cannot similarly say that, because orange is yellower than red and green bluer than orange, green is therefore either more yellow or more blue than red. While, with regard to pitch, tones can be arranged in one linear scale, colours do not, in this sense, vary in a single direction.
+<br>
+
+[31] Some doubt has recently been thrown even on the complete continuity of the qualities within one modality and the existence of sensory 'quanta' suggested by S. S. Stevens and J. Volkman, 1940 and 1941.
+<br>
+
+<details>
+<summary></summary>
+尽管任何一个给定模块内，质是连续变化的<sup>[31]</sup>，但是这种变化不一定沿着同一方向或维度连续进行。虽然就音调来说，如果一个音调比第二个更高，第三个比第一个高，则第三个比第二高，但是，我们不能以此类推地说，因为橙色比红色黄，绿色又比橙色要蓝，则绿色因此比红色更黄或更蓝。尽管按照声音频率，音调可以被安排在一个线性的标尺中，颜色却不能在同样意义上沿着同一方向变化。
+<br><br>
+[31] 最近，甚至对S. S. Stevens和J. Volkman，1940，1941年提出的单个模块内质的完全连续性和感觉“量子（quanta）”的存在性，也提出了某些疑问。
+</details>
+<br><br>
+
+1.61. It makes sense, on the other hand, to say that two different colours differ in the same manner in which two different temperatures or weights do, or that two tones differ similarly as do two sensations of colour or touch. This means that qualities of different modalities may vary along similar or parallel directions or dimensions, or that the same kind of differences can occur in different modalities. It is, e.g., part of the difference between blue and red that blue is associated with coolness and red with warmth. There exist apparently certain intermodal or intersensory attributes, and with regard to some of the terms which we use for them, such as strong or weak, mild or mellow, tingling or sharp, we are often not immediately aware to which sense modality they originally belong.<sup>[32]</sup>
+<br>
+
+[32] See especially M. Schiller, 1932, and the instances of terms borrowed from other modalities to describe smells given by F. W. Hazzard, 1930, p. 318. It is also interesting to note that the meaning of the German word *hell* (bright) has shifted from its original reference to auditory experience to the visual field.
+<br>
+
+<details>
+<summary></summary>
+另一方面，如果说，两个颜色的区分方式，同两个温度或重量的区分方式相同，或者说两个音调的差异，同两个颜色或两种触感之间的差异类似，这样的说法是有意义的。这意味着，不同模块的质可以沿着相似的或平行的方向或维度变化，或者说同种差异可以存在于不同的模块。例如，蓝色和红色的部分差异是，蓝色同冷联系，而红色同暖相关。显然，存在一些跨模块或跨感觉的属性，某些用来描述它们的术语，如强弱、浓淡、钝锐，我们往往不能马上意识到它们原本是属于哪一个感觉模块的。<sup>[32]</sup>
+<br><br>
+[32] 特别地见 M. Schiller，1932年，以及借用其他模块的术语的例子来描述气味，见F. W. Hazzard, 1930年，第318页。注意到这一点也是有趣的：德语单词hell（亮）的意义原是指听觉经验的，现已转到视觉领域。
+</details>
+<br><br>
+
+1.62. In our highly developed conscious picture of the sensory order these intersensory and intermodal relations are not very prominent and with the development of conceptual thought and particularly, as a result of the great influence which sensualism has had on it, in scientific thought, they are more and more driven back until they are almost completely disregarded.<sup>[33]</sup> We may become aware of their existence only when we attempt to describe a particular sensory quality and in doing so find ourselves driven to describe a colour as soft or sweet, a tone as thin or dark, a taste as hot or sharp, or a smell as dry and sweet. There can be little doubt that these seemingly metaphorical expressions refer to truly intersensory attributes; and experimental tests have at least in some instances shown that different people tend to equate the same pairs or groups of different qualities.<sup>[34]</sup>
+<br>
+
+[33] Very characteristic in this connexion is the categorical statement by M. Planck, 1949 (1941), p. 87, that the experiences of the different sensory fields 'are totally different from each other, and have initially nothing in common. There is no immediate, direct bridge between the perception of colours and the perception of sounds. An affinity, such as may be assumed by many art lovers to exist between a certain shade of colour and a certain musical pitch, is not directly given but is the creation, stimulated by personal experiences, of our reflective powers of imagination.' The fact seems to be the other way round that sophistication makes us overlook what is obvious to naïve experience.
+<br>
+
+[34] On this and the following see G. M. Hartmann, 1935, pp. 141– 151.
+<br>
+
+<details>
+<summary></summary>
+在我们高度发达的感觉秩序的有意识画面（conscious picture）中，这些跨感觉和跨模块的关系并不是很突出，随着概念思维的发展，尤其是在感觉论（sensualism）的强大影响下，它们在科学思维中越来越受排挤，甚至被完全抛弃了<sup>[33]</sup>。仅当我们试图去描述某一特定感觉质的时候，才意识到它们的存在。在此时，我们被迫用“软”或“甜”来描绘一个颜色，用“薄”或“暗”来描绘一个音调。我们描绘一种味道，说它是“热”或“尖”的，或者描绘一种气味，说它是“干”或“甜”的。毋庸置疑，这些似乎是比喻的说法，指的恰恰是跨感觉的属性。至少在有些例子中，实验表明，对于不同质的配对或分组，不同的人表现出一致性。<sup>[34]</sup>
+<br><br>
+[33] 在这种情形下，非常典型的是 M. Planck，1949年（1941年）第87页的绝对陈述，不同感觉领域的经验“彼此完全不同，从一开始就没有任何共同点。在颜色感知和声音感知之间没有直接的桥梁。正如许多艺术爱好者假设的，在某种颜色的亮度和某种音乐的音调之间的相近关系，并非直接给予的，而是人的反思想象力在个人经验刺激之下的一种创造”。事实似乎正好相反，即复杂经验使我们忽视了对于纯真经验来说是显然的东西。
+<br><br>
+[34] 关于这一点及下面的见G. M. Hartmann，1935年，第141页至第151页。
+</details>
+<br><br>
+
+1.63. These facts may also be described by saying that relations between different qualities may in turn also possess distinct qualities, and that the relations between different pairs or groups of qualities belonging to different modalities may possess the same qualities. These qualities attaching to the relations between different qualities may in turn be similar to individual sensory qualities. The successive musical intervals from the second to the octave, e.g., have been described as 'gritty', 'mellow', 'coarse', 'hollow', 'luscious', 'astringent', and 'smooth' respectively.<sup>[35]</sup>
+<br>
+
+[35] E. M. Edmonds and M. E. Smith, 1923.
+<br>
+
+<details>
+<summary></summary>
+这些事实也可以这样来描述：各种质之间的关系，转而也拥有明确的质，而隶属于不同模块的成对或成组的质之间的关系，可以拥有同样的质（译注：比如红-绿与冷-暖可以拥有相同的质）。这些给不同质之间的关系所赋予的质，反过来可能同单个感觉质相似。例如，从二度到八度音阶连续的音程，分别被描述为“沙哑”“圆润““粗糙”“空洞”“甘美”“枯涩”及“平滑”。<sup>[35]</sup>
+<br><br>
+[35] E. M. Edmonds和M. E. Smith，1923年。
+</details>
+<br><br>
+
+1.64. These intermodal relations may occasionally be so strong that different sensations belonging to one modality may regularly be accompanied by the experience of qualities belonging to another modality, as in the case of colour-hearing and other instances of synaesthesia. There is some evidence that these synaesthetic modes of perception are particularly strong in relatively early stages of mental development, and that our habit of thinking of particular colours as primarily belonging to the range of colours, or of a tone primarily as being one of a range of tones, is the produce of a comparatively late and abstract attitude.<sup>[36]</sup>
+<br>
+
+[36] H. Werner, 1948, p. 86. On Synaesthesia see also H. Kleint, 1940, pp. 56– 61, K. Goldstein, 1939, p. 267 and for bibliographies of the extensive literature on the subject, F. Mahling, 1926, A. Argelander, 1927, and A. Wellek, 1931.
+<br>
+
+<details>
+<summary></summary>
+偶尔，这些跨模块的关系可能如此强烈，以至于一个感觉模块的各种感觉有规律地同其他模块的经验同时出现，就像在色听（colour-hearing） 和其他联觉（synaesthesia）的例子中所显示的那样。有些证据表明，这些认知上的牵连感觉模式在相对早期的心理发育阶段尤为显著，我们把特定的颜色首先划分到颜色领域，或者把音调首先划分到某一音调领域，这种思维习惯是相对较晚和相对抽象心态的结果。<sup>[36]</sup>
+<br><br>
+[36] H. Werner，1948年，第86页。关于牵连感觉又见H. Kleint，1940年，第56页至第61页，K. Glodstein，1939年，第267页，以及关于这个主题的广泛文献的一个参考书目见F. Mahling ( 1926年 ) ，A. Argelander（1927年）和A. Wellek（1931年）。
+</details>
+<br><br>
+
+1.65. More familiar than the facts of synaesthesia is the fact that most sensory qualities are closely associated with certain affective tones and that there exists thus a close connexion between the order of sensory qualities and that of affective qualities. The emotional values attaching to various sensory qualities are well known, and there are indeed few sensory qualities which we do not regard at least as either pleasant or unpleasant, or as simply good or bad. The general relation between sensations and emotions or drives will, however, have to be considered later and cannot be further examined at this point.
+<br>
+
+<details>
+<summary></summary>
+比牵连感觉更为人熟知的事实是：多数感觉质都有与之密切关联的情感基调（affective tones），在感觉质秩序和情感质秩序之间因而存在密切的关联。不同的感觉质被赋予的情绪含义（emotional value）是众所周知的，的确，几乎对于所有的感觉质，我们要么认为是愉快，要么是不愉快的，或者更简单地说，好的或坏的。然而，在感觉和情感或内驱力（drives）之回的普遍关系，只能在后文考虑，这里不详述。
+</details>
+<br><br>
+
+1.66. The relations or connexions between different sensory (and affective) qualities find expression in the expectations which their occurrence arouses. A red colour does not merely evoke the image of warmth but we shall be rather surprised if a red objects turns out to be very cold; and a certain smell will not only conjure up certain tastes but we shall be shocked if a deliciously smelling fruit turns out to have a vile taste. In this way certain groups of qualities tend to 'belong' together, and particular qualities come to 'mean' to us certain other qualities.
+<br>
+
+<details>
+<summary></summary>
+在感觉质及情感质之间存在的关联，也表现在它们所引起的预期中。红颜色不仅给人以暖的印象，而且当人们得知一个红色的物体原来很冷时会相当讶异。一种气味不仅会招惹起来某种味觉，而且一种闻着很香的水果吃起来味道却很糟糕时，人们会感到很吃惊。以这种方式，某些感觉质组倾向于“结成一团”，一些特定的质对我们来说“意味着”其他的质。
+</details>
+<br><br>
+
+1.67. Whether the facts briefly summarized in this section do or do not justify the assertion of a 'Unity of the Senses' in such a manner that 'all senses are alike in respect to their attributive dimensions',<sup>[37]</sup> they probably entitle us to say that, directly or indirectly, all mental qualities are so related to each other that any attempt to give an exhaustive description of any one of them would make it necessary to describe the relations existing between all.
+<br>
+
+[37] This is the interpretation given to E. M. von Hornbostel's conception of the Unity of the Senses by E. G. Boring, 1942, p. 27.
+<br>
+
+<details>
+<summary></summary>
+不论本节概述的事实，是否能够在“所有的感觉在其归属的维度上是相似的”的意义上支持“感觉的统一”这个主张<sup>[37]</sup>，我们都可以说，所有的心理质都是直接或间接地彼此联系的，因此，要对其中任何一个作完全详尽的描述，就必须描述所有感觉质之间的关系。
+<br><br>
+[37] 这是E. G. Boring，1942年，第27页给予E. M. von Hornbostel的感觉的统一的概念的阐释.
 </details>
 <br><br>
