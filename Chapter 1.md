@@ -265,3 +265,185 @@
 [11] 参见E. G. Boring，1942年，第120页：“今天人们先考虑某个刺激的一些维度，然后寻求它们导致的现象效应。我们过去曾经探索色彩的物理原因，而现在我们则询问单色光的效果.”
 </details>
 <br><br>
+
+## 3. Stimulus, Impulse, and the Theory of the Specific Energy of Nerves
+
+<details>
+<summary></summary>
+刺激、脉冲和神经特殊能量理论
+</details>
+<br><br>
+
+1.22. Before we proceed farther it is necessary to define more precisely some of the terms we shall have constantly to employ. This applies especially to the terms 'stimulus' and 'nervous impulse' and more particularly to the sense in which we shall speak of particular 'kinds' of stimuli or of the same and of different nervous impulses. It will be convenient also to consider already at this stage the meaning and significance of the famous principle of the 'specific energy of nerves.'
+<br>
+
+<details>
+<summary></summary>
+在展开进一步分析以前，有必要更精确地定义经常用到的一些术语，特别是“刺激（stimulus）”“神经脉冲”以及更加具体的概念，如刺激的特定“种类（kinds）”、相同或不同的神经脉冲等，各是什么意思。在这个阶段，也要顺便考虑著名的“神经特殊能量理论"（the specific energy of nerves）的含义。
+</details>
+<br><br>
+
+1.23. The term *stimulus* will be used throughout this discussion to describe an event external to the nervous system which causes (through or without the mediation of special receptor organs) processes in some nerve fibres which by these fibres are conducted from the point at which the stimulus acts to some other point of the nervous system. It appears that at least some receptor organs are sensitive not to the continuous action of any one given stimulus but only to changes in that stimulus. Whatever it is that is produced in the nerve fibre and propagated through it we shall call the *impulse*.
+<br>
+
+<details>
+<summary></summary>
+刺激（stimulus）这个术语将贯穿于整个讨论，它是指位于神经系统以外的事件，它（经过或不经过特别的感受器官的中介）引起由它在神经系统的作用点到神经系统其他点的神经传递过程。看起来，至少有些感受器官不是对于任何给定刺激的持续作用敏感，而仅对刺激的变化敏感。在神经纤维中产生并且沿着神经纤维传递、扩散的作用称为脉冲（impulse）。
+</details>
+<br><br>
+
+1.24. The physical event acting as a stimulus is described as such only with regard to its action on the receptors.<sup>[12]</sup> This leads sometimes to a rather confusing distinction between the stimulus and its 'source', sometimes described as the stimulus object. What will here be described as stimulus will always be the proximal stimulus,<sup>[13]</sup> i.e., the last known physical event in the chain which leads to the production of the impulse. In some instances (particularly in the case of odours) this proximal physical stimulus, however, is not certainly known, and we must be satisfied with reference to some more remote event which has then to be reg
+<br>
+
+[12] R. S. Woodworth, 1938, p. 451.
+<br>
+
+[13] K. Koffka, 1935, p. 80.
+<br>
+
+<details>
+<summary></summary>
+如前所述，一个物理事件仅在它能对感受器施加作用的意义上才被描述为一个刺激<sup>[12]</sup>。关于这一点，人们在“刺激”和它的“来源”（有时描述为刺激物）之间所作的区分十分混乱。我们这里所说的刺激总是最接近的刺激<sup>[13]</sup>，即在引起脉冲的事件链条上最后的、已知的物理事件。然而，在有些情形（尤其是气味）中，最接近的物理刺激往往不能确切地知道，我们必须满足于找一个较远的事件，把它当做是那个未知的、最接近的刺激的源头。
+<br><br>
+[12] R. S. Woodworth，1938年，第451页。
+<br><br>
+[13] K. Koffka，1935年，第80页。
+</details>
+<br><br>
+
+1.25. It is necessary from the outset carefully to avoid the assumption that to each kind of sensation there will always correspond *one* stimulus of a particular kind. Not only can several different stimuli produce the same sensation, but it appears that in many instances, and perhaps as a rule, several different stimuli, acting on different receptors, may be required to produce a particular sensation.<sup>[14]</sup>
+<br>
+
+[14] C. T. Morgan, 1943, pp. 297– 8.
+<br>
+
+<details>
+<summary></summary>
+从一开始，我们就要谨防这样的假设：每一感觉总是对应于一种特定的刺激。实际上，不仅几个不同刺激可以产生相同的感觉，而且许多情况下，似乎存在这样一种规则，一种特定的感觉的产生，要求几个不同的刺激作用于不同的感受器官。<sup>[14]</sup>
+<br><br>
+[14] C. T. Morgan，1943年，第297页至第298页。
+</details>
+<br><br>
+
+1.26. Since our central problem is the manner in which different stimuli affect our nervous system, or how they are classified by it, we clearly cannot make our starting point that classification of the stimuli which our senses perform. The distinction between different stimuli, or between different kinds of stimuli, must be independent of the different effects they have on the organism. This independence can never be complete, since all our knowledge of the external events is derived from our sensory experience. But it can be independent in the sense that we can classify the stimuli not according to their direct effects on our senses, but according to the effects which they exercise on other external events, which in turn act as stimuli on our senses. This classification of the events which act as stimuli, according to their effects on other events which in turn are classified according to their effects on still others, is, of course the classification of the stimuli developed by the physical sciences; and it is this which we must adopt.
+<br>
+
+<details>
+<summary></summary>
+由于我们的中心问题是，不同刺激以什么方式作用于神经系统，或者说，它们是怎样被神经系统分类的，因此，我们非常清楚，不能把我们的感觉对刺激所作的分类作为分析的起点。不同刺激或者不同种类刺激的区分，必须独立于它们对于有机体所产生的效果。但这种独立永远不会是完全的，因为关于外部事件的所有知识，都来自感觉经验。但是在下述意义上，它可以是独立的：我们不是按照事件对我们感觉的直接效果对它们作分类，而是按照它们作用于其他外部事件所产生的效果来对它们作分类，由此产生的效果又进而作为我们感官的刺激。这种对外部刺激事件的分类，是按照它们作用于其他事件所产生的效果进行的，而其他事件又是按照对另一些其他事件作用的效果进行分类的，当然，这也就是物理科学对于刺激的分类方式，是我们必须接受的。
+</details>
+<br><br>
+
+1.27. We shall, e.g., have to regard as the same physical stimulus not all light which appears to us to have the same colour, or all substances which smell alike, but only light waves which in various combinations with other physical objects (usually apparatus designed for the purpose) produce the same effects, or substances which in their chemical composition are identical.
+<br>
+
+<details>
+<summary></summary>
+比如说，我们必须不能把那些在我们看起来相同颜色的所有光，或者是闻起来类似的所有物质都当做相同的物理刺激，而只是把以不同的方式同其他物理对象（通常是为此而设计的仪器）结合而产生了相同效果的光波当作同样的物理刺激，同样，我们也只把化学组成相同的物质当作相同的物理刺激。
+</details>
+<br><br>
+
+1.28. For our purpose it will also be necessary to regard as different any stimuli which are physically identical but which act on different parts of the body, since it is by no means obvious (or always true) that such stimuli should produce the same sensory qualities. The question why as a rule stimulation of different individual receptors by physically identical stimuli should produce similar sensations is in fact the simplest form in which our problem arises.
+<br>
+
+<details>
+<summary></summary>
+为了我们的目的，也有必要把那些物理上相同但作用于身体不同部位的刺激视为不同的刺激，因为，它们决不明显地（或无法总是）产生同样的感觉质。那么，为什么（一般来说）相同的物理刺激作用于不同感受器官会产生相似的感觉呢？这个问题其实是我们所提问题的最简单形式。
+</details>
+<br><br>
+
+1.29. The production of a nervous impulse by a stimulus is usually mediated by the selective action of specific receptor organs which respond to certain kinds of stimuli but not to others. This selectivity of the receptor organs is, however, not perfect. Even the so-called 'adequate stimuli' to which a given receptor normally responds, consist as a rule not only of one precisely defined physical stimulus (such as, e.g., waves of a particular frequency) but to a more or less wide range of such stimuli extending, e.g., over a certain band of frequencies. In addition to this, some events other than the adequate stimuli can often set up impulses in a given nerve fibre. An impulse in the visual nerves and the consequent sensation of light may, for instance, be caused by a blow on the eyeball.
+<br>
+
+<details>
+<summary></summary>
+一个刺激，往往要通过选择性的特定感受器官的选择作用为中介，才能产生神经脉冲，这些特定感受器官对某些种类的刺激作反应，而对其他刺激不作反应。然而，感受器官的选择性并不完美，即使是所谓的“充分刺激（adequate stimuli）”——一个给定的感受器通常对之有反应的刺激强度——也通常包含不止一个精确定义的物理刺激（比如特定频率的波），而是包含一个范围或大或小的刺激区段，例如某一频段。除此之外，一些充分刺激以外的事件，往往也能在一个给定的纤维中建立脉冲。例如，击打眼球可以在视神经中引起脉冲并产生光的感觉。
+</details>
+<br><br>
+
+1.30. The receptor organs thus already perform a certain sorting out, or classification, of the stimuli, and there will be no strict correspondence between the different stimuli and the different impulses. Moreover, only a small part of the physical events in our environment are capable of acting as stimuli or are recorded by impulses in the nerve fibres. Of the continuous range of electromagnetic waves only a very small band acts on our organs of vision while by far the greater part of this range does not act as a stimulus on our nerves.
+<br>
+
+<details>
+<summary></summary>
+因此，感受器官已经执行了某种对刺激的挑选或分类。在外在刺激和内在脉冲之间没有严格的一一对应关系。而且，我们环境中的物理事件，仅有一小部分能够成为刺激或能够被神经纤维中的脉冲所记录。如，在连续的电磁波中，仅有一小段对人的视觉器官起作用，而很大部分并不能刺激人的神经。
+</details>
+<br><br>
+
+1.31. Impulses in a particular sensory nerve fibre may thus be set up by any one of a group of stimuli which physically may be similar or altogether different. But if a given fibre responds to any of these stimuli, the character of the impulse transmitted will always be the same, irrespective of the nature of the stimulus. The effect of the impulse is independent of the nature of the particular kind of stimulus which evokes it, and any characteristic effects which this particular impulse brings about must therefore be due to something connected with that impulse and not to any attributes of the stimulus.
+<br>
+
+<details>
+<summary></summary>
+因此，一根感觉神经纤维中的脉冲，可以被一组从物理上讲相似或完全不同的多个刺激中的任何一个所激发。但是，一旦一根纤维对这些刺激中的任何一个作出反应，不管刺激的性质怎样，纤维中所传递的脉冲的性质总是一样的。脉冲的效果独立于引起脉冲的刺激的特定类型，因而这一脉冲所带来的任何特定效果，必定取决于跟该脉冲相关联的别的什么东西，而不是由于该刺激的任何属性。
+</details>
+<br><br>
+
+1.32. This is the main contention of the so-called principle of the specific energy of nerves. When it was first enounced by Johannes Müller, it was aimed against the conception that the nervous impulses transmitted some attribute of the stimulus to the brain; and it was intended to emphasize that the sensation produced depended solely on the fibre which carried the impulse and not on what had caused that impulse. The form in which it was stated, however, was not free from ambiguity and soon gave rise to a new misconception.
+<br>
+
+<details>
+<summary></summary>
+这就是所谓“神经特殊能量”原理的主要主张。Johannes Müller首次提出该理论，是为了反对那种认为神经脉冲会把刺激的某些属性传递给大脑的观念。它意在强调，感觉完全依赖于承载脉冲的纤维，而不是引起脉冲的任何东西。然而，该理论的表述形式，有些含混不清，并很快引起了新的误解。
+</details>
+<br><br>
+
+1.33. The fact that the theory was called the theory of the specific energy of nerves led to its being connected with one particular alternative explanation of the determination of sensory qualities which is no less questionable than the theory which it was intended to displace. On this interpretation it was understood to mean that, if it was not the physical properties of the stimuli which determined the quality of the resulting sensations, it must be some property of the individual impulses proceeding in the different fibres which in some sense 'corresponds' to the differences of the sensory qualities.
+<br>
+
+<details>
+<summary></summary>
+“神经特殊能量理论”的名称导致了对它的一种误解，使其与一种决定感觉质的替代解释产生了关联（该解释并不比它试图取代的理论更好）。按照这种解释，神经特殊能量理论被理解为：所产生的感觉质的差异，若不是由刺激的物理属性决定的，必定在某种意义上是由行进在纤维中的脉冲的某些性质决定的。
+</details>
+<br><br>
+
+1.34. Although this is by no means a necessary consequence of the proposition which Johannes Müller had been anxious to establish, it was widely assumed, in fact, that the sensory qualities produced by impulses in different fibres would be different, similar or equal according as the physical properties of the corresponding impulses differed from or resembled each other. This interpretation was to some extent suggested by Müller's own formulation of the theory in which he asserted more than was necessary to establish his conclusions. In his summary of his theory he stated that 'the sensation is not the conduction of a quality or state of an external body to the consciousness, but the conduction to the consciousness *of a quality or state of our sensory nerves* induced by an external cause';<sup>[15]</sup> and he went on to emphasize that these qualities are different with the different senses.
+<br>
+
+[15] Johannes Müller, 1838, I. p. 780 and II, p. 262. What we regard as the illegitimate interpretation of the theory of the specific energy of nerves was later explicitly formulated by G . E. Müller (1896) in the second of his five 'psychophysical axioms' (see E. G. Boring, 1942, p. 89) and became widely known mainly in the form in which it was expounded by H. Hering, 1885, 1913. The basic idea has recently been revived by P. Weiss, 1941, and R. W. Sperry, 1945.
+<br>
+
+<details>
+<summary></summary>
+尽管这绝不是Johannes Müller渴望建立起来的理论的必然后果，然而事实上，人们广泛假定，不同神经纤维中的脉冲所产生的感觉质的异同，是由相应的神经脉冲的物理属性的异同决定的。这样的解释在某种程度上也是在Johannes Muiler本人自己构建自己的理论中所主张。Johannes Muiler在形成自己的理论过程中，常常作出一些达至结论所不必要的判断。他在总结自己的理论时说：“感觉不是外部对象的质或状态向意识的传达，而是由外部原因引起的、我们的感觉神经的质或状态向意识的传达。”<sup>[15]</sup> 而且他接着强调，就不同的感觉来说这些神经的质是不同的。
+<br><br>
+[15] Johannes Müller，1838年，卷I，第780和卷1，第262页。我们所说的对神经特定能量理论的不合理阐释，后来被G. E. Muiler（1896年）在他的五条“心理学公理”中的第二条明确地提出（见E. G. Boring,1942年，第89页），并主要以H. Hering（1885年，1913年）所阐述的形式广为人知。其基本思想最近被P，Weiss（1941年）和R. W. Sperry（1945年）重新发掘。
+</details>
+<br><br>
+
+1.35. The recognition, however, that the difference of the sensory qualities is not due to the communication of a difference in the stimuli does by no means make the conclusion inevitable that it must then be a difference in the properties of the impulses taking place in the different fibres, which accounts for them. To interpret the theory of the specific energy of nerves in this sense is merely to accept at this stage an explanation similar to that rejected at the earlier stage: the specific character of the effect of a particular impulse need be neither due to the attributes of the stimulus which caused it, nor to the attributes of the impulse, but may be determined by the position in the structure of the nervous system of the fibre which carries the impulse.<sup>[16]</sup>
+<br>
+
+[16] C. T. Morgan, 1943, p. 298; R. S. Woodworth, 1938, p. 465.
+<br>
+
+<details>
+<summary></summary>
+然而，认识到感觉质的差异并不是刺激的差异的表达，决不必然得到结论说，感觉质的差异一定是发生于各神经纤维中的脉冲的差异。如果按照这种意义来认识神经特殊能量理论，那么现阶段就只有接受了一个与先前否定的理论相似的解释：任一特定脉冲的效果的特点，既不必取决于引起脉冲的刺激的属性，也不必取决于脉冲的属性，而可能取决于传输脉冲的神经纤维在神经系统中的位置。<sup>[16]</sup>
+<br><br>
+[16] C. T. Morgan，1943年，第298页；R. S. Woodworth，1938年，第465页。
+</details>
+<br><br>
+
+1.36. We do not only possess no information which would entitle us to assume that the impulses carried by the different fibres differ qualitatively, but, what is more important, it also seems impossible to conceive of such differences between the physical attributes of the individual impulses that they could be said in any sense to 'correspond' to the differences of the sensory qualities. Even if qualitative differences between the impulses were discovered, this would not yet provide an answer to our problem. It would still be necessary to show how these differences in quality determined the different effects which the different impulses exercise upon each other; and while it is conceivable that these latter differences may be connected with differences in their individual physical attributes, this need not be so. The important point here is that no differences of the individual impulses as such would provide an explanation of the differences between their mental equivalents, and that any differences of their causal connexions with each other seem at least as likely to be due to structural connexions as to qualitative affinities. This is important especially because the hope of thereby providing an explanation of the differences in mental qualities appears to have been the prime motive for the persistent and unsuccessful search for 'specific energies', and because the same conception seems also largely responsible for the persistence of the belief in a 'pure core' of sensation.<sup>[17]</sup>
+<br>
+
+[17] E. G. Boring, 1942, p. 84.
+<br>
+
+<details>
+<summary></summary>
+我们不但没有任何信息能让我们假定不同纤维中所承载的脉冲存在性质上的差异，而且，更重要的是，也似乎很难想象不同神经脉冲的物理特性之间的差异如何能够合理地“对应于”感觉质的差异。即便是真的发现了脉冲之间有性质差异，这仍然没有回答我们的问题。还是有必要解释，这些神经脉冲性质上的差异，是怎样决定了不同脉冲相互作用所产生的效果差异。就算可以设想，不同脉冲相互作用所产生的效果差异与某个脉冲的物理属性可能有关，但这不需要如此。这里的重要观点是：单个脉冲的物理属性之间不能够形成任何差异，以至于正好解释它们的心理对等物的差异，并且，将不同脉冲所引起的感觉质的差异，归因于脉冲之间的结构连接，比之归因于某个脉冲的物理性质差异，至少有同样的可能性。这一点特别重要，是因为，对心理质（mental qualities）差异提供一个解释的愿望，一直是持续而又徒劳地寻找所谓“特殊能量”背后的主要动机，同时，这个观念似乎也要对一种顽固的信念——每种感觉存在一种“纯核”（pure core）——负很大责任。<sup>[17]</sup>
+<br><br>
+[17] E. G. Boring，1942年，第84页。
+</details>
+<br><br>
+
+1.37. The evidence which we possess suggests, in fact, that the impulses carried by the different fibres, at least within any one sense modality, are qualitatively identical, so that, if we were to cut two sensory fibres and to re-connect the lower part of each with the upper part of the other, they would still function but exchange the results which an impulse in either would cause. It seems, therefore, that the cause of the specific effects of the impulses in different fibres must be sought, not in the attributes of the individual impulses, but in the position of the fibre in the central organization of the nervous system.
+<br>
+
+<details>
+<summary></summary>
+事实上，我们所掌握的证据显示，不同纤维中所承载的脉冲是同质的，至少在任何一个感觉模块中如此。因此，切断两条感觉纤维，并把每根纤维的下端同另一根纤维的上端重新连接，它们仍然可以工作，只不过由每根纤维的脉冲所引起的效果相互交换了。所以，情况看来是，不同纤维中的脉冲导致不同效果的原因，不在于各个脉冲的属性，而在于神经纤维在神经系统中心组织中所处的位置。
+</details>
+<br><br>
