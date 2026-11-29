@@ -447,3 +447,228 @@
 事实上，我们所掌握的证据显示，不同纤维中所承载的脉冲是同质的，至少在任何一个感觉模块中如此。因此，切断两条感觉纤维，并把每根纤维的下端同另一根纤维的上端重新连接，它们仍然可以工作，只不过由每根纤维的脉冲所引起的效果相互交换了。所以，情况看来是，不同纤维中的脉冲导致不同效果的原因，不在于各个脉冲的属性，而在于神经纤维在神经系统中心组织中所处的位置。
 </details>
 <br><br>
+
+## 4. Differences in Quality Are Differences in the Effects
+
+<details>
+<summary></summary>
+质的差异是效果的差异
+</details>
+<br><br>
+
+1.38. That the similarities and differences between the experienced sensory qualities do not correspond strictly to the differences and similarities between the physical attributes of the stimuli has become most familiar in connexion with the perception of configurations or gestalts. We all readily recognize as the same tune two different series of tones, or as the same shape or figure structures of different size and colour. In all these instances groups of stimuli which individually may be altogether different do yet as groups evoke the same sensory quality or are classified by our senses as the same gestalt.
+<br>
+
+<details>
+<summary></summary>
+感觉质的异同，并不严格对应于刺激的物理性质的异同，这一点，在对于完形（configuration）或者格式塔（gestalts）的感知中已经众所周知。我们能轻而易举地把两个曲调高低不同的音乐当作同一支曲子，也可以识别出不同大小、不同颜色的同一种结构或形状。在所有这些例子中，刺激组（groups of stimuli）中的刺激，单个看来可能完全不同，然而它们组合在一起，却能引起同样的感觉质，或者被我们的感觉划分为同样的格式塔。
+</details>
+<br><br>
+
+1.39. But, though the fact that physically different stimuli produce similar sensory qualities is perhaps most conspicuous in connexion with the perception of 'wholes', it is no less present or less important where more simple or 'elementary' sensations are concerned. The fact that physically similar stimuli which act on different individual receptors and therefore set up impulses in different fibres evoke the same sensory quality raises a real problem. And the question why different physical stimuli for which different receptor organs are sensitive, and even physically similar stimuli acting on different kinds of receptor organs, should produce different sensations raises a problem of the same character.
+<br>
+
+<details>
+<summary></summary>
+尽管物理上不同的刺激产生相似的感觉质，这一点在“整体”感知中表现得最为突出，但是，涉及更简单或“基本的”感觉时，这种情况也同样存在，且同样重要。物理上相似的刺激作用于不同的感官，从而在不同神经纤维中激发脉冲，引起同样的感觉质，这个事实提出了一个真正的问题。另一方面，为什么不同物理刺激（不同感受器官敏感的）会产生不同的感觉？而甚至是物理上相似的刺激，当作用在不同类型的感受器官上，也会产生不同的感觉？这样的事实也提出了相同性质的问题。
+</details>
+<br><br>
+
+1.40. While as a rule the same kind of physical stimuli acting on different receptor organs produce the same sensory quality, this is generally true only if they act on receptors of the same kind and even then not in all instances. The same vibration which, if perceived through the ear, will be experienced as a sound, may be experienced as a vibration by the sense of touch. In other instances 'the same external agent in one case produces light, in another warmth.'<sup>[18]</sup> The same temperature may be experienced as hot, cold, or pain according as it affects different end organs.<sup>[19]</sup> The same chemical stimulus may produce different sensory qualities according as it affects the mucous membranes of the eye or of the mouth.<sup>[20]</sup> And an electrical stimulation seems to be capable of evoking an even greater variety of different sensations. Moreover, even the same stimulus affecting the same receptors may produce different sensations according as different other stimuli operate at the same time on other parts of the nervous system.
+<br>
+
+[18] E. Hering, 1885, (1913) p. 26.
+<br>
+
+[19] H. Head, 1920, II p. 807.
+<br>
+
+[20] R. W. Moncrieff, 1944, p. 32.
+<br>
+
+<details>
+<summary></summary>
+一般说来，同一种物理刺激作用于不同的感受器，可以产生相同的感觉质。但是这一规则的大致成立，要求满足一个条件：这些感受器是属于同一类型的。即便如此，也未必总是能成立。同样的振动，如果由耳朵感知，会导致声音经验，但是可能被触觉感知为振动。在其他例子中，“同样的外部动因（external agent）在一种情况下产生光，而另一情况下产生温暖的感觉”<sup>[18]</sup>。同样的温度作用于不同器官时，可以被感觉为热、冷或疼痛<sup>[19]</sup>。同样的化学刺激，作用在眼部或口腔的黏膜上，可以产生不同的感觉质<sup>[20]</sup>。而一个电刺激似乎能引起更加多样的感觉。即使同样的刺激作用在同样的感受器上，也可以产生不同的感觉，这取决于同时作用于神经系统其他部分的其他刺激。
+<br><br>
+[18] E. Hering，1885年（1913年），第26页。
+<br><br>
+[19] H. Head，1920年，卷I，第807页。
+<br><br>
+[20] R. W. Moncrieff，1944年，第32页。
+</details>
+<br><br>
+
+1.41. The same sensory quality, on the other hand, may be evoked by different physical stimuli. This happens not only where a particular receptor organ is excited by several different stimuli. In such a case any one of the different stimuli will, of course, evoke the same impulse. But impulses or groups of impulses set up in different fibres by different stimuli also often produce the same sensory quality. The classical instance is the case of colour vision and particularly the sensation of 'white' which can be produced by an infinite variety of different mixtures of light rays. But this same fact that physically different stimuli acting on different kinds of receptors produce the same sensory qualities seem to be of very frequent occurrence.
+<br>
+
+<details>
+<summary></summary>
+另一方面，不同的物理刺激可以引起同样的感觉质。有的感受器可以被几种不同刺激所激发并产生同样的脉冲，不仅如此，由不同刺激在不同纤维中建立的脉冲或脉冲组，也经常引起同样的感觉质。经典的例子是颜色视觉，尤其是“白色”的感觉，可以由无限多样的光线混合所产生。像这种物理上不同的刺激作用在不同感受器上产生相同感觉质的例子，还有很多。
+</details>
+<br><br>
+
+1.42. There exists, therefore, no one-to-one correspondence between the kinds (or the physical properties) of the different physical stimuli and the dimensions in which they can vary, on the one hand, and the different kinds of sensory qualities which they produce and their various dimensions, on the other. The manner in which the different physical stimuli can vary and the different physical dimensions in which they can be arranged have no exact counterpart in the manner in which the sensory qualities caused by them will differ from each other, or in the dimensions in which these sensory qualities can be arranged. This is the central fact to which we have referred when we insisted that the two orders, the physical order of the stimuli and the phenomenal or mental order of the sensory qualities, are different.
+<br>
+
+<details>
+<summary></summary>
+因此，物理刺激的种类（或物理属性）及其相互区分的维度，与它们所引起的感觉质的种类及其维度之间，不存在一一对应关系。不同物理刺激可以变化的方式，同这些刺激所引起的感觉质相互区别的方式不存在精确的对应。描绘（arrange）物理刺激的各种维度，跟描绘所引起的感觉质的维度之间，也没有精确对应关系。当我们坚持说，刺激的物理秩序和感觉质的现象的或心理的秩序是两种不同秩序时，就是指这个核心事实。
+</details>
+<br><br>
+
+1.43. It has long been believed that, e.g., in the field of vision the three dimensions of the stimulus, wave-length, homogeneity and intensity correspond to the three phenomenal dimensions of visual experience, hue, saturation and brightness, and that similarly in the field of hearing frequency and intensity as physical dimensions of the stimulus correspond to pitch and loudness respectively as the phenomenal dimensions of sensation. Recent work, however, has amply shown that within any given modality a change in one dimension of the stimulus may affect almost any dimension of the sensation. Hue depends not only on wave-length but also on intensity; pitch not only on frequency but also on intensity.<sup>[21]</sup>
+<br>
+
+[21] See, e.g., S.S. Stevens, 1934; S. S. Stevens and H. Davis, 1938, p. 160; E. G. Boring, 1942, pp. 89, 376; F. L. Dimmick in Boring, Langfeld and Weld, 1948, pp. 2 70– 280.
+<br>
+
+<details>
+<summary></summary>
+长久以来人们相信刺激和感觉质之间存在一一对应。例如在视觉领域，人们认为刺激的三个维度——波长、均匀性和强度，分别对应于视觉经验的三个现象维度——色彩、饱和度和亮度；类似地，在听觉领域，人们认为刺激的物理维度频率和强度分别对应于感觉的现象维度的音高和音强。然而，最近的研究充分表明了，在任何感觉模块之内，刺激的任一维度的改变可以影响几乎所有的感觉维度。色彩不仅取决于波长，而且取决于强度；音高不仅取决于频率，而且取决于强度。<sup>[21]</sup>
+<br><br>
+[21] 例如，见S. S. Stevens，1934 年；S. S. Stevens 和H. Davis，1938年，第160页；E. G. Boring，1942年，第89页和第376页，Boring，Langfeld 和Weld，1948年，第270页至第280页所引F. L. Dimmick.
+</details>
+<br><br>
+
+1.44. The orders or dimensions of the stimuli and of the sensations, moreover, not only show no one-to-one correspondence; they also differ in their general character. Any one of the physical dimensions of light and particularly wave-length which is mainly (though not exclusively) the cause of variation in colour, varies on a linear scale, while phenomenal colours can be arranged in a continuous circle in which the order of the wavelength is preserved, but the gap between the two extremes of the spectrum, yellowish red and violet, is closed by pure (or 'unique') red and purple which correspond to no distinct wave-length but can be produced only by various mixtures of different wave-lengths. Moreover, continuous variations of the stimuli often produce discontinuous variations in the sensory qualities<sup>[22]</sup>, while in at least one case a continuous variation in the sensory qualities, namely from cold to hot, is brought about by what we must regard as a discontinuous variation of the stimuli, since the objectively continuous variation of temperature acts on the organism through different receptor organs.
+<br>
+
+[22] V. v. Weizsaecker, 1947 [1940], pp. 15– 16.
+<br>
+
+<details>
+<summary></summary>
+更进一步，在刺激和感觉维度或秩序之间，不仅没有一一对应关系，而且它们还表现出一般性质的不同。光的任一物理维度，尤其是波长（引起颜色变化的主要的、虽然不是唯一的原因）是线性变化的。而作为现象的颜色可以排列成一个圆，其中，波长的秩序在颜色的变化中仍然得到保留，但处于光谱两端的橙红色和蓝紫色之间的缺口，可以由纯（或独特的）红色和纯紫色来填补，虽然纯红、纯紫色并没有明确对应的波长，但可以通过几种波长的光混合得到。不仅如此，刺激的连续变化经常产生感觉质的不连续变化<sup>[22]</sup>，而至少有一个例子，即从冷到热的情况，不连续的刺激引起连续的感觉变化，因为客观上连续的温度变化，是通过不同感受器官作用于有机体的。
+<br><br>
+[22] V. v. Weizsaecker，1947年（1940年），第15页至第16页。
+</details>
+<br><br>
+
+1.45. It may be generally said that the organization of the sensory order, as represented by the various geometrical figures (such as the colour octohedron, Titchener's touch pyramid, Henning's smell prism and taste tetrahedron) by which psychologists have described the dimensions in which the sensory qualities vary, are by no means identical with the order of the corresponding physical stimuli and often differ very substantially from them. The fact that the two orders resemble each other in some degree must not obscure the fact that they are distinct and different orders.
+<br>
+
+<details>
+<summary></summary>
+一般来说，感觉秩序的组织与相应的物理刺激的秩序一点也不相同，且经常有实质差别。心理学家借助于各种几何图形来描述感觉秩序的组织方式和变化维度（诸如颜色八面体，Titchener 的触觉金字塔，Henning 的嗅觉棱柱和味觉四面体）。感觉秩序与物理刺激的秩序虽然也有某种程度的相似性，但这种相似性并不能掩盖它们是两种截然不同的秩序这一事实。
+</details>
+<br><br>
+
+1.46. When we speak of the physical order we mean by similarity of two events that they will produce the same effects in certain circumstances but not in others. Different physical events can evidently be similar to each other both in different degrees and also in different respects: two events may each be similar to a third but not be similar to each other. In other words, similarity is a non-transitive relation.
+<br>
+
+<details>
+<summary></summary>
+在物理秩序中说起两个事件的相似性，我们是指，它们在某些情况下产生相同的效果，而在其他情况下又产生不同的效果。显然，不同的物理事件既可以在不同程度上相似，也可以在不同的方面相似：两个事件可能都与第三个事件相似，但是它们彼此却不相似。换言之，相似性是不可传递的。
+</details>
+<br><br>
+
+1.47. The same is true with regard to mental events. Two sensory qualities will be equal if their effects on other mental events or on behaviour will be the same in all respects. They may be similar in varying degrees and in different respects according as they will evoke the same other mental events or the same behaviour in certain circumstances but not in others.
+<br>
+
+<details>
+<summary></summary>
+对于心理事件来说同样如此。两种感觉质，如果它们引起的其他心理事件或其他行为，在一切方面都是相同，则可以说这两种感觉质相等。如果在某些情况下，它们引起同样的其他心理事件或行为，而在其他情况下却并不如此，则只能说，它们在某种程度上及在某些方面是相似的。
+</details>
+<br><br>
+
+1.48. It will now be clearer what we mean when we speak of the two orders of events, the physical<sup>[23]</sup> and the phenomenal or mental order. Some events will occupy definite positions in both orders, but the relations between several such events in each of the two orders may be different. Some events in the physical order, such as electrical currents which we can only infer, will have no corresponding events in the phenomenal order; and some events in the phenomenal order, such as images or illusions which are not produced by external stimuli, will have no counterpart in the physical order. While there will thus be some degree of correspondence between the individual events which occur in the two orders, it will be but a very imperfect correspondence.
+<br>
+
+[23] It is, perhaps, not inappropriate at this point explicitly to remind the reader that in this context 'physical order' refers exclusively to the order of the external stimuli and not to the order of the physiological impulses which, of course, also form part of the physical order in a wider sense. The nature of this order of the impulses will be considered in the next chapter.
+<br>
+
+<details>
+<summary></summary>
+现在读者应当更加清楚，我们说存在两种事件的秩序（物理的秩序<sup>[23]</sup> 和现象的或心理的秩序）是什么意思了。一些事件可能在两个秩序中都占据确定的位置，但是它们在两种秩序中与其他事件的关系可能不同。一些物理秩序中的事件在现象秩序中并无对应事件，比如电流，在现象秩序中不存在，我们只能靠推测才能获知其存在。而现象秩序中的一些事件在物理秩序中也没有对应物，比如并非由外部刺激导致的意象（images）和错觉（illusions）。两种秩序的事件之间，尽管有某种程度的对应，但这种对应是非常不完全的。
+<br><br>
+[23] 也许可以在这一点上明确提醒读者：在此语境下，“物理秩序”指的完全是外界刺激的秩序，不包括生理脉冲的秩序，当然，后者在更广泛的意义上也是物理秩序的一部分。脉冲的这一秩序的性质将在下一章考虑。
+</details>
+<br><br>
+
+1.49. *What we call 'mind' is thus a particular order of a set of events taking place in some organism and in some manner related to but not identical with, the physical order of events in the environment.*<sup>[24]</sup> The problem which the existence of mental phenomena raises is therefore how in a part of the physical order (namely an organism) a sub-system can be formed which in some sense (yet to be more fully defined) may be said to reflect some features of the physical order as a whole, and which thereby enables the organism which contains such a partial reproduction of the environmental order to behave appropriately towards its surroundings. The problem arises as much from the fact that the order of this sub-system is in some respects similar to, as from the fact that it is in other respects different from the corresponding more comprehensive physical order. The meaning of the conception of an 'order' will be further explained in the next chapter (2.28–2.30).
+<br>
+
+[24] Cf., G. Ryle, 1949, p. 167: 'When we speak of a person's mind . . . [we are speaking of] . . . certain ways in which some of the incidents of his life are ordered.'
+<br>
+
+<details>
+<summary></summary>
+因此，我们称作“心智”（mind）的东西，是在有机体当中所发生的一整套事件的一种特定秩序，这种秩序虽然以一定的方式相关于，但不等同于环境中事件的物理秩序<sup>[24]</sup>（译注：在这里哈耶克似乎没有把心智仅仅限于人的大脑）。由心理现象的存在所提出的同题因而是，在物理秩序的一个部分（即一个有机体）内怎样形成了一个子系统，该子系统在某种意义上（这种意义还需要被更充分地定义）反映了整个物理秩序的一些特征，能够部分再现（reproduction）环境的秩序，从而使得有机体能够对环境作出恰当的反应。为什么这个子系统的秩序在某些方面与相对应的、更广泛的（more comprehensive）物理秩序是相似的？为什么两者在其他方面又是不同的？两方面都提出了需要进一步研究的问题。“秩序”这个概念的意义将在下一章作进一步解释。（见2.28～2.30）
+<br><br>
+[24] 参见G. Ryle，1949年，第167页：“当我们说起一个人的心……（我们是说）…… 他的一些生命事件得以有序化的某种方式。”
+</details>
+<br><br>
+
+1.50. In recent physiological psychology these problems have received attention, mainly owing to the work of H. Klüver, under the headings of *equivalence of stimuli* and of *sensory generalization*. Klüver's original statement of the problem is probably still the clearest exposition of it to be found in the literature.<sup>[25]</sup> Merely another aspect of the same problem is the phenomenon of *transfer* of acquired responses from a given stimulus to others, which is of course the process through which phenomenal similarity manifests itself in behaviour. Yet, though the central character of this problem is now fairly generally recognized, it is usually mentioned merely to point out that it is 'one of the most perplexing problems to be faced'<sup>[26]</sup> or 'the recognized stumbling block to all simple mechanical hypotheses of habit formation.'<sup>[27]</sup>
+<br>
+
+[25] H. Klüver, 1933, especially pp. 330– 332; 1935, p. 109; and 1949, p. 404. A clear statement is also to be found in E. R. Hilgard and D. G. Marquis, 1940, p. 176: 'The basic facts of stimulus equivalence and response equivalence are not limited in application to conditioned responses, but are true of reflexes and of complex voluntary responses. Every response is elicitable not just by one stimulus but by a *class* of stimuli. Correspondingly, every stimulus elicits, not just one response, but one of a *class* of responses.' (Italics ours).
+<br>
+
+[26] C. T. Morgan, 1943, p. 514.
+<br>
+
+[27] E. D. Adrian, 1947, p. 82.
+<br>
+
+<details>
+<summary></summary>
+在最近的生理心理学中，这些问题受到注意，主要归功于 H.Kluver 以刺激的等价（equivalence of stimuli）和感觉的一般化（sensory generalization）为题的工作。Kluver 对该问题原创性的表述可能仍然是文献中找到的最清晰的陈述<sup>[25]</sup>。同一问题的另一面是，一个刺激所获得的反应迁移（transfer）到别的刺激的所谓迁移现象（译注：迁移也就是使得其他的刺激也能获得相同的反应），当然，这种迁移现象是现象相似性表现在行为上的一个过程。这个问题的关键性虽然已经得到普遍承认，但是当人们谈起它时，通常只是说它是“所面临的最复杂、最费解的一个问题”<sup>[26]</sup>，或者“对关于习惯形成的所有简单的机械学假说来说，这是一个认识到了的障碍”<sup>[27]</sup>。
+<br><br>
+[25] Heinrich Kluver，1933年，尤其是第330页至第332页：同作者，1935年，第109页，同作者，1949年，第404页。E. R. Higard和D. G. Marquis，1940年，第176页也有清楚的陈述：“关于刺激等效和反应等效的基本事实，并不仅仅适用于条件反射，对非条件反射和复杂的自主反应来说也是对的。每一种反应不仅可以由一个刺激引起，而且可以由一类刺激引起。相应地，每种刺激引起的，不仅是一个反应，而是一类反应中的一个。”（斜体是我们加的）
+<br><br>
+[26] C. T. Morgan，1943年，第514页。
+<br><br>
+[27] E. D. Adrian，1947年，第82页。
+</details>
+<br><br>
+
+1.51. Equivalence, generalization and transfer are all instances of identity of the effects of different stimuli, while discrimination means a difference in the effect of individual stimuli or groups of stimuli. The qualitative order of the sensations which manifests itself in these phenomena is thus a difference in the order in which the stimuli in various combinations produce different effects; and sensory qualities can be regarded as groups or classes of events which, with respect to the responses of the organism, are identical, similar or different in their effects. The order of sensory qualities thus is identical with the totality of the differences of the effects which the different nervous impulses will produce in different circumstances. If we can explain the process which determines the differential responses of the organism to the various physical stimuli, we have at the same time also explained the qualitative order which is the peculiar characteristic of mental phenomena.
+<br>
+
+<details>
+<summary></summary>
+等价（equivalence）、一般化（generalization）和迁移（transfer），都是不同刺激具有相同效果的例子，而区分（discrimination）是指各个刺激或各组刺激的效果存在差异。因此，在这些现象中呈现出来的感觉质的秩序（qualitative order），就是以不同方式组合起来的刺激产生不同的效果所构成的秩序中的差异，感觉质可以被视为有机体对事件的反应效果的相同、相似或不同而形成的一些事件组或事件类。因此，感觉质的秩序，等同于在不同情形下不同的神经脉冲所产生的效果差异的总和。如果我们能解释有机体对不同物理刺激产生不同反应的过程，我们也就同时解释了心理现象所特有的质的秩序（qualitative order）。
+</details>
+<br><br>
+
+1.52. The significance of this statement, which in its bare form may sound more 'behaviouristic' than it is intended, will become clearer when we examine the kinds of different 'effects' which have to be considered in this connexion (2.23–2.26). At this point it need only be pointed out that by the term 'effects' we do not mean only, or even mainly, overt behaviour or peripheral responses, but shall include all the central nervous processes caused by the initial impulses, even though we may be able only indirectly to infer their existence.
+<br>
+
+<details>
+<summary></summary>
+这种陈述，如果以其毫无修饰的表述形式看，似乎更接近“行为主义”，其实这并非我们的本意。当我们说要检验不同“效果”（effect）的类型时（见2.23～2.26），这种表述的重要意义变得更加明显。这里只要指出，我们使用“效果”一词并不仅仅意味着、甚至主要不是意味着外显行为或者是外周反应（peripheral responses），而是应当包括初始脉冲引起的所有中枢神经过程——虽然我们只是通过间接推测才得知其存在。
+</details>
+<br><br>
+
+1.53. Our problem is then to show how it is possible to build from the known elements of the nervous processes a structure of intermediate links between the physical stimuli and the overt responses which can account for the fact that the responses to different stimuli differ from each other in precisely that fashion in which we know the responses to the experienced sensory qualities to differ from each other. We must show that from the known physiological elements a structure can be formed which can differentiate between different impulses passing through it in exactly the same manner in which our sensory experience differentiates between the different stimuli.
+<br>
+
+<details>
+<summary></summary>
+因此，我们的问题是：何以可能从神经过程的已知基本要素出发，构建一个在物理刺激和外显反应之间的中介连接结构，借此来解释，各种不同的刺激所引起的有机体的不同反应的方式，如我们所知，恰好对应于经验的感觉质之间相互区分的方式。我们必须表明，从已知的生理要素可以形成一个结构，它能够区分通过其中的不同脉冲，而且区分的方式，正好跟我们的感觉经验区分各种刺激的方式相同。
+</details>
+<br><br>
+
+1.54. Our problem must therefore be *stated* in terms of the relationships (of equality, similarity, difference, etc.) existing between the sensory qualities. It can be *answered* only by showing that a strictly equivalent system of relationships can exist between physiological events so that the effects of any event or any group of events in that system will produce a set of effects strictly corresponding to the effects the corresponding sensory qualities will produce. (The reader should observe already at this stage that this does not imply that any given physiological event will always produce the same effects irrespective of the other physiological events occurring at the same time. On this and on the general danger of a too narrow interpretation of the conception of a one-to-one correspondence between the sensory and the neural order see below 2.10–2.13.)
+<br>
+
+<details>
+<summary></summary>
+因此，我们的问题必须以感觉质之间所存在的关系（相同、相似或不同等等）来表述。对这个问题的回答仅仅需要显示：在生理事件之间存在一个严格等价的关系系统，以至于那个关系系统中的任何事件或事件组的效果将会产生一系列生理效果，严格对应于相应的感觉质所产生的效果。（到目前为止，读者应当已经注意到，这并不意味着，任何给定的生理事件——不论与其相伴随发生的其他生理事件是什么——总是产生同样的效果。关于这一点，以及关于过于狭隘地理解感觉和神经秩序之间一一对应概念的一般性危险，见2.10~2.13）
+</details>
+<br><br>
+
+1.55. This contention implies that if we can explain how all the different sensory qualities differ from each other in the effects which they will produce whenever they occur, we have explained all there is to explain; or that the whole order of sensory qualities can be exhaustively described in terms of (or 'consists of nothing but') all the relationships existing between them.<sup>[28]</sup> There is no problem of sensory qualities beyond the problem of how the different qualities differ from each other—and these differences can only consist of differences in the effects which they exercise in evoking other qualities, or in determining behaviour.
+<br>
+
+[28] That this is the consistent development of the approach started by John Locke was clearly seen by T. H . Green who argued (1884, p. 23) that 'if we take him [Locke] at his word and exclude from what we have considered real all qualities constituted by relation, we find that none are left. Without relation any simple idea would be undistinguished from other simple ideas, undermined by its surroundings in the cosmos of existence.' See also *ibid*., p. 31.
+<br>
+
+<details>
+<summary></summary>
+这个主张意味着，如果解释了所有各种感觉质是怎样按照其产生的效果而相互区分，我们就解释了所有有待解释的东西；或者说，整个感觉质的秩序能用存在于它们之间的所有关系来加以完全描述 [28]（或者说只包含这些关系，除此之外别无所有）。感觉质的问题就是不同的质是怎样相互区分的问题，此外再没有其他的问题。而感觉质之间的差异唯一地存在于，这些感觉质在激发其他的感觉质、或者在决定行为上效果的差异。
+<br><br>
+[28] 这是对John Locke 所开创的方法的继承发展，T.H.Green 清楚地看到这一点，他说（T.H.Green，1884年），第23页：“如果我们接受他（Locke）所说的话，并从我们视为真实的东西中排除所有由关系构成的质，我们发现什么都没有留下来。除开关系，任何简单观念将无法同别的一些简单观念区分，被它在宇宙中的环境所侵蚀。”又见同上，第31页。
+</details>
+<br><br>
