@@ -53,7 +53,7 @@
 1.5. For the purposes of this discussion we shall employ the term sensory 'qualities' to refer to all the different attributes or dimensions with regard to which we differentiate in our responses to different stimuli. We shall thus use this term in a wide sense in which it includes not only quality in the sense in which it is contrasted with intensity, extensity, clearness, etc., but in a sense in which it includes all these other attributes of a sensation<sup>[1]</sup>. We shall speak of sensory qualities and the sensory order to distinguish these from the affective qualities and the other mental 'values' which make up the more comprehensive order of 'mental qualities'.
 <br>
 
-[1] See E. G. Boring 1933, pp. 22– 23 and 1942, p. 42.
+[1] See E. G. Boring 1933, pp. 22–23 and 1942, p. 42.
 <br>
 
 <details>
@@ -314,7 +314,7 @@
 1.25. It is necessary from the outset carefully to avoid the assumption that to each kind of sensation there will always correspond *one* stimulus of a particular kind. Not only can several different stimuli produce the same sensation, but it appears that in many instances, and perhaps as a rule, several different stimuli, acting on different receptors, may be required to produce a particular sensation.<sup>[14]</sup>
 <br>
 
-[14] C. T. Morgan, 1943, pp. 297– 8.
+[14] C. T. Morgan, 1943, pp. 297–8.
 <br>
 
 <details>
@@ -519,7 +519,7 @@
 1.43. It has long been believed that, e.g., in the field of vision the three dimensions of the stimulus, wave-length, homogeneity and intensity correspond to the three phenomenal dimensions of visual experience, hue, saturation and brightness, and that similarly in the field of hearing frequency and intensity as physical dimensions of the stimulus correspond to pitch and loudness respectively as the phenomenal dimensions of sensation. Recent work, however, has amply shown that within any given modality a change in one dimension of the stimulus may affect almost any dimension of the sensation. Hue depends not only on wave-length but also on intensity; pitch not only on frequency but also on intensity.<sup>[21]</sup>
 <br>
 
-[21] See, e.g., S.S. Stevens, 1934; S. S. Stevens and H. Davis, 1938, p. 160; E. G. Boring, 1942, pp. 89, 376; F. L. Dimmick in Boring, Langfeld and Weld, 1948, pp. 2 70– 280.
+[21] See, e.g., S.S. Stevens, 1934; S. S. Stevens and H. Davis, 1938, p. 160; E. G. Boring, 1942, pp. 89, 376; F. L. Dimmick in Boring, Langfeld and Weld, 1948, pp. 270–280.
 <br>
 
 <details>
@@ -533,7 +533,7 @@
 1.44. The orders or dimensions of the stimuli and of the sensations, moreover, not only show no one-to-one correspondence; they also differ in their general character. Any one of the physical dimensions of light and particularly wave-length which is mainly (though not exclusively) the cause of variation in colour, varies on a linear scale, while phenomenal colours can be arranged in a continuous circle in which the order of the wavelength is preserved, but the gap between the two extremes of the spectrum, yellowish red and violet, is closed by pure (or 'unique') red and purple which correspond to no distinct wave-length but can be produced only by various mixtures of different wave-lengths. Moreover, continuous variations of the stimuli often produce discontinuous variations in the sensory qualities<sup>[22]</sup>, while in at least one case a continuous variation in the sensory qualities, namely from cold to hot, is brought about by what we must regard as a discontinuous variation of the stimuli, since the objectively continuous variation of temperature acts on the organism through different receptor organs.
 <br>
 
-[22] V. v. Weizsaecker, 1947 [1940], pp. 15– 16.
+[22] V. v. Weizsaecker, 1947 [1940], pp. 15–16.
 <br>
 
 <details>
@@ -602,7 +602,7 @@
 1.50. In recent physiological psychology these problems have received attention, mainly owing to the work of H. Klüver, under the headings of *equivalence of stimuli* and of *sensory generalization*. Klüver's original statement of the problem is probably still the clearest exposition of it to be found in the literature.<sup>[25]</sup> Merely another aspect of the same problem is the phenomenon of *transfer* of acquired responses from a given stimulus to others, which is of course the process through which phenomenal similarity manifests itself in behaviour. Yet, though the central character of this problem is now fairly generally recognized, it is usually mentioned merely to point out that it is 'one of the most perplexing problems to be faced'<sup>[26]</sup> or 'the recognized stumbling block to all simple mechanical hypotheses of habit formation.'<sup>[27]</sup>
 <br>
 
-[25] H. Klüver, 1933, especially pp. 330– 332; 1935, p. 109; and 1949, p. 404. A clear statement is also to be found in E. R. Hilgard and D. G. Marquis, 1940, p. 176: 'The basic facts of stimulus equivalence and response equivalence are not limited in application to conditioned responses, but are true of reflexes and of complex voluntary responses. Every response is elicitable not just by one stimulus but by a *class* of stimuli. Correspondingly, every stimulus elicits, not just one response, but one of a *class* of responses.' (Italics ours).
+[25] H. Klüver, 1933, especially pp. 330–332; 1935, p. 109; and 1949, p. 404. A clear statement is also to be found in E. R. Hilgard and D. G. Marquis, 1940, p. 176: 'The basic facts of stimulus equivalence and response equivalence are not limited in application to conditioned responses, but are true of reflexes and of complex voluntary responses. Every response is elicitable not just by one stimulus but by a *class* of stimuli. Correspondingly, every stimulus elicits, not just one response, but one of a *class* of responses.' (Italics ours).
 <br>
 
 [26] C. T. Morgan, 1943, p. 514.
@@ -761,7 +761,7 @@
 [33] Very characteristic in this connexion is the categorical statement by M. Planck, 1949 (1941), p. 87, that the experiences of the different sensory fields 'are totally different from each other, and have initially nothing in common. There is no immediate, direct bridge between the perception of colours and the perception of sounds. An affinity, such as may be assumed by many art lovers to exist between a certain shade of colour and a certain musical pitch, is not directly given but is the creation, stimulated by personal experiences, of our reflective powers of imagination.' The fact seems to be the other way round that sophistication makes us overlook what is obvious to naïve experience.
 <br>
 
-[34] On this and the following see G. M. Hartmann, 1935, pp. 141– 151.
+[34] On this and the following see G. M. Hartmann, 1935, pp. 141–151.
 <br>
 
 <details>
@@ -791,7 +791,7 @@
 1.64. These intermodal relations may occasionally be so strong that different sensations belonging to one modality may regularly be accompanied by the experience of qualities belonging to another modality, as in the case of colour-hearing and other instances of synaesthesia. There is some evidence that these synaesthetic modes of perception are particularly strong in relatively early stages of mental development, and that our habit of thinking of particular colours as primarily belonging to the range of colours, or of a tone primarily as being one of a range of tones, is the produce of a comparatively late and abstract attitude.<sup>[36]</sup>
 <br>
 
-[36] H. Werner, 1948, p. 86. On Synaesthesia see also H. Kleint, 1940, pp. 56– 61, K. Goldstein, 1939, p. 267 and for bibliographies of the extensive literature on the subject, F. Mahling, 1926, A. Argelander, 1927, and A. Wellek, 1931.
+[36] H. Werner, 1948, p. 86. On Synaesthesia see also H. Kleint, 1940, pp. 56–61, K. Goldstein, 1939, p. 267 and for bibliographies of the extensive literature on the subject, F. Mahling, 1926, A. Argelander, 1927, and A. Wellek, 1931.
 <br>
 
 <details>
@@ -922,5 +922,173 @@
 <details>
 <summary></summary>
 虽然我们同意行为主义者对早期心理学完全集中于有意识事件的责难，但是行为主义者在努力消除意识时，自己又走向另一个极端，在意识问题上，行为主义者企图消灭心理现象所特有的、由于心理质的秩序（qualitative order）的存在所产生的问题。但是正如我们将看到的，即使只解释可观察的行为，这个问题也不容忽视。
+</details>
+<br><br>
+
+## 7. The Denial or Disregard of Our Problem by Behaviourism
+
+<details>
+<summary></summary>
+行为主义对我们问题的否定或忽视
+</details>
+<br><br>
+
+1.75. It will help to bring out more clearly the precise meaning of our problem if we contrast our approach with that of two other points of view which require either less or more of any explanation of sensory perception than our statement of the problem demands. This and the next section will accordingly be devoted to an examination, firstly, of the views of a school of thought which either explicitly denied the existence of our problem, or at least proceeded as if it did not exist; and, secondly, to the consideration of an opposite point of view which would probably maintain that even if a complete answer to our problem were achieved, there would still remain unsolved a significant problem concerning the 'absolute' or 'intrinsic' nature of sensory qualities.
+<br>
+
+<details>
+<summary></summary>
+如果把我们的方法同另外两种观点的方法对照，将有助于更加清晰地表述我们的问题的准确含义。这另外两种观点，相对于我们的问题陈述所需要的、对感知的解释而言，要求对感知作出更多或更少的解释。相应的，本节和下一节将分别考察这两种观点：第一种学派的观点或者明确地否定我们所提出问题的存在，或者至少在论述时就当它不存在；相反，第二种学派的观点则绝然相反，它大概认为，即使我们的问题获得了完满的回答，还是解决不了感觉质的“绝对”或“内在”本质等重大问题。
+</details>
+<br><br>
+
+1.76. The point of view which denies, at least by implication, that ours is a genuine problem is (or was?) represented mainly by the classical behaviourists<sup>[42]</sup> and by similar schools aiming at a strictly 'objective' psychology. These schools maintained that psychology can entirely dispense with any knowledge of the subjectively experienced mental qualities, and that it ought to confine itself to the study of bodily responses to physical stimuli.
+<br>
+
+[42] By 'Behaviourism' we shall mean throughout this discussion not only the original doctrines of J. Watson but also the views represented in the nineteen-twenties and early 'thirties by men like E. B. Holt, A. P. Weiss, E. C. Tolman, W. S. Hunter and particularly K. S. Lashley, who in 1923 defined the position by the statement that 'the behaviourist denies sensations, images, and all other phenomena which the subjectivist claims to find by introspection.' More recently this radically objectivist attitude has been greatly modified and one may doubt whether the Lashley who (1942, p. 304) has 'come to doubt that any progress will be made towards a genuine understanding of nervous integration until the problem of equivalent nervous connexions, as it is more generally termed , of stimulus equivalence, is solved,' can still be described as a behaviourist. See also K. W. Spence, 1948, p. 67.
+<br>
+
+<details>
+<summary></summary>
+认为本问题不是一个真问题，或至少隐含地这样认为——这主要是（或曾经是？）经典行为主义者<sup>[42]</sup> 及一些相近学派的观点，这些学派的目标是建立严格“客观的”心理学。它们坚持认为，心理学应当完全抛弃任何基于主观感受到的心理质的知识，仅限于研究身体对物理刺激的反应。
+<br><br>
+[42] 整个讨论所说的“行为主义”，不仅是指J. Watson的原始信条，而且指20世纪20年代和30年代早期的一些学者如E. B. Holt，A. P. Weiss，E. C. Tolman，W. S. Hunter等所代表的观点，尤其是K. S. Lashley，他在1923年给这种立场下过定义：“行为主义者否认感觉、意象以及所有其他的主观主义者声称通过内省所发现的现象。”这种激进的客观主义态度近来已发生很大修正，有人可能怀疑，说如下这段话的Lashley还算不算一个行为主义者——Lashley，1942年，第304页，“我开始怀疑，在刺激等效的、更一般命名的等效神经连接问题解决之前，对于神经整合的真正的理解能有任何进展。”又见 K. W. Spence，1948年，第67页。
+</details>
+<br><br>
+
+1.77. All the schools of psychology which thus claim to confine themselves to observed physical facts, are, however, in fact, always and inevitably inconsistent in their procedure: they never really avoid using knowledge which according to their professed principles they have no right to use. They almost invariably describe the external stimuli which elicit behaviour not in terms of their physical properties but in terms of their sensory attributes. They naïvely accept as a fact not requiring explanation that different minds treat as equal, similar, or different, groups of stimuli, which physically are not such but merely appear so to our senses.
+<br>
+
+<details>
+<summary></summary>
+然而，所有声称仅限于观察物理事实的心理学学派，一直是、并且事实上总是不可避免地在他们的工作程序上前后不一致的：他们从未真正地避免采用那些根据其公开声称的原则他们无权使用的知识。他们几乎总是用感觉属性（sensory attributes）、而不是用物理属性（physical properties）来描述引起行为的外部刺激。他们天真地把下面的现象当作一个事实接受下来而没有要求进一步的解释：各种不同的心智把一些刺激当作相同、相似或不同的，但这些刺激只是对我们的感觉来说看上去如此，在物理上并非如此。
+</details>
+<br><br>
+
+1.78. The adherents of these schools, in other words, treat as something not requiring explanation the fact that stimuli, which to their senses appear similar, will also appear so to others; and they do this in spite of our knowledge that physically these stimuli may be very different events and in fact may have nothing in common except that very circumstance that whenever they act on us or other people they will evoke the same sensations (and/or responses). They disregard, in other words, the very phenomenon which raises the problem of the existence of a peculiar mental order.
+<br>
+
+<details>
+<summary></summary>
+换言之，这些学派的信奉者认为无须解释这一事实：在他们感觉相似的刺激，对别人来说也相似。他们仍然坚持这样做，尽管已有的知识显示，这些刺激在物理上可能是很不相同的事件，并且实际上，这些事件除了总是能在特定的环境中只要作用于我们或其他人而激起同样的感觉（和/或反应）以外，在物理上可能完全不同。换言之，他们忽视了现象自身，而正是现象提出了特定的心理秩序的存在的问题。
+</details>
+<br><br>
+
+1.79. It might therefore be said that behaviourism, from its own point of view, was not radical and consistent enough, since it took for its starting point a picture of the external world which was derived from our naïve sense experience, instead of taking, as it ought to have done, one obtained from the physical sciences which describe the objective properties of this world. If the behaviourists had been consistent in their desire to take no notice of the qualitative order of their own sense experience, they ought to have started by studying the effects on the organism of physical events of a certain kind, e.g., of light waves of a certain frequency, and then have proceeded to establish experimentally to which of these different physical stimuli the individual responded in the same and to which he responded in a different manner. Before going any further they ought, in other words, to have built up experimentally that classification of the different stimuli which our senses effect.<sup>[43]</sup>
+<br>
+
+[43] Cf., F. A. Hayek, 1943, pp. 34–39.
+<br>
+
+<details>
+<summary></summary>
+因此，可以说，行为主义的观点，按照它自己的观点，不够彻底和一贯，因为，它从一开始就接受了来自我们单纯的感觉经验的外部世界图像，而不是像它应该做的那样，从描述世界客观属性的物理学中取得外部世界的描绘。如果行为主义者忠实贯彻其理论诉求（即完全无视他们自己的感觉经验的质的秩序），就应当从研究某种物理事件（比如某种频率的光波）对于有机体的效果出发，然后向前推进，以实验的方法揭示有机体对哪些物理刺激作相同或不同的反应。换言之，在任何进一步研究之前，他们应当通过实验建立对不同刺激进行分类（这种分类受到我们的感觉的影响）。<sup>[43]</sup>
+<br><br>
+[43] 参见F. A. Hayek，1943年，第34页至第39页。
+</details>
+<br><br>
+
+1.80. Behaviourists, however, did not seriously try doing anything of the kind. They uncritically accepted the fact that things which are physically different appear alike to our senses, and that things which are physically the same sometimes appear different, or that different things may appear to differ from each other in a manner which is in no way commensurable with the physical differences which objectively exist between them; and they appeared to see no problem in the fact that other organisms classify stimuli in the same manner as we do ourselves, or in a manner different from it.
+<br>
+
+<details>
+<summary></summary>
+然而，行为主义者并没有认真地尝试做任何这样的事情。他们不加批判地接受了如下事实：物理上不同的事物我们却感觉相似，以及物理上相同的事物却感觉不同，或者不同的物理事物感觉也不同，但是感觉的差异和物理上的（客观）差异之间又绝不能等量齐观。其他有机体以跟我们或同或异的方式对刺激作分类，对于这一事实，他们似乎看不出有什么奇怪或不妥。
+</details>
+<br><br>
+
+1.81. This curious blindness to an important problem does not always show itself as blatantly as in the instance reported by W. Köhler in which a behaviourist insisted on referring to a 'female' as 'a stimulus' to a male bird.<sup>[44]</sup> The error in this instance does not lie merely, as Köhler suggests, in the fact that it involves 'closing one's eye to the problem of gestalt and organization.' It appears already in the disregard of the fact that physically different stimuli affecting different receptors produce the same or similar sensory qualities and therefore are treated as being the same, and in pretending at the same time that sensory qualities do not enter at all into their considerations. (The language of the behaviourist in this instance could be justified only if he meant to imply that the female was always recognized through the same physical stimulus, such as a certain smell, or rather by the stimulation of certain organs of olfaction by definite chemical substances.)
+<br>
+
+[44] W. Köhler, 1929 p. 180: 66. C.f., Also E. G. Boring, 1930, p. 121: 'Green light of 505 millimicrons wave-length may be a stimulus but my grandmother is not a stimulus', and W. Metzger, 1941, p. 283.
+<br>
+
+<details>
+<summary></summary>
+对这个重要问题的奇怪的盲点，在W. Köhler所报告的例子中表现得格外突出。一位行为主义者坚持把“雌性”当作对雄鸟的“一个刺激”<sup>[44]</sup>。此例中的错误，正像Köhler所说的那样，并不仅仅存在于“对于格式塔和组织的问题视而不见”。他的错误始于对下面事实的忽视：物理上不同的刺激，作用于不同感受器，产生同样或相似的感觉质，并因此被当作是相同的，而与此同时，作者还假装感觉质完全没有进入他们的考虑。（在这个例子中，仅当雌性总是以同一物理刺激如某种气味，或总是通过一定的化学物质对嗅觉器官的刺激被识别时，行为主义者的说法才是站得住脚的）
+<br><br>
+[44] W. Köhler，1929年，第180页：66. 另见E. G. Boring，1930年，第121页：“505 毫微米的绿光可以是一个刺激，但我的祖母不是”，以及 W. Metzger，1941年，第283页。
+</details>
+<br><br>
+
+1.82. It would involve the same disregard of the central problem if, e.g., two red spots reflected on different parts of the retina, or the same temperature affecting different parts of the body, were treated as representing the same stimulus. In treating as the same kind of event all events which appear to us to possess the same sensory qualities, behaviourism tacitly assumes the existence of the whole order of such qualities which at the same time it pretends to ignore.
+<br>
+
+<details>
+<summary></summary>
+在下列例子中，同样存在着对于中心问题的忽视：当两个红色的斑点反射到视网膜的不同部分，或同样的温度作用于身体的不同部位时，行为主义者将其视为相同的刺激。在把那些在人们看来拥有相同的感觉质的事件视为同一种事件的时候，行为主义者已经悄悄地假设了这种质的整个秩序的存在，与此同时又假装这个秩序并不存在。
+</details>
+<br><br>
+
+1.83. This acceptance as data of the sensory qualities as they are known to most men from their subjective experience is indeed inevitable in the study of any complex behaviour. But it is only because, while thus accepting them, the behaviourists at the same time deceived themselves about the true character of their procedure, that they avoided the main problem which psychology has to face. If they had been more radical and more consistent in their efforts to link up psychology with the world of physical science, they would have discovered<sup>[45]</sup> that their attempt to explain behaviour without reference to subjective sensory qualities could not be consistently carried through unless it was first shown what determined that system of sensory qualities.
+<br>
+
+[45] As they ultimately did—see the passage from Lashley quoted to 1.76 above. One might indeed date the end of behaviourism at the time of a general recognition of the central importance of the problem of equivalence of stimuli, i.e., soon after the appearance of H. Klüver, 1933.
+<br>
+
+<details>
+<summary></summary>
+把大多数人主观经验中获知的东西当做感觉质的材料（data），在研究复杂行为时，这种做法的确无可避免。只是行为主义者在这样做的同时，却对其研究程序的真正性质抱有自欺欺人的看法，才因此错失了心理学必须面对的主要问题。如果行为主义者在连接物理科学和心理学的努力中更加彻底一些，他们是会发现<sup>[45]</sup>，除非先说明什么决定了那个感觉质系统，否则，解释行为而不参考主观感觉质的尝试，不可能贯彻始终。
+<br><br>
+[45] 就像他们最终所做的那样——见上文1.76所引用的Lashley的一段话。确实可以认为，在刺激等效问题的核心重要性得到普遍承认以后——即在H. Kltver（1933年）出现后不久——行为主义就结束了。
+</details>
+<br><br>
+
+1.84. Like many of the traditional schools of psychology, behaviourism thus treated the problem of mind as if it were a problem of the responses of the individual to an independently or objectively given phenomenal world; while in fact it is the existence of a phenomenal world which is different from the physical world which constitutes the main problem. Behaviourism merely appeared to avoid the problem of mind by confining itself to the study of man's behaviour in the phenomenal world and by thus treating the main manifestation of mind as a datum rather than as something requiring explanation.
+<br>
+
+<details>
+<summary></summary>
+因此，正如许多传统心理学流派一样，行为主义把心智问题当成是个体对独立的或客观给定的现象世界的反应问题，而事实上，正是一个有别于物理世界的现象世界的存在，构成了一个主要问题。行为主义自我设限，只研究人在现象世界中的行为，并因此把心智的主要表现当作资料（datum），而不是当作有待解释的东西，因而逃避了心智问题。
+</details>
+<br><br>
+
+1.85. Although no behaviourist ever consistently adhered to what are the professed principles of his school, and although, if he had, he would never, in the present state of knowledge, have got on to the phenomena in which he was interested, it will be instructive briefly to consider what a consistently 'objectivist' study of behaviour would have to be like. It will then be seen that even if the behaviourists had succeeded in carrying out their programme, there would still remain a problem of mind requiring an answer.
+<br>
+
+<details>
+<summary></summary>
+虽然从来没有哪一个行为主义者一贯地坚持该学派所声称的原则，并且，即使真的有人这样做了，按照目前的知识状态，也无法触及（心理学）所感兴趣的现象，但在这里简单考虑一下一个彻底的“容观主义者”所作的行为研究是什么样的，倒也不无启发。此后就会看到，即使行为主义者成功地实施了他们的方案，心智问题仍然有待回答。
+</details>
+<br><br>
+
+1.86. In the first instance, much knowledge that we undoubtedly possess but which is not derived from experimental evidence—such as the knowledge that we are likely to respond in the same manner to different physical stimuli which produce the same sensation—would have to be strictly excluded from such a study of human behaviour. The first task of such a consistently objectivist approach would therefore have to be to ascertain experimentally what to us is the starting point of all knowledge, namely the phenomenal order in which the different stimuli appear in our mind.
+<br>
+
+<details>
+<summary></summary>
+首先，我们毫无疑问地拥有很多、并非源自实验证据的知识，比如我们可能以相同的方式对产生相同感觉的不同物理刺激作出同样反应的知识，必须被严格排除在人类行为的研究之外。因此，这种彻底的客观主义立场的首要任务是，必须经由实验查明，什么是我们所有知识的起点，也就是说什么是各种刺激呈现于我们的心智所构成的现象秩序。
+</details>
+<br><br>
+
+1.87. It is at least not inconceivable, although not likely, that by proceeding thus we might in the course of time succeed in reconstructing approximately that grouping of the stimuli which our senses perform. We might then be able to list all the different physical stimuli which, acting on particular receptors and under particular conditions, produce the same sensations (or have always the same influence on the response), and also to reconstruct all the different conditions under which (and all the different respects with regard to which) the several stimuli produce different effects. In other words we might, starting from the physical order of events, experimentally reconstruct the phenomenal order in which these events are reproduced by our senses.<sup>[46]</sup>
+<br>
+
+[46] This would require more than that co-ordination of the dimensions of individual stimuli and the dimensions of the various 'elementary' sensory qualities which recently has been successfully attempted , especially with regard to hearing, by S. S. Stevens, 1934. It would require a similar co-ordination also for the instances where the same stimulus in different combinations with others produces different sensations.
+<br>
+
+<details>
+<summary></summary>
+通过逐步推进，我们最终可以成功地大致推想出我们的感觉对于刺激所进行的分类，要做到这一点尽管不太可能，但至少是可以设想的。然后，我们可以列出所有不同的物理刺激，这些不同物理刺激在特定条件下，作用于一些特定感受器，可以产生相同感觉（或者总是对反应施加同样的影响），我们也可以重建几个刺激产生不同效果的所有不同条件（及与这些条件相关的所有方面）。换言之，我们可能从事件的物理秩序开始，通过实验来重构那些由我们的感官再现的事件所构成的现象的秩序。<sup>[46]</sup>
+<br><br>
+[46] 这不仅要求在单个刺激的一些维度和各“基本”感觉质的一些维度之间的协调——这种协调最近已经被S. S. Stevens，1934年成功地尝试了，尤其是听觉。对于同样的刺激同其他刺激的不同混合产生不同的感觉的一些情形，它也要求一个相似的协调。
+</details>
+<br><br>
+
+1.88. This would be merely the first task which a psychology would have to undertake which took the basic idea of behaviourism literally. Only after completing this task could it at least undertake to link directly observable behaviour and physical stimuli. And in order to be quite consistent it would have to define not only the stimuli but also behaviour in strictly physical terms. We need not inquire at this stage whether it is conceivable that this task should ever be fully completed. (We shall later give reasons why we think that this is impossible.) At this point we are concerned with the question whether, even if this task were achieved, there would still remain a problem of the kind with which we are here concerned.
+<br>
+
+<details>
+<summary></summary>
+对于严格遵循行为主义基本精神的心理学来说，这仅仅是第一步。在完成这一步之后，严格的行为主义心理学至少能够建立可观察行为和物理刺激之间的直接联系。为了保持概念的高度一致，严格的行为主义心理学不仅要用严格的物理术语来定义刺激，而且要用严格的物理学术语来定义行为。在这一阶段，我们尚无须深究该任务全部完成的可能性（后文将给出它不可能的原因）。这里我们关心的问题是，即使它能够完成，是否还遗留了某种我们所关心的问题。
+</details>
+<br><br>
+
+1.89. A solution of that problem would show us what the apparatus of perception does in response to particular stimuli, but not how it does it. Even if we had established a correspondence between all the observed combinations of stimuli and the resulting sensations, we should still be ignorant of the mechanism by which the one kind of order is translated into the other. Our knowledge would be purely descriptive in the sense that it would be confined to a knowledge of the correspondence between observed stimuli and observed responses. We should not possess a theory from which we could derive new conclusions which could be empirically tested.
+<br>
+
+<details>
+<summary></summary>
+完成上述任务，只表明感知器官（apparatus of perception）对于特定刺激的反应是什么，但是并不知道它是怎样做的。即使我们在所有可观察的刺激组合与所导致的感觉之间建立了对应关系，我们仍然不知道一种秩序（译注：物理秩序）转变为另一种秩序（译注：感觉的秩序）的机制。我们的知识还只是描述性的，因为它只不过是可观察刺激和可观察反应之间的对应。我们尚不拥有一种能推出可检验结论的理论。
 </details>
 <br><br>
