@@ -888,7 +888,7 @@
 </details>
 <br><br>
 
-1.72. While it has been inevitable that in introducing our problem we started from the conscious experience of sensory qualities, this proves now to be only one particular aspect of a wider problem. In the further discussion we shall treat conscious experience as merely a special instance of a more general phenomenon, and speak of mental phenomena whenever we deal with any events which are ordered on principles analogous to those revealed by conscious experience. All further consideration of the peculiar additional attributes which a mental event in this sense must possess in order to be described as 'conscious' will be postponed to a later stage ( Chapter VI ).
+1.72. While it has been inevitable that in introducing our problem we started from the conscious experience of sensory qualities, this proves now to be only one particular aspect of a wider problem. In the further discussion we shall treat conscious experience as merely a special instance of a more general phenomenon, and speak of mental phenomena whenever we deal with any events which are ordered on principles analogous to those revealed by conscious experience. All further consideration of the peculiar additional attributes which a mental event in this sense must possess in order to be described as 'conscious' will be postponed to a later stage (Chapter VI).
 <br>
 
 <details>
@@ -912,7 +912,7 @@
 <br><br>
 [40] 参见E. B. Holt，1937年，第41页：“每个心理学流派肯定自Herbart时代之前就已经发现，到目前为止，必须被称作‘心理的’更大部分的感觉、观念和过程，从未成为明显有意识的：它们并未被感知，也不能通过现在所知道的任何内省过程被感知。”又见Holt引用S. Freud（1918年）第9页的一段话，后者说：“心理过程本身是无意识的，有意识只是整个大脑生活的孤立活动和片段。”也参见E. G. Boring（1948年）关于“无意识心智”术语的用法。
 <br><br>
-[41] J. G. Miller，1942年，第24页以下给出了鉴别（identification）“心理”和“有意识”的几个例于。C. J. Herrick，1926年，第280页说，“这里所采用的意识的动态观点，使得如‘无意识心智’这样的表达是不可能和自相矛盾。”H. Head，1920年，卷II，第747页说：“感觉这个术语严格来说，要求意识的存在。“M. Planck，1949年，第66页也描述了“关于无意识的或者下意识的大脑的科学”是“用语矛盾，一种自相矛盾。”
+[41] J. G. Miller，1942年，第24页以下给出了鉴别（identification）“心理”和“有意识”的几个例子。C. J. Herrick，1926年，第280页说，“这里所采用的意识的动态观点，使得如‘无意识心智’这样的表达是不可能和自相矛盾。”H. Head，1920年，卷II，第747页说：“感觉这个术语严格来说，要求意识的存在。“M. Planck，1949年，第66页也描述了“关于无意识的或者下意识的大脑的科学”是“用语矛盾，一种自相矛盾。”
 </details>
 <br><br>
 
