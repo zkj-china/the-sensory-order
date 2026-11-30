@@ -833,3 +833,94 @@
 [37] 这是E. G. Boring，1942年，第27页给予E. M. von Hornbostel的感觉的统一的概念的阐释.
 </details>
 <br><br>
+
+## 6. The Order of Sensory Qualities Not Confined to Conscious Experience
+
+<details>
+<summary></summary>
+感觉质的秩序并不仅限于有意识经验
+</details>
+<br><br>
+
+1.68. We have so far assumed that the reader is familiar with the system of sensory qualities from his own conscious experience of these qualities. This, however, is not to be understood to mean that this particular classification of events appears only in our subjective experience. Of course we know this system of qualities from this source. But just as experience tells us that in their relations to each other things do not always resemble each other or differ from each other in the same manner as they seem to be alike or different to us, so we also learn that what appears alike or different to us usually also appears alike or different to other men. Beyond this, it seems clear that not only other men in their conscious action, but both we and others in unconscious action, and also animals, treat as alike or different not what is so in the physical sense, but more or less what in our own conscious experience appears to us to be so. In other words, the order of sensory qualities, once it is known, can be recognized as present in actions which are not directed by consciousness or by a human mind.
+<br>
+
+<details>
+<summary></summary>
+到目前为止，我们假设读者通过他们有意识的经验而熟悉感觉质系统。然而这不应理解为，这种对事件的特定分类方式（译注：感觉质系统）只存在于我们的主观经验（subjective experience）中。当然，我们是从主观经验来了解感觉质系统。但是，正如经验所告诉我们的，事物在彼此关系方面的相似或相异，同时，事物也给我们呈现出相似或不同，但是这两方面所采取的（区分/分类）方式并不总是一致。我们也知道，在我们看来相似或不同的东西，在他人看来通常也是如此。除此之外，似乎很清楚，不仅在他人的有意识行动中，而且在我们和其他人的潜意识中，甚至也包括动物，当作相似或不同的东西，不是在物理意义上的相似或不同，而是，这些事物多多少少对我们的有意识的经验来说是相似或不同。换言之，我们一旦察觉了感觉质的秩序，就可以认为，它也存在于无意识活动及非人类的活动中。
+</details>
+<br><br>
+
+1.69. It would, of course, not be possible to discuss the phenomenal world with other people if they did not perceive this world in terms of the same, or at least of a very similar, order of qualities as we do. This means that the conscious mind of other people classifies stimuli in a manner similar to that in which our own mind does so, and that the different sensory qualities are for them related to each other in a manner which is similar to that which we know. In other words, although the system of sensory qualities is 'subjective' in the sense of belonging to the perceiving subject as distinguished from 'objective' (belonging to the perceived objects)—a distinction which is the same as that between the phenomenal and the physical order—it is yet inter-personal and not (or at least not entirely) peculiar to the individual.
+<br>
+
+<details>
+<summary></summary>
+当然，如果别人不能按照相同的或至少是相似的质的秩序来感知这个世界，我们就不可能同其他人讨论现象世界。这意味着，他人有意识的心智正如我们自己的心智，以类似的方式对刺激分类，他人所知道的感觉质的相互联系方式，同我们所知道的感觉质的联系方式相似。换言之，虽然感觉质系统属于感知主体而不属于“客体”（或被感知对象，主客体之间的区别就是现象秩序与物理秩序的区别），在此意义上它是“主观”的，然而感觉质系统并不是（或不完全是）个人所特有的，而是人际共有的（inter-personal）。
+</details>
+<br><br>
+
+1.70. Nor is the classification of stimuli in terms of sensory qualities confined to conscious experience. We know that both we and other people classify stimuli in our unconscious responses (or in responses to stimuli of which we do not become conscious) according to roughly the same principles as we do in our conscious action.<sup>[38]</sup> The order of sensory qualities exists therefore also outside the realm of consciousness. If, as we shall suggest, we identify with the realm of mental phenomena the range of events within which a classification in terms of sensory (and similar mental) qualities occurs, this realm extends far beyond the sphere of conscious events which merely constitute a special group within the more comprehensive class of mental events.
+<br>
+
+[38] For the fact that this applies even to responses to configurations see K. Lorenz, 1943, p. 323; and on subconscious discrimination (' subception') R. A. McCleary and R. S. Lazarus, 1949, p. 178.
+<br>
+
+<details>
+<summary></summary>
+按照感觉质对刺激的分类也不仅限于有意识的经验。我们知道，我们和他人都在无意识反应中对刺激分类（或者对我们没有意识的刺激作出反应），其原理和有意识行动大致相同<sup>[38]</sup>。感觉质的秩序因此也存在于有意识领域之外。正如我们所建议的，若把心理现象的领域界定为一个按感觉质（和类似的心理质）来（对事件）进行分类的事件范围，则心理现象可以大大地扩展到有意识事件组成的范围以外的领域，而有意识事件只是构成更广泛的心理事件范畴的一个特部分。
+<br><br>
+[38] 这一点甚至也适用于对于完形（configurations）的反应，这一事实见K. Lorenz，1943年，第323页，关于下意识的区分（“阈下知觉（subceprion）”）。见R. A. McCleary 和 R. S. Lazarus，1949年，第178页。
+</details>
+<br><br>
+
+1.71. It is possible, finally, to ascertain by various experimental methods that not only other men but also most higher animals classify stimuli according to an order which is similar to that of our own sensory experiences. It has even been shown that some animals, e.g., chicks in the famous Révész experiment,<sup>[39]</sup> are subject to the same optical illusions as men. We must therefore conclude that the general principles according to which the neural system of the higher animals classifies stimuli are, at least in their general outline, similar to those on which our own mind operates.
+<br>
+
+[39] G. Révész, 1924, and C. N. Winslow, 1933.
+<br>
+
+<details>
+<summary></summary>
+最终，有可能通过各种试验方法弄清，不但其他人，而且多数高等动物，也按照和我们类似的感觉经验的秩序，对刺激分类。甚至已有实验证明，某些动物，比如著名的Revesz 实验中的小鸡<sup>[39]</sup>，有着和人类同样的视觉幻觉。因此必须说，高等动物的神经系统对刺激分类的一般原理，至少就其大致轮廓而言，同人类心智的运作原理相似。
+<br><br>
+[39] G. Révész，1924年和C. N. Winslow，1933年。
+</details>
+<br><br>
+
+1.72. While it has been inevitable that in introducing our problem we started from the conscious experience of sensory qualities, this proves now to be only one particular aspect of a wider problem. In the further discussion we shall treat conscious experience as merely a special instance of a more general phenomenon, and speak of mental phenomena whenever we deal with any events which are ordered on principles analogous to those revealed by conscious experience. All further consideration of the peculiar additional attributes which a mental event in this sense must possess in order to be described as 'conscious' will be postponed to a later stage ( Chapter VI ).
+<br>
+
+<details>
+<summary></summary>
+虽然在导入我们的问题时，难免要从感觉质的有意识的经验出发，但是现在已经清楚了，这只是更加广泛的问题的一个特殊方面。在进一步讨论中，我们把有意识的经验仅当做更一般现象的一个特例，并且，只要我们涉及那些按照类似于有意识经验所揭示的原理进行整理排序的任何事件的时候，我们都会说它们是心理现象。至于一个心理事件只有在拥有何种特定额外的属性，才能被描述为“有意识的”问题，将留在后文考虑（第七章）。
+</details>
+<br><br>
+
+1.73. It has undoubtedly been unfortunate for the development of psychology that the distinguishing attribute of its object was so long considered to be the 'conscious' character of experience, and that no definition of mental events was available which was independent of this conscious character.<sup>[40]</sup> The sphere of mental events evidently transcends the sphere of conscious events and there is no justification for the attitude frequently met that either identifies the two or even maintains that to speak of unconscious mental events is a contradiction in terms.<sup>[41]</sup>
+<br>
+
+[40] Cf., E. B. Holt, 1937, p. 41: 'Every school of psychology since certainly before the time of Herbart has found that by far the greater portion of the sensations, ideas and processes which must be called “mental” never become explicitly conscious: they are not perceived and cannot by any known process of introspection be perceived.' Also the passage quoted by Holt from S. Freud, 1918, p. 9, where the latter says that 'mental processes in and of themselves are unconscious and the conscious are merely isolated acts and passages in the total life of the mind.' Cf., also E. G. Boring, 1948, on the use of the term 'unconscious mind.'
+<br>
+
+[41] Several examples of the identification of 'mental' and 'conscious' are given by J. G. Miller, 1942, pp. 24ff. C.J. Herrick, 1926, p. 280 says that 'the dynamic view of consciousness here adopted makes such expressions as “the unconscious mind” impossible contradictions.' H. Head, 1920, II, p. 747, states that 'sensation, in the strict sense of the term, demands the existence of consciousness.' M. Planck, 1949, p. 66 also describes a 'science of the unconscious or subconscious mind' as 'a contradiction in terms, a self-contradiction.'
+<br>
+
+<details>
+<summary></summary>
+长期以来，心理学研究对象的特点被认为是经验的“意识的”特性，没有一个独立于意识的关于心理事件定义<sup>[40]</sup>，这对于心理学的发展来说无疑是一种不幸。心理事件的范围显然大于有意识事件的范围，并且，没有理由证明下面两种常见的看法是正确的，一种看法认为心理事件和有意识事件是同一回事，另一种看法认为无意识心理事件这个名词就是自相矛盾的。<sup>[41]</sup>
+<br><br>
+[40] 参见E. B. Holt，1937年，第41页：“每个心理学流派肯定自Herbart时代之前就已经发现，到目前为止，必须被称作‘心理的’更大部分的感觉、观念和过程，从未成为明显有意识的：它们并未被感知，也不能通过现在所知道的任何内省过程被感知。”又见Holt引用S. Freud（1918年）第9页的一段话，后者说：“心理过程本身是无意识的，有意识只是整个大脑生活的孤立活动和片段。”也参见E. G. Boring（1948年）关于“无意识心智”术语的用法。
+<br><br>
+[41] J. G. Miller，1942年，第24页以下给出了鉴别（identification）“心理”和“有意识”的几个例于。C. J. Herrick，1926年，第280页说，“这里所采用的意识的动态观点，使得如‘无意识心智’这样的表达是不可能和自相矛盾。”H. Head，1920年，卷II，第747页说：“感觉这个术语严格来说，要求意识的存在。“M. Planck，1949年，第66页也描述了“关于无意识的或者下意识的大脑的科学”是“用语矛盾，一种自相矛盾。”
+</details>
+<br><br>
+
+1.74. But although we can agree with the Behaviourists in deploring the exclusive concentration of the older psychology on conscious events, they themselves, in their endeavour to get rid of consciousness have gone to the opposite extreme and with the problem of consciousness have tried to eliminate the problem of the existence of the qualitative order which is peculiar to mental phenomena. This problem, as we shall see, cannot be disregarded even if we want merely to account for observed behaviour.
+<br>
+
+<details>
+<summary></summary>
+虽然我们同意行为主义者对早期心理学完全集中于有意识事件的责难，但是行为主义者在努力消除意识时，自己又走向另一个极端，在意识问题上，行为主义者企图消灭心理现象所特有的、由于心理质的秩序（qualitative order）的存在所产生的问题。但是正如我们将看到的，即使只解释可观察的行为，这个问题也不容忽视。
+</details>
+<br><br>
