@@ -1,4 +1,4 @@
-# Chapter 1: An Outline of the Theory
+# Chapter 2: An Outline of the Theory
 
 <details>
 <summary></summary>
