@@ -461,3 +461,79 @@
 此类机器的一个实例是某种给穿孔卡片分类的统计机器，卡片上的穿孔代表统计数据。假如把打有同样数据的卡片视为同一事件，又假如机器被如此地构造，以至于它能把多个数据卡片形成的各种不同的组，放进相应的不同容器。这样，我们就拥有了一台执行了分类的机器。这里的分类也就是我们使用这个术语的含义。
 </details>
 <br><br>
+
+## 4. Multiple Classification
+
+<details>
+<summary></summary>
+多重分类
+</details>
+<br><br>
+
+2.39. In the kind of simple classification which we have just considered, any one of the individual recurrent events is always grouped with the same group of other events and with them only. But the same principle can effect what may be called multiple classification: at any moment a given event maybe treated as a member of more than one class, each of these classes containing also different other events, and a given event may also on different occasions be assigned to different classes according to the accompany events with which it occurs. The classification may thus be 'multiple' in more than one respect. Not only may each individual event belong to more than one class, but it may also contribute to produce different responses of the machine if and only if it occurs in combination with certain other events. Different groups consisting of different individual events may in this manner evoke the same response and the machine would then classify not only individual events but also groups consisting of a number of (simultaneous or successive) events. In this latter case the groups (or sequences) of individual events would as groups constitute the elements of the different classes.
+<br>
+
+<details>
+<summary></summary>
+在前述简单分类中，每个重复事件总是跟同一组的其他事件划分到一起，并且也只能和这些其他事件划分到一组。但是，按照同样的分类原则，还能实现一种或许可以称为“多重分类”的分类：在任何时刻，一个给定的事件，可能被划分到不止一个类，而每一类也包括其他不同事件，并且，一个给定的事件，根据伴随它而发生的其他事件，在不同场合下也许会被归入不同的类。因此，分类在几个方面都是“多重”的。不仅一个事件可以属于多个类，而且，当且仅当它跟某些其他事件联合发生时，它也可以导致机器产生不同的反应。由不同单个事件所组成的不同的组，可能以这种方式激发同样的反应，于是，机器不仅对单个事件分类，而且对大量（同时或相继）发生的事件所形成的一些组，再进行分类。在后一种情况下，单个事件构成的组（或序列），以组为单位，将成为类的元素。
+</details>
+<br><br>
+
+2.40. The first kind of multiple classification could be performed, for instance, by a machine similar to the first we have imagined if, instead of placing the balls into different receptacles, it were to show different signs, say lights of different colours, every time a ball is placed into it. A ball to which the machine responded by showing a red and a green light would then belong to two classes of balls, that of all balls evoking a red light and that of all balls evoking a green light. Or, in the case of the second kind of machine described before, which performs the classification by establishing connexions with different bells, each incoming signal might be passed on to more than one bell and belong accordingly to a corresponding number of different classes.
+<br>
+
+<details>
+<summary></summary>
+第一种类型的多重分类，可由同前面类似的机器执行。现在，稍有不同的是，机器不是把球放进不同的容器，而是显示不同的信号，比如不同颜色的灯，每次一个球放进去，就会触发不同颜色的灯亮。如果机器对一个球作出的反应是亮红灯和绿灯，则这个球同时属于这两个类，红灯类球包括所有触发红灯的球，而绿灯类球则包括所有触发绿灯的球。或者，类似于前面的第二种机器，如果一个传入的信号会被传递几个不同的铃，则该信号同时属于几个类。
+</details>
+<br><br>
+
+2.41. The second type of multiple classification would be represented by a machine whose responses depended not only on the individual events to be classified but also on the combinations in which they occurred. The classification of the groups of events by such a machine might be either additional to the classification of the individual events, or occur in the place of it, so that the individual event which, if it occurred in isolation, evoked say a green light, would not do so but contribute to produce a blue light if it occurred at the same time with, or within a short interval of certain other events.
+<br>
+
+<details>
+<summary></summary>
+第二种类型的多重分类中，机器的反应不仅取决于单个事件，而且取决于事件的组合。这种机器对成组事件的分类，既可能在各单个事件分类之外另行进行，也可能在单个事件分类中同时发生。比如，一个事件单独发生时，可能触发绿灯，但是，当它和其他事件同时发生，或者在短暂时间间隔内共同出现，它不会触发绿灯，而是触发蓝灯。
+</details>
+<br><br>
+
+2.42. We shall later (3.52–3.57) have to consider yet a third type of multiple classification: namely one in which successive acts of classification follow upon each other in relays, or on different 'levels': in this type the distinct responses which effect the grouping at a first level become in turn subject to a further classification (which also may be multiple in both the former senses). This is probably the most important characteristic of the particular kind of classificatory mechanism which the nervous system represents; but while we are merely concerned to bring out certain general principles, we shall disregard this aspect until the next chapter.
+<br>
+
+<details>
+<summary></summary>
+后文（见3.52~3.57）还会涉及第三种多重分类：即连续的分类行动相继进行，或者在多个“层次”上进行，在这种类型中，实现前一层次分组的差异性反应，转而，又被进一步分类（这种进一步分类，可以是前面两种意义上多重分类）。这可能是神经系统所代表的、特定种类的分类机制的最重要特征。但是目前我们只想提出某种一般原理，对此不作考虑，相关问题将在下一章讨论。
+</details>
+<br><br>
+
+2.43. In the system of classification in which we shall be interested the different individual events will be the recurrent impulses arriving through afferent fibres at the various centres of the nervous system. For the purposes of this discussion we shall have to assume that these individual impulses possess no significant individual properties which distinguish them from one another. They must be regarded initially as what the logician describes as an 'uninterpreted set of marks'. Our task will be to show how the kind of mechanism which the central nervous system provides may arrange this set of undifferentiated events in an order which possesses the same formal structure as the order of sensory qualities.<sup>[16]</sup>
+<br>
+
+[16] For a somewhat similar statement of the problems of the order of sensory qualities see R. Carnap, 1928.
+<br>
+
+<details>
+<summary></summary>
+在我们感兴趣的分类系统中，不同的单个事件将是经由传入纤维到达神经系统各个不同中心的脉冲。为了本讨论的目的，我们将必须假设，各单个脉冲之间并无重要的特性将其相互区分开来。它们在一开始必须被认为是一组被逻辑学家所谓的“无含义的记号集合（uninterpreted set of marks）”。我们的任务是要表明，中枢神经系统所提供的那种机制，如何按照如同感觉质的秩序那样的形式结构的秩序，把这样一组无差别的事件（译注：神经脉冲）加以整理<sup>[16]</sup>。
+<br><br>
+[16] 关于感觉质的秩序这个问题某种相似的陈述，见R. Carnap，1928年。
+</details>
+<br><br>
+
+2.44. Throughout the discussion of that neural apparatus of classification it will be important to keep in mind the distinction between the structural and the functional (or the static and the dynamic) aspect of that mechanism (2.20–2.31). The elements of the (anatomical) structure will be the different fibres; the element of the (physiological) process will be the impulses conducted by these fibres. It will be the impulses which (as individuals or groups) will be the object of the classificatory process.
+<br>
+
+<details>
+<summary></summary>
+在对神经分类器官的整个讨论中，非常重要的一点是要记住此种机制的结构与功能（或静态和动态）的区别（见2.20～2.31）。（解剖）结构的元素是神经纤维，（生理）过程的元素是神经纤维传导的脉冲。（个别的或者成组的）脉冲是分类过程的对象。
+</details>
+<br><br>
+
+2.45. Our task will thus be to show how these undifferentiated individual impulses or groups of impulses may obtain such a position in a system of relations to each other that in their functional significance they will resemble one another or differ from another in a manner which corresponds strictly to the relations between the sensory qualities which are evoked by them.
+<br>
+
+<details>
+<summary></summary>
+因此，我们任务是要说明，无差异的单个脉冲或者或脉冲组，怎样在一个相互关联的关系系统中获得某个特定位置，以至于这些单个脉冲或脉冲组，在它们的功能意义（functional significance）上，以彼此相似或相异的方式，严格与其所引起的感觉质之间的关系相对应。
+</details>
+<br><br>
