@@ -399,7 +399,7 @@
 <summary></summary>
 这里我们关注的现象，在心理学中一般以“区分”（discrimination）为题进行讨论，但是这个术语有些误导，因为它暗含着对所区分事件的物理差异的“辨识（recognition）”，而我们真正关注的是产生那些区别的过程。可能用到的、多数其他现成的词也存在同样的问题，例如“归类（sort out）”“区别（differentiate）”“分类（classify）”。看来，唯一不会引起误解的术语似乎是“分组（grouping）”<sup>[14]</sup>。
 <br><br>
-[14] J. H. Woodger，1929年，第291页以及各处，L. von Bertalanffy，1942年和同作者，1949年。
+[14] “分组”被G. H. Lewes，1880年，第三章，33和34节，问题III，在某种相似的意义上使用，更晚近的见J. Piaget，1947年。
 </details>
 <br><br>
 
