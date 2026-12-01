@@ -798,7 +798,7 @@
 <summary></summary>
 偶尔，这些跨模块的关系可能如此强烈，以至于一个感觉模块的各种感觉有规律地同其他模块的经验同时出现，就像在色听（colour-hearing） 和其他联觉（synaesthesia）的例子中所显示的那样。有些证据表明，这些认知上的牵连感觉模式在相对早期的心理发育阶段尤为显著，我们把特定的颜色首先划分到颜色领域，或者把音调首先划分到某一音调领域，这种思维习惯是相对较晚和相对抽象心态的结果。<sup>[36]</sup>
 <br><br>
-[36] H. Werner，1948年，第86页。关于牵连感觉又见H. Kleint，1940年，第56页至第61页，K. Glodstein，1939年，第267页，以及关于这个主题的广泛文献的一个参考书目见F. Mahling ( 1926年 ) ，A. Argelander（1927年）和A. Wellek（1931年）。
+[36] H. Werner，1948年，第86页。关于牵连感觉又见H. Kleint，1940年，第56页至第61页，K. Glodstein，1939年，第267页，以及关于这个主题的广泛文献的一个参考书目见F. Mahling（1926年），A. Argelander（1927年）和A. Wellek（1931年）。
 </details>
 <br><br>
 
@@ -863,7 +863,7 @@
 1.70. Nor is the classification of stimuli in terms of sensory qualities confined to conscious experience. We know that both we and other people classify stimuli in our unconscious responses (or in responses to stimuli of which we do not become conscious) according to roughly the same principles as we do in our conscious action.<sup>[38]</sup> The order of sensory qualities exists therefore also outside the realm of consciousness. If, as we shall suggest, we identify with the realm of mental phenomena the range of events within which a classification in terms of sensory (and similar mental) qualities occurs, this realm extends far beyond the sphere of conscious events which merely constitute a special group within the more comprehensive class of mental events.
 <br>
 
-[38] For the fact that this applies even to responses to configurations see K. Lorenz, 1943, p. 323; and on subconscious discrimination (' subception') R. A. McCleary and R. S. Lazarus, 1949, p. 178.
+[38] For the fact that this applies even to responses to configurations see K. Lorenz, 1943, p. 323; and on subconscious discrimination ('subception') R. A. McCleary and R. S. Lazarus, 1949, p. 178.
 <br>
 
 <details>

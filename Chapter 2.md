@@ -239,3 +239,144 @@
 因此，我们要将解释限定在这样一种“原理性的解释”，不仅是因为，从目前心理学和神经生理学的知识状况来看，似乎主要是需要一种解释有关现象如何产生的假说，而且是因为，对人类来说，要完全解释自身的思维过程是绝不可能的，因为（正如我们希望表明的）这种概念含有内在的矛盾。
 </details>
 <br><br>
+
+## 2. The Order of Sensory Qualities in Its Static and Its Dynamic Aspects
+
+<details>
+<summary></summary>
+感觉质的秩序的静态与动态方面
+</details>
+<br><br>
+
+2.20. It is necessary now to examine a little more carefully than we have yet done the character of the various 'relations'existing between the sensory qualities. It would seem at first as if the fact which we have pointed out (1.56–1.61), that these 'relations' possess themselves different qualitative attributes, would constitute an absolute obstacle to any attempt to reproduce an equivalent or isomorphous physical system built up from the known physiological processes, since in the latter case the different elements can be ordered solely by the one relation of cause and effect. We have provisionally met this difficulty by pointing out that differences in quality can also be reduced to differences in the effects, but it clearly needs yet more explicit consideration.
+<br>
+
+<details>
+<summary></summary>
+现在有必要更详细地考察存在于感觉质之间的各种“关系”的性质。乍看起来，正如已经指出的（见1.56~1.61），这些“关系”自身拥有不同质的属性（qualitative attributes），这样一个事实，似乎对于由已知的生理过程构建一个对等或同构的物理系统的努力，构成一个绝对的障碍，因为在生理过程中，各种元素只能唯一地按一种因果关系进行组织。当我们指出感觉质的差异可简化为效果差异时，我们暂时触及这个困难，但是现在显然要更明确地加以考虑。
+</details>
+<br><br>
+
+2.21. This problem is closely connected with what may be called the difference between the 'static' and the 'dynamic' aspect of the system of sensory qualities. We usually think of all the different sensory qualities as (at least potentially) existing at the same time, and it is this imagined simultaneous existence to which we refer when we speak of the 'static' aspect of the whole order. But as we have tried to show (1.38–1.55), all the questions which we can meaningfully ask about the differences between these qualities must necessarily refer to the different effects which in different combinations they will exercise on succeeding events: on how their appearance in a given situation affects our estimation of the other elements of the situation and so on. This is the system of qualities seen in its dynamic aspect. We shall later (2.44, 3.51, 5.42) see that the neural counterpart of the system of sensory qualities can similarly be regarded under the static aspect of an apparatus capable of performing the various discriminations, or dynamically by describing the various processes which it can perform.
+<br>
+
+<details>
+<summary></summary>
+这个问题，似乎同感觉质系统的“静态”“动态”两个方面的区别密切相关。我们通常设想所有不同的感觉质（至少是潜在地）同时存在。并且，当我们提及整个秩序的“静态”方面，正是指这种想象的感觉质同时并存。但是正如我们力图表明的（见1.38~1.55），关于感觉质之间的区别，真正有意义的必然是各种质的组合对后续事件的不同效果：在一个给定情境下各种感觉质的出现是怎样影响我们对那一情境中其他元素的估计，等等。这就是从动态方面所看待的感觉质系统。我们将在后文（见2.44、3.51、5.42）看到，感觉质系统所对应的神经系统也与之相似：从静态方面来说，它是执行区分的器官（apparatus），从动态方面来说，它可以描述为各种运行过程。
+</details>
+<br><br>
+
+2.22. Even when we imagine the system of sensory qualities as existing as a whole at a given moment, we do not mean that we ever have images of all the possible sensory qualities. What we mean when we think of that system as complete at any moment is that we could, as it were, run through it, proceeding from one quality to similar qualities, and by thus moving along all the possible dimensions, ultimately exhaust all possibilities. Even the 'static' system is thus in fact a sequence of images causally connected in complex ways.
+<br>
+
+<details>
+<summary></summary>
+即使我们把感觉质系统想象为某一时刻的整体存在物，也不等于说，我们拥有所有可能的感觉质的意象。在某一时刻把它当做整体，只不过是说，我们能游历（run through）它，从一个质出发到达与之相似的其他质，在所有可能的维度上一个接一个地移动，最终穷尽所有可能。因此，甚至可以说，感觉质的“静态”系统事实上就是以复杂的因果关系方式联结起来的一串意象。
+</details>
+<br><br>
+
+2.23. The validity of the contention that all that can become a problem are the different effects which the different qualities produce, will depend on what in this connexion we include under 'effects'. If, with the strict behaviourists, we were to confine the term 'effects' to externally observable behaviour (overt action or other peripheral responses) the contention could certainly not be defended. There is no justification, however, for that exclusive concentration on overt action which, under the influence of behaviourism, has been the fashion in psychology during the last thirty years. Physiological research during the same period has rather made it clearer than ever that we cannot hope to account for observed behaviour without reconstructing the 'intervening processes in the brain.'<sup>[9]</sup>
+<br>
+
+[9] G. T. Morgan, 1943, p. 476.
+<br>
+
+<details>
+<summary></summary>
+感觉质的效果的区别，是唯一有意义的问题——这个说法对不对，要看在这种背景中我们如何给“效果”一词下定义。如果像严格的行为主义者那样，认为“效果”仅限于可观察的外部行为（外显动作或其他外周反应），上述说法肯定站不住脚。然而，在行为主义的影响之下，仅仅关注外显动作，已经成为心理学在过去30年中的潮流，这种做法并无正当理由。同一时期的心理学研究，已经比以往任何时候更清楚地表明了，要是没有对“大脑中介过程”<sup>[9]</sup>（intervening process in the brain）的重构，解释观察到的行为是毫无希望的。
+<br><br>
+[9] C. T. Morgan，1943年，第476页。
+</details>
+<br><br>
+
+2.24. It would indeed be absurd to recognize differences in the responses only in so far as they manifest themselves in overt behaviour and to disregard our subjective knowledge of discrimination: not only because such an attempt could not be carried through consistently (1.84–1.88), but also because we know that the central nervous system provides an apparatus for just the kind of processes which, although they elude direct observation, can be shown to be necessary to bring about the observable results.<sup>[10]</sup> Any attempt to explain the distinction between sensory qualities in terms of peripheral responses was bound to fail, because there are no unique responses attached to particular stimuli. As we shall presently see, there is a process of multiple classification inserted between stimulus and response which makes it possible for the response to take account of the significance which the stimulus has in the context of other (external and internal) stimuli.
+<br>
+
+[10] C. C. Pratt, 1939, p. 147.
+<br>
+
+<details>
+<summary></summary>
+的确，认为反应的不同仅在于外显行为而与我们作出区分的主观知识无关，是荒谬的：不仅因为，这种看法其实难以始终如一地坚持（见1.84～1.88），而且因为，我们知道中枢神经系统正是这样一个过程的工具——该过程虽然不能直接观察，却是引起可观察行为所不可或缺的<sup>[10]</sup>。任何试图用外周反应（peripheral response）来解释感觉质的差别的努力都注定要失败，因为刺激和反应之间的对应并不是唯一的。我们将会看到，在刺激和反应之间有一个多重分类过程，该多重分类过程使得，对某刺激所作出的反应，要考虑到该刺激放在其他（内部和外部）刺激构成的情境中所具有的意义（siginificance）。
+<br><br>
+[10] C. C. Pratt，1939年，第147页。
+</details>
+<br><br>
+
+2.25. We shall have to show later (4.35–4.41) how this exclusive emphasis on peripheral responses is also misleading because, even in so far as peripheral responses contribute to the discrimination between stimuli, they can affect the further course of the mental processes only through the proprioceptive impulses (the 'feedback') by which they in turn are centrally recorded; even in these instances the decisive factors are therefore not the motor responses themselves, but the sensory impulses which they send back to the higher centres. We shall then see that it is also at least highly probable that, once a direct connexion has been established between the initial sensory impulse and the impulse recording the motor response evoked by it, the actual motor response becomes unnecessary for the continued functioning of this particular mechanism.
+<br>
+
+<details>
+<summary></summary>
+我们将要在后文表明（见4.35～4.41），这种仅仅关注外周反应如何也是一种误导。因为，即使能够利用外周反应的差异来区分不同的刺激的时候，这些外周反应也只能经由本体感觉脉冲（proprioceptive impulses）（反馈），来影响后续心理过程，并且，外周反应转而通过本体感受脉冲记录在中枢中。因此，即使在这些情形下，决定性因素，不是肌肉运动反应（motor responses）本身，而是回馈到较高级中枢的感觉脉冲。那么，我们应该可以看到，至少很有可能的是，在初始感觉脉冲和记录它所引起的肌肉运动反应的脉冲之间，一旦建立直接联结后，这种特定机制的继续运作就不再需要有实际的肌肉运动反应发生了。
+</details>
+<br><br>
+
+2.26. Once we include among the 'effects' of a stimulus all the intermediate links which may intervene between the stimulus causing a sensation and the overt response to it, the difficulty of defining sensory qualities in terms of their effects largely disappears. Whether we speak in terms of the physiological processes or in terms of the sensory qualities which they evoke, we shall find that the relevant differences between the individual events consist in the different immediate effects which they produce in different combinations. Each event or group of events will be distinguished from most others by the fact that it will evoke a particular set of other events. The ultimate overt response may thus be brought about *via* a long series of intermediate links which in the neural process cannot be directly observed but can only be reconstructed from what we know of the mental counterparts of these processes and of those marginal overt responses to which the latter lead.
+<br>
+
+<details>
+<summary></summary>
+如果说，一个刺激的“效果”包括了介于刺激和外显反应之间的所有中介连接（intermediate links），那么，用刺激的效果来定义感觉质的困难大部分消失了。无论是依据生理过程，还是依据生理过程所引起的感觉质，我们将发现，各事件之间的区别就在于它们以不同的方式结合起来所产生的直接效果不同。一个事件或一组事件能够和其他事件区别开来，在于这个事件或这组事件引发了一组特定的其他事件。因此，最终的外显反应可能经过很长的中间链条才发生。我们不可以在神经过程中直接看到这个中间链条，只能从我们所知的这些神经过程的心理对应物（译注：心理对应物，如意识、感觉等）和神经过程所引起的外显反应来推测。
+</details>
+<br><br>
+
+2.27. The apparent paradox that certain relations between non-mental events should turn them into mental events resolves itself as soon as we accept the definition of mind as a peculiar order. Any individual neural event may have physical properties which are similar or different from other such events if investigated in isolation. But, irrespective of the properties which those events will possess by themselves, they will possess others solely as a result of their position in the order of inter-connected neural events. As an isolated event, tested for its effects on all sorts of other such events, it will show one set of properties and therefore have to be assigned a particular place in the order or classification of such single events; as an element of the complete neural structure it may show quite different properties.
+<br>
+
+<details>
+<summary></summary>
+一旦把心智定义为一种特殊的秩序，那么，非心理事件之间的某些关系变为心理事件这种明显的悖论，就自我消解了。如果单独分别考察，任何一个神经事件可能和其他此类事件拥有或同或异的物理属性。但是，除了这种神经事件属性自身所有的属性外，这些神经事件还拥有仅仅由于它们在相互连接的神经事件所构成的秩序中的位置而获得的其他属性。作为一个单独孤立的神经事件，测试它作用于所有种类的其他此类事件所产生的效果，它将显示出一整套的属性，从而可以在这样的单个事件的分类（或秩序）中被分派某个特定位置，但是，这个神经事件作为完整神经结构中的一个元素（译注：element这里译为元素，或译为元件），这个神经事件可能显示很不同的属性。
+</details>
+<br><br>
+
+2.28. That an order of events is something different from the properties of the individual events, and that the same order of events can be formed from elements of a very different individual character, can be illustrated from a great number of different fields. The same pattern of movements may be performed by a swarm of fireflies, a flock of birds, a number of toy balloons or perhaps a flight of aeroplanes; the same machine, a bicycle or a cotton gin, a lathe, a telephone exchange or an adding machine, can be constructed from a large variety of materials and yet remains the same kind of machine within which elements of different individual properties will perform the same functions. So long as the elements, whatever other properties they may possess, are capable of acting upon each other in the manner determining the structure of the machine, their other properties are irrelevant for our understanding of the machine.<sup>[11]</sup>
+<br>
+
+[11] We are deliberately not using here the even greater number of examples of an order existing irrespective of the character of the elements of which it consists in which in any way mental factors are involved, such as, e.g., in the relation between a poem in its printed and in its spoken form, etc.
+<br>
+
+<details>
+<summary></summary>
+事件的秩序不同于单个事件本身的属性，同一事件秩序可以由性质迥异的元素所构成，这一点可以在许多领域得到证实。一群火蝇、一群飞鸟、大量的玩具气球或一队飞机可以展现同一运动模式。多种不同的材料可以制造出同一种机器，如一辆自行车、一台轧棉机、一台车床、一部电话交换机或一个加法运算器。在这些例子中，个别属性各异的元件发挥着同样的功能。不管这些元件拥有什么其他性质，只要它们能够以决定机器结构的方式相互作用，它们所拥有的其他属性对于我们理解这台机器就是无关的。<sup>[11]</sup>
+<br><br>
+[11] 我们在这里有意不使用更多的例子，这些例子都是说明一个秩序的存在，与组成这个秩序的、心理因素以任何方式被涉及的元素无关，比如一首诗的印刷形式和朗读形式，等等。
+</details>
+<br><br>
+
+2.29. In the same sense the peculiar properties of the elementary neural events which are the terms of the mental order<sup>[12]</sup> have nothing to do with that order itself. What we have called physical properties of those events are those properties which will appear if they are placed in a variety of experimental relations to different other kinds of events. The mental properties are those which they possess only as a part of the particular structure and which may be largely independent of the former. It is at least conceivable that the particular kind of order which we call mind might be built up from any one of several kind of different elements—electrical, chemical, or what not; all that is required is that by the simple relationship of being able to evoke each other in a certain order they correspond to the structure which we call mind.
+<br>
+
+[12] E. G. Boring, 1933, p. 233.
+<br>
+
+<details>
+<summary></summary>
+同样，构成心理秩序<sup>[12]</sup> 的基本神经事件的特性与心理秩序无关。我们所说的这些事件的物理属性，是指它们和其他事件被置于各种测试关系中，它们所表现出来的属性（译注：物理的效果取决于物体之间相互作用所产生的效果，心理的效果取决于物体作用于人所产生的效果）。而这些事件的心理属性，则是仅当其作为特定结构的一部分所拥有的、很大程度上独立于其物理属性的属性。至少可以设想，我们称为心智的这种特定的秩序，可能用几种元素（电子的、化学的或其他的元素）中的任何一种来构建，所需要的只是，这些元素（或元件）以某种秩序能够相互激发所构成的简单关系，对应于我们称为心智的结构。
+<br><br>
+[12] E. G. Boring，1933年，第233页。
+</details>
+<br><br>
+
+2.30. That a particular order of events or objects is something different from all the individual events taken separately is the significant fact behind the endless and unprofitable talk about 'the whole being greater than the mere sum of its parts'. Of course an order does not arise from the parts being thrown together in a heap, and one arrangement of a given set of parts may constitute something different from another arrangement of the same set of parts. An order involves elements plus certain relations between them, and the same order or structure may be formed by any elements capable of entering into the same relations to each other. The capacity of entering into such a relation is, of course, a property of the elements as much as any of those other properties which are irrelevant so far as the particular order is concerned. A particular order can exist as little without elements possessing that capacity, as the elements without the order in which they are related to each other would possess the particular significance which they have in that order. But it is only when we understand how the elements are related to each other that the talk about the whole being more than the parts becomes more than an empty phrase. All that theoretical biology has in this respect to say on the significance of structural properties as distinct from the properties of the elements, and about the significance of 'organization'<sup>[13]</sup>, is directly applicable to our problem.
+<br>
+
+[13] H. Woodger , 1929, p. 291 and passim; L. von Bertalanffy, 1942 and 1949.
+<br>
+
+<details>
+<summary></summary>
+各个单独事件或对象不同于它们所构成的特定秩序，这一重要事实，就是讨论很多却进展甚微的“整体大于部分之和”背后的东西。当然不是说，将各个部分信手堆砌就能得到一个秩序。同样的一组给定的部件，以不同方式安排将得到不同的秩序。一个秩序包括元素加上元素之间的关系。不管是什么元素只要能加入到同样的关系中相互联系，便构成同样的秩序或结构。当然，加入这种关系的能力，也是元素的性质之一（尽管这些元素还拥有其他的、与构成这种关系无关的性质）。缺少拥有那种进入能力的元素，特定的秩序几乎无法存在。反过来说，没有相互联系的秩序，单个元素也无法拥有其在该秩序中才会拥有的特定意义。然而，只有在理解了元素的相互联系以后，“整体大于部分之和”才不至于论为一句空话。在这方面，全部的理论生物学关于结构属性不同于元素属性的重要性，以及关于“组织” [13] 的重要性的看法，都可以直接用到我们的问题中来。
+<br><br>
+[13] J. H. Woodger，1929年，第291页以及各处，L. von Bertalanffy，1942年和同作者，1949年。
+</details>
+<br><br>
+
+2.31. The question which thus arises for us is how it is possible to construct from the known elements of the neural system a structure which would be capable of performing such discrimination in its responses to stimuli as we know our mind in fact to perform.
+<br>
+
+<details>
+<summary></summary>
+因此，向我们提出的问题就是：如何可能以神经系统的已知元素来建构一种、能够以不同反应来区分不同刺激的结构，而其区分刺激的方式恰如我们所知的我们的大脑实际所做的区分那样？
+</details>
+<br><br>
