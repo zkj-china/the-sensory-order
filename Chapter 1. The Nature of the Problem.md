@@ -1,4 +1,4 @@
-# Chapter 1: The Nature of the Problem
+# Chapter 1. The Nature of the Problem
 
 <details>
 <summary></summary>

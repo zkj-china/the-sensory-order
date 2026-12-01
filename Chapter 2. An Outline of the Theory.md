@@ -1,4 +1,4 @@
-# Chapter 2: An Outline of the Theory
+# Chapter 2. An Outline of the Theory
 
 <details>
 <summary></summary>
@@ -248,7 +248,7 @@
 </details>
 <br><br>
 
-2.20. It is necessary now to examine a little more carefully than we have yet done the character of the various 'relations'existing between the sensory qualities. It would seem at first as if the fact which we have pointed out (1.56–1.61), that these 'relations' possess themselves different qualitative attributes, would constitute an absolute obstacle to any attempt to reproduce an equivalent or isomorphous physical system built up from the known physiological processes, since in the latter case the different elements can be ordered solely by the one relation of cause and effect. We have provisionally met this difficulty by pointing out that differences in quality can also be reduced to differences in the effects, but it clearly needs yet more explicit consideration.
+2.20. It is necessary now to examine a little more carefully than we have yet done the character of the various 'relations' existing between the sensory qualities. It would seem at first as if the fact which we have pointed out (1.56–1.61), that these 'relations' possess themselves different qualitative attributes, would constitute an absolute obstacle to any attempt to reproduce an equivalent or isomorphous physical system built up from the known physiological processes, since in the latter case the different elements can be ordered solely by the one relation of cause and effect. We have provisionally met this difficulty by pointing out that differences in quality can also be reduced to differences in the effects, but it clearly needs yet more explicit consideration.
 <br>
 
 <details>
