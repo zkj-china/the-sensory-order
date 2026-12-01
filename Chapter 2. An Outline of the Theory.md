@@ -366,7 +366,7 @@
 
 <details>
 <summary></summary>
-各个单独事件或对象不同于它们所构成的特定秩序，这一重要事实，就是讨论很多却进展甚微的“整体大于部分之和”背后的东西。当然不是说，将各个部分信手堆砌就能得到一个秩序。同样的一组给定的部件，以不同方式安排将得到不同的秩序。一个秩序包括元素加上元素之间的关系。不管是什么元素只要能加入到同样的关系中相互联系，便构成同样的秩序或结构。当然，加入这种关系的能力，也是元素的性质之一（尽管这些元素还拥有其他的、与构成这种关系无关的性质）。缺少拥有那种进入能力的元素，特定的秩序几乎无法存在。反过来说，没有相互联系的秩序，单个元素也无法拥有其在该秩序中才会拥有的特定意义。然而，只有在理解了元素的相互联系以后，“整体大于部分之和”才不至于论为一句空话。在这方面，全部的理论生物学关于结构属性不同于元素属性的重要性，以及关于“组织” [13] 的重要性的看法，都可以直接用到我们的问题中来。
+各个单独事件或对象不同于它们所构成的特定秩序，这一重要事实，就是讨论很多却进展甚微的“整体大于部分之和”背后的东西。当然不是说，将各个部分信手堆砌就能得到一个秩序。同样的一组给定的部件，以不同方式安排将得到不同的秩序。一个秩序包括元素加上元素之间的关系。不管是什么元素只要能加入到同样的关系中相互联系，便构成同样的秩序或结构。当然，加入这种关系的能力，也是元素的性质之一（尽管这些元素还拥有其他的、与构成这种关系无关的性质）。缺少拥有那种进入能力的元素，特定的秩序几乎无法存在。反过来说，没有相互联系的秩序，单个元素也无法拥有其在该秩序中才会拥有的特定意义。然而，只有在理解了元素的相互联系以后，“整体大于部分之和”才不至于论为一句空话。在这方面，全部的理论生物学关于结构属性不同于元素属性的重要性，以及关于“组织”<sup>[13]</sup> 的重要性的看法，都可以直接用到我们的问题中来。
 <br><br>
 [13] J. H. Woodger，1929年，第291页以及各处，L. von Bertalanffy，1942年和同作者，1949年。
 </details>
@@ -378,5 +378,86 @@
 <details>
 <summary></summary>
 因此，向我们提出的问题就是：如何可能以神经系统的已知元素来建构一种、能够以不同反应来区分不同刺激的结构，而其区分刺激的方式恰如我们所知的我们的大脑实际所做的区分那样？
+</details>
+<br><br>
+
+## 3. The Principle of Classification
+
+<details>
+<summary></summary>
+分类的原理
+</details>
+<br><br>
+
+2.32. The phenomena with which we are here concerned are commonly discussed in psychology under the heading of 'discrimination'. This term is somewhat misleading because it suggests a sort of 'recognition' of physical differences between the events which it discriminates, while we are concerned with a process which *creates* the distinctions in question. The same is true of most of the other available words which might be used, such as 'to sort out', 'to differentiate', or 'to classify'. The only appropriate term which is tolerably free from misleading connotations would appear to be 'grouping'.<sup>[14]</sup>
+<br>
+
+[14] 'Grouping' was used somewhat in this same sense by G. H. Lewes, 1880, Problem III, Chapter 3, §§ 33 and 34, and more recently by J. Piaget, 1947.
+<br>
+
+<details>
+<summary></summary>
+这里我们关注的现象，在心理学中一般以“区分”（discrimination）为题进行讨论，但是这个术语有些误导，因为它暗含着对所区分事件的物理差异的“辨识（recognition）”，而我们真正关注的是产生那些区别的过程。可能用到的、多数其他现成的词也存在同样的问题，例如“归类（sort out）”“区别（differentiate）”“分类（classify）”。看来，唯一不会引起误解的术语似乎是“分组（grouping）”<sup>[14]</sup>。
+<br><br>
+[14] J. H. Woodger，1929年，第291页以及各处，L. von Bertalanffy，1942年和同作者，1949年。
+</details>
+<br><br>
+
+2.33. For the purposes of the following discussion it will nevertheless be convenient to adopt the term 'to classify' with its corresponding nouns 'classes' and 'classification' in a special technical meaning. The next few paragraphs will serve solely to make precise the exact meaning in which we propose to use this term. We shall at first consider extremely simple processes of classification which will have little resemblance to the more complex kinds which are relevant to our main task. Our present purpose will be more to make clear what the principle of classification as such involves, than to show how it operates in the nervous system.
+<br>
+
+<details>
+<summary></summary>
+然而，为了服务于下面讨论的目的，出于方便起见，下文将以特定涵义使用“分类”（to classify）以及相应的名词“类（classes）”和“分类（classification）”这些术语。接下来的几段将专门用于厘清我们在使用这些术语的时候的确切含义。我们将首先考虑的是极其简单的分类过程，尽管这种分类与切近本主题的、更复杂分类过程相去甚远。在目前来说，我们更多的是要弄清楚涉及的分类的原理，而不是分类原理在神经系统中的如何运作。
+</details>
+<br><br>
+
+2.34. By 'classification' we shall mean a process in which on each occasion on which a certain recurring event happens it produces the same specific effect, and where the effects produced by any one kind of such events may be either the same or different from those which any other kind of event produces in a similar manner. All the different events which whenever they occur produce the same effect will be said to be events of the same class, and the fact that every one of them produces the same effect will be the *sole* criterion which makes them members of the same class.
+<br>
+
+<details>
+<summary></summary>
+我们用“分类”指一个过程，在其中，在每种场合下某个重复发生的事件必定产生同样的效果，同时，在每一种场合下这些事件中的任何一种事件，所产生的所有效应，与任何其他一种事件以相似方式产生的效应，可能相同，也可能不同。所有效果相同的事件属于同类事件，换言之，事件所产生的效果是对事件归类的唯一标准。
+</details>
+<br><br>
+
+2.35. We may conceive of a machine constructed for the purpose of performing simple processes of classification of this kind. We can, for instance, imagine a machine which 'sorts out' balls of various size which are placed into it by distributing them between different receptacles. We will assume that no two balls have the same size so that size is merely a means of identifying the individual balls. Indeed we shall even assume that no two balls have any property in common which they do not share with every other ball in the set, so that there are not 'objective' similarities peculiar to the different members of any subgroup or class of these balls; any grouping of different balls by the machine which places them into the same receptacle will create a class which is based exclusively on the action of the machine and not on any similarity which those balls possess apart from the action of the machine.<sup>[15]</sup>
+<br>
+
+[15] J. Piaget, 1947, p. 45: 'Un concept de classe n'est psycholiquement que l'expression de l'identité de réaction du sujet vis-a-vis des objets qu'il reunit en une classe.'
+<br>
+
+<details>
+<summary></summary>
+我们可以想象建造一台、用于执行这种简单分类过程的机器。例如，我们能够想象一台机器，它把不同大小的球“挑选”（souts out）出来，分配至不同的容器中。我们假定，任意两球尺寸都不一样，从而可以按尺寸识别每个球。的确，我们甚至要假定，任意两个球所拥有的任何共同属性，也同样为每一个其他的球所拥有，（译注：原文直译是说，不存在两个球共享的任何特性，不为任何其他球所具备。换句话说，这些球除了大小以外，其他方面都是同质的）因此，没有“客观的”相似性仅属于任何类或者亚类的几个球。因此，机器把不同的球放入一个容器，也就产生了一类，而分组的唯一依据是机器的行为，而不可能是同组各球的“客观”相似性。分为同一类的各个球之间的相似性只在于它们拥有相同的机器行为。<sup>[15]</sup>
+<br><br>
+[15] J. Piaget，1947年，第45页，“类的概念是指，主体对客体做出反应，这种反应在心理上表现出一种同一性（identity），成为一类。”
+</details>
+<br><br>
+
+2.36. We may find, for instance, that the machine will always place the balls with a diameter of 16, 18, 28, 31, 32, and 40mm in a receptacle marked A, the balls with a diameter of 17, 22, 30, and 35 in a receptacle marked B, and so forth. The balls placed by the machine into the same receptacle will then be said to belong to the same class, and the balls placed by it into different receptacles to belong to so many different classes. The fact that a ball is placed by the machine into a particular receptacle thus forms the sole criterion for assigning it to a particular class.
+<br>
+
+<details>
+<summary></summary>
+例如，我们可能发现，机器总是把直径为16毫米、18毫米、28毫米、31毫米、32毫米和40毫米的球 进容器A，把直径为17毫米、22毫米、30毫米、35毫米的球放进容器B，等等。放进同一个容器的球属于一类，不同容器中的球属于不同的类。一个球被机器放进某个特定容器，这一事实本身就构成了将球归入那一类的唯一准则。
+</details>
+<br><br>
+
+2.37. Another kind of machine performing this simplest kind of classification might be conceived as in a similar fashion sorting out individual signals arriving through any one of a large number of wires or tubes. We shall regard here any signal arriving through one particular wire or tube as the same recurring event which will always lead to the same action of the machine. The machine would respond similarly also to signals arriving through some different tubes or wires, and any such group to which the machine responded in the same manner would be regarded as events of the same class. Such a machine would act like a simplified telephone exchange in which each of a number of incoming wires was permanently connected with, say a particular bell, so that any signal coming in on any one of these wires would ring that bell. All the wires connected with any one bell would then carry signals belonging to the same class.
+<br>
+
+<details>
+<summary></summary>
+再想象另一种执行这种最简单分类的机器，它以一种类似于前面的机器的方式，对来自许多电线或管道中任一条电线或管道传来的许多单个信号进行挑选。这里我们把通过一条特定电线或管道抵达的任一信号当做同一种重复发生的事件，它总是引起机器相同的动作。机器也可能对从某些不同管道或电线传来的信号作出相似反应，并且，凡是引起机器同样反应的任何这种事件，都属于同一类。这种机器类似一台连接着很多进线的电话交换机，每条进线都固定不变地和某一响铃联系，从而从任何一条线传入的任一信号，都会触发它所连接的铃声。所有与同一个响铃相连的线所传输的信号属于同类。
+</details>
+<br><br>
+
+2.38. An actual instance of a machine of this kind is provided by certain statistical machines for sorting cards on which punched holes represent statistical data. If we regard the appearance of any card with the same data punched on it as the recurrence of the same event, and assume that the machine is so arranged that various groups of different data are placed into the same receptacle, we should have a machine which performs a classification in the sense in which we use this term.
+<br>
+
+<details>
+<summary></summary>
+此类机器的一个实例是某种给穿孔卡片分类的统计机器，卡片上的穿孔代表统计数据。假如把打有同样数据的卡片视为同一事件，又假如机器被如此地构造，以至于它能把多个数据卡片形成的各种不同的组，放进相应的不同容器。这样，我们就拥有了一台执行了分类的机器。这里的分类也就是我们使用这个术语的含义。
 </details>
 <br><br>
