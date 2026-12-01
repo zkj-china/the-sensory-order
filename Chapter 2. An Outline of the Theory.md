@@ -537,3 +537,85 @@
 因此，我们任务是要说明，无差异的单个脉冲或者或脉冲组，怎样在一个相互关联的关系系统中获得某个特定位置，以至于这些单个脉冲或脉冲组，在它们的功能意义（functional significance）上，以彼此相似或相异的方式，严格与其所引起的感觉质之间的关系相对应。
 </details>
 <br><br>
+
+## 5. The Central Thesis
+
+<details>
+<summary></summary>
+中心论点
+</details>
+<br><br>
+
+2.46. We shall maintain that a classification of the sensory impulses which produces an order strictly analogous to the order of sensory qualities can be effected by a system of connexions through which the impulses can be transmitted from fibre to fibre; and that such a system of connexions which is structurally equivalent to the order of sensory qualities will be built up if, in the course of the development of the species or the individual, connexions are established between fibres in which impulses occur at the same time.
+<br>
+
+<details>
+<summary></summary>
+我们坚持认为，对感觉脉冲的分类产生了一种严格对应于感觉质的秩序的秩序，这个分类是由一个联结系统执行的，在该联结系统中，脉冲从一根纤维传到另一根纤维。同时，我们认为，如果在物种发育和个体发育过程中，神经纤维之间因为脉冲的同时发生而建立联结，那么，这样一个与感觉质的秩序在结构上等价的联结系统得以建立。
+</details>
+<br><br>
+
+2.47. That such connexions through which impulses are transmitted are created as a result of the simultaneous occurrence of sensory impulses is an almost universally accepted hypothesis which seems indeed indispensable if we are to account for such well-established facts as conditioned reflexes,<sup>[17]</sup> even though we do not yet know exactly how they are established or maintained. For the purposes of our argument it is irrelevant whether the establishment of such connexions involves, as used to be generally assumed, a change in the anatomical structure of the central nervous system (such as the 'formation of new paths'), or whether, as some more recent investigations suggest, they are based on physiological or functional changes, such as the setting up of some continuous circular flow of impulses in certain pre-existing channels.<sup>[18]</sup>
+<br>
+
+[17] More recently the occurrence of such connexions between sensory impulses has also been established by psychological experiments by W. J. Brogden 1939, 1942, 1947 and 1950.
+<br>
+
+[18] For an account of these newer views see E. R. Hilgard and D. G. Marquis, 1940, p. 330.
+<br>
+
+<details>
+<summary></summary>
+感觉脉冲的同时发生可以建立起传递脉冲的神经联结，这几乎是一个被广泛接受的假说。如果我们要解释一些像条件反射这样的公认的事实<sup>[17]</sup>，这个假说的确是必不可少的，尽管我们尚不完全清楚联结究竟是怎样建立和保持的。从我们论证的目的看，联结的建立是否就像过去一般假设的那样，涉及中枢神经系统解剖结构的变化（如“新路径形成”），或者，是否如一些新近调查所认为的那样，联结的建立是基于生理或功能上的变化，例如，在某些预先存在的渠道内，一些持续的脉冲环流的建立，这个问题同本研究无关。<sup>[18]</sup>
+<br><br>
+[17] 感觉脉冲之间的一种联结的发生，由W. J. Brogden，1939年，1942年，1947年和1950年的心理学实验所建立。
+<br><br>
+[18] 关于这些较新的观点的介绍，见E. R. Hilgard 和D. G. Marquis，1940年，第330页。
+</details>
+<br><br>
+
+2.48. The transmission of impulses from neuron to neuron within the central nervous system, which is thus conceived as constituting the apparatus of classification, may either take place between different neurons carrying primary impulses, or between such neurons and other ('internuncial') neurons which are not directly connected with receptor organs. In the former instance the same event, an impulse in an afferent neuron, may occur either as the primary object of classification or as a 'symbol' classifying some other primary impulse. But since, as we shall see, all impulses, whether primary or secondary in this sense, are likely to be subject to further acts of classification, and therefore to appear both as instruments and as objects of classification, this merely complicates the picture but does not alter the general character of the process.
+<br>
+
+<details>
+<summary></summary>
+在作为分类器官的中枢神经系统中，脉冲在神经元之间的传递，既可能存在于承载初始脉冲的神经元之间，也可能在此类神经元和别的（信使）神经元（internuncial neurons）之间传递——这些信使神经元同感受器官并不直接相连。在前一种情况下，同样的一个事件，即传入神经元中的一个脉冲，既可能作为初始的分类对象，也可能是作为对其他初始脉冲进行分类的“记号（symbol）”。但是，正如我们将会看到的，由于几乎所有的脉冲，不管是初始的还是次级的，都要被进一步分类，并因此，既是分类的工具，又是分类的对象，这使得分类的情况复杂化，但是并未改变分类过程的一般性质。
+</details>
+<br><br>
+
+2.49. The point on which the theory of the determination of mental qualities which will be more fully developed in the next chapter differs from the position taken by practically all current psychological theories<sup>[19]</sup> is thus the contention that the sensory (or other mental) qualities are not in some manner originally attached to, or an original attribute of, the individual physiological impulses, but that the whole of these qualities is determined by the system of connexions by which the impulses can be transmitted from neuron to neuron; that it is thus the position of the individual impulse or group of impulses in the whole system of such connexions which gives it its distinctive quality; that this system of connexions is acquired in the course of the development of the species and the individual by a kind of 'experience' or learning'; and that it reproduces therefore at every stage of its development certain relationships existing in the physical environment between the stimuli evoking the impulses. (We shall see in Chapter IV that this 'physical environment' within which the central nervous system operates includes the *milieu intérieur*, i.e., the organism itself in so far as it acts independently of the higher nervous centres, and in Chapter V how this 'experience' differs from experience in the ordinary meaning of the word.)
+<br>
+
+[19] The closest approximation to the theory developed here seems to have been reached by D. O. Hebb, 1949, a work which came to my knowledge only after the present book was completed in all essentials.
+<br>
+
+<details>
+<summary></summary>
+下一章将要详细展开的关于心理质决定的理论，与当今几乎所有心理学理论<sup>[19]</sup> 实际上所持有的立场的区别在于，我们认为感觉（或其他心理）质，并非以某种方式原本就附着在单个生理冲动上，或者是单个生理冲动的固有属性，而是说，感觉质作为一个整体，是由联结系统决定的，通过联结系统，脉冲在神经元之间传递。因而，正是一个脉冲或一组脉冲在整个系统中的位置，给予它一个与众不同的质。这种联结系统是在物种发育和个体发育过程中，通过“经验”或“学习”获得的。因此在每一个发育阶段，该系统都再生了存在于物理环境中（那些激发冲动的）刺激之间所具有的关系。（我们将在第四章看到，中枢神经系统运作所处的“物理环境”，包括了内环境，即在有机体的行动独立于高级神经中心的情况下有机体自身，在第五章我们将看到“经验”一词不同于其一般含义）。
+<br><br>
+[19] 同这里所发展起来的理论最为接近的是D. O. Hebb 的著作（1949年），据我所知，其著作是在本书所有实质要点都已经完成后才出现的。
+</details>
+<br><br>
+
+2.50. This central contention may also be expressed more briefly by saying that 'we do not first have sensations which are then preserved by memory, but it is as a result of physiological memory that the physiological impulses are converted into sensations. The connexions between the physiological elements are thus the primary phenomenon which creates the mental phenomena.'<sup>[20]</sup>
+<br>
+
+[20] The quotation is a translation from the early German draft of the present work (1920) referred to in the Preface.
+<br>
+
+<details>
+<summary></summary>
+上述中心论点也可以更简略地表述为：“人不是先有感觉，然后用记忆来保存这个感觉，而是生理记忆——把生理冲动转化为感觉——的结果。因而，生理元素之间的联结是创造心理现象的初始现象。”<sup>[20]</sup>
+<br><br>
+[20] 这段引文是从本书的早期德文草稿（1920年）中翻译过来的，序言中提到过这部草稿。
+</details>
+<br><br>
+
+2.51. Although suggestions of a theory of mental phenomena on these lines are implicit in much of the current discussion of those problems by physiological psychologists, the consequences of a systematic application of this basic idea appear never to have been worked out consistently. What follows is little more than an attempt to elaborate the main implications of this thesis. It will be seen that its consistent development leads to rather important conclusions and assists in the clearing up of several old puzzles.
+<br>
+
+<details>
+<summary></summary>
+尽管在当下生理心理学家对那些问题的讨论中，隐隐约约提到了在这些思路上建立心理现象理论的种种建议，但系统地应用这个基本观点所得到的推论，似乎从未彻底弄清过。下文即打算对该命题的主要含义作进一步阐发。读者将发现，这个思路的连贯发展下去会得到相当重要的结论，并有助于澄清几个古老的难题。
+</details>
+<br><br>
