@@ -144,7 +144,7 @@
 3.14. It seems that in many instances the stimulation of more than one individual receptor organ and sometimes perhaps the stimulation of receptor organs of several different kinds, and consequently the arrival of impulses through a number of different afferent fibres, is required in order that a sensation of a particular quality should be produced.<sup>[3]</sup>
 <br>
 
-[3] C. T. Morgan, 1943, pp. 297-8.
+[3] C. T. Morgan, 1943, pp. 297–8.
 <br>
 
 <details>
@@ -152,5 +152,108 @@
 看起来，在很多情形下，对几个感受器的刺激，有时候或许是对几种不同的感受器同时刺激，从而有大量的不同传入神经纤维带来脉冲，以便产生特定的感觉质。<sup>[3]</sup>
 <br><br>
 [3] C. T. Morgan，1943年，第297页至第298页。
+</details>
+<br><br>
+
+## 2. Simplifying Assumptions on Which the Operation of the Principle Will Be Discussed
+
+<details>
+<summary></summary>
+为讨论运行原理所作的简化假设
+</details>
+<br><br>
+
+3.15. In the preceding enumeration of some of the main features of the functioning of the central nervous system certain facts have been deliberately left out which are not required for the very simplified account of its functioning as an instrument of classification which will be attempted here. In particular, we have left out much that would be important if we were to attempt to sketch the temporal pattern of the order of impulses. But although there can be no doubt that this time structure is very important, any attempt to describe it would have to make use of a great deal more of physiological detail than would be compatible with a clear presentation of the outline, or would be justified by the present state of our knowledge of these matters.<sup>[4]</sup>
+<br>
+
+[4] See, however, now D. O. Hebb, 1949.
+<br>
+
+<details>
+<summary></summary>
+在以上关于中枢神经系统机能的主要特征的介绍中，有意忽略了某些事实，因为它们对于非常简要地解释分类器官的运行来说是不必要的。尤其是，我们忽略了许多对于刻画脉冲秩序的时间模式（temporal pattern）来说重要的事实。虽然这种时间结构无疑很重要，但是描述它将牵涉过多的生理学细节，这与我们试图清晰陈述一个理论轮廓的目标看来不相容，再者，这种忽略也是因为目前这方面的知识欠缺。<sup>[4]</sup>
+<br><br>
+[4] 但现在请见D. O. Hebb，1949年。
+</details>
+<br><br>
+
+3.16. Even when we leave out this problem of the temporal order of the neural events, the possibilities of classification of impulses which the structure of the neural system provides are of such a manifold character that, in order to obtain a clear picture of how the principle operates, it will be advisable to approach the actual situation by gradual steps. We shall therefore at first employ a number of simplifying assumptions which will later be gradually dropped. The simple models which we shall discuss in the present chapter serve merely to bring out certain salient features of the complex process of classification.
+<br>
+
+<details>
+<summary></summary>
+即使当我们忽略了神经事件的时间秩序这个问题，神经系统的结构提供的对脉冲进行分类，仍然具有多种可能性的特征，因此为了获得一个原理运作的清晰画面，逐渐地逼近现实是明智的选择。因此，我们首先采取一些简化假设，然后逐步放松。本章讨论的简单模型，只为阐明这个复杂分类过程的某些突出特征。
+</details>
+<br><br>
+
+3.17. The first simplifying assumption of this kind which we shall employ provisionally is that we shall consider how a single afferent impulse arriving at the higher centres may here be classified or be discriminated from other similar impulses. This is, of course, a very artificial case since it is most unlikely that at any moment only one such impulse will arrive, and even doubtful whether, if this ever happened, such an isolated impulse would give rise to a sensation.
+<br>
+
+<details>
+<summary></summary>
+我们将暂时采用的第一个简化假设是，我们要考虑，某一个传入脉冲，抵达高级中枢后，如何在那里被归类，或者如何与其他类似的脉冲相区分。这当然是人为的假设，实际上，在任何时刻抵达中枢的脉冲绝不可能只有一个。更加值得怀疑的是，即便有一个孤立的脉冲到达中枢，它是否能引起感觉。
+</details>
+<br><br>
+
+3.18. The second simplifying assumption we shall adopt for the present is perhaps even more drastic and unrealistic. We shall concentrate entirely on the order created by connexions formed between sensory neurons and for the time being entirely neglect the connexions established between sensory and motor neurons, The whole problem of the relation between sensation and motor action or behaviour will be taken up only in the next chapter.
+<br>
+
+<details>
+<summary></summary>
+我们暂时采取的第二个简化假设可能更激进、更不符合现实。我们应完全集中于感觉神经元之间的联结所建立的秩序，而暂时完全忽视感觉神经元和运动神经元的联结。感觉和运动或行为之间的关系所有问题，将留到下一章再作考虑。
+</details>
+<br><br>
+
+3.19. Closely connected with this second simplification is a third which we also shall adopt for the time being, namely the disregard of the hierarchal structure of the central nervous system. We shall, in other words, begin by considering how connexions between sensory neurons might create an order if they were all formed in a single centre or on one and the same level.
+<br>
+
+<details>
+<summary></summary>
+我们暂时采取的第三个暂且采用的假设，同第二个密切相关，即忽视中枢神经系统的等级结构。换言之，我们将通过考虑，如果感觉神经元之间的联结只存在于一个中心或只在同一层次，这些联结如何产生秩序。这是我们讨论的起点。
+</details>
+<br><br>
+
+3.20. The two last-mentioned simplifications mean, of course, that as a first approximation we shall neglect two facts which are of crucial and decisive importance for the actual functioning of the nervous system. It has rightly become a commonplace in neurophysiology that we must not think in terms of separate sensory and motor mechanisms but rather in terms of a single sensorimotor system. If, nevertheless, at first we treat in isolation that part of the sensory order which might be produced by connexions between the sensory impulses only, and postpone to the next chapter the questions of the interaction between sensory and motor impulses, this is in deliberate contrast to current practice. Our procedure is based on the belief that in recent times the direct connexions between sensory and motor impulses have been rather overstressed at the expense of an adequate recognition of the order which may be determined by connexions within the sensory sphere only.
+<br>
+
+<details>
+<summary></summary>
+当然，后两个假设意味着，作为第一次近似，我们将忽略对于神经系统的实际运作来说十分关键的两个事实。我们不能把感觉机制和运动机制分开考虑，而是当作单一的感觉-运动系统来考虑，这已经恰当地成为神经生理学的共识。不过，本章仅考虑由感觉脉冲之间的联结所产生的感觉的秩序，而把感觉脉冲和运动脉冲的互动放到下一章，这个安排有意同普遍做法形成对比。我们认为，近期以来，感觉脉冲和运动脉冲之间的直接联结被强调得有些过头了，以致对感觉领域（sensory sphere）内的联结形成的秩序认识不足。
+</details>
+<br><br>
+
+3.21. When in the course of this chapter we speak of the 'effects' of particular sensory impulses we shall therefore refer to their effects on other central processes. These effects may consist in the evocation of other impulses either in neurons which can also be excited by primary impulses or of impulses in 'internuncial' neurons in which an impulse acts, as it were, merely as a symbol or sign for a class of afferent impulses.
+<br>
+
+<details>
+<summary></summary>
+在本章讨论中，我们提到了一些特定的感觉脉冲的“效果”，我们将因此是指感觉脉冲作用于其他中枢过程的效果。这些效果表现在激发两类神经元来产生脉冲上：一是激发那些也可以由初始脉冲（primary impulse）激活的神经元，以产生新的脉冲；二是激发一些“中介”神经元（译注：中介神经元是处于初始神经元之间的神经元）来引起脉冲，这种中介神经元的一个脉冲只是一类传入脉冲的类标志或类记号。
+</details>
+<br><br>
+
+3.22. We shall also, for the purposes of the present discussion, continue to disregard one of the main difficulties which a fuller examination of our problem would have to face: the distinction between the phylogenetic and the ontogenetic aspects of the process of the formation of the order of sensory qualities. As we have already mentioned (2.49), it is probable that some of the connexions formed in the development of the species become embedded in the structure of the central nervous system while others will be formed during the life of the individual. For the purposes of the present schematic sketch we shall neglect this distinction and proceed as if the formation of the system of connexions commenced in an individual organism endowed with an apparatus capable of forming such connexions but in which at the outset no such connexions existed.
+<br>
+
+<details>
+<summary></summary>
+为了目前的讨论的目的，我们将继续忽略一个主要的困难，尽管它对于一个完整的研究来说是必须面对的。这就是，在感觉质的秩序形成过程中，系统发生和个体发生的区别。如前所述（见2.49），可能有些联结形成于物种发育，它们直接植入中枢神经系统的结构，而其他的（联结）将在个体的生命过程中建立。鉴于目前所做的只是提供一个大致的理论框架，我们将忽略这种区分，仿佛联结系统从无到有地形成于有机体个体当中。虽然该有机体具有能形成联结的器官，但是我们假定在一开始并无任何连接。
+</details>
+<br><br>
+
+3.23. Another important question which for lack of suffcient knowledge we must leave undecided, is whether the connexions formed between neurons which simultaneously receive afferent impulses will be direct connexions between these neurons or whether we ought to conceive of them as mediated by other cells which are not directly linked with receptor organs but serve merely as connecting links between other neurons. Such third-cell connexions certainly occur, and from the proportion between the total number of neurons in the cortex and the much smaller number of afferent and efferent fibres (3.4) it would appear that the greater part of the neurons forming the cerebral cortex can have no direct connexions with receptor or effector organs and are likely to perform some such mediating function.
+<br>
+
+<details>
+<summary></summary>
+由于缺乏足够的知识，另一个不得不存而不论的问题是：同时接收传入脉冲的神经元之间所形成的联结，究竟是这些神经元之同直接相连，还是通过专门作为中介的其他细胞连起来的。从皮层神经元的数量远超过传入传出神经纤维的数量（见3.4）这一点来看，通过中介细胞联结（third-cell connexions）的情况显然存在。大脑皮层中很大一部分神经元同感受器官或效应器官（effector organs）并无直接联系，它们可能起中介的作用。
+</details>
+<br><br>
+
+3.24. Finally, it should be remembered throughout the following discussion that when we speak of connexions this will include what we may call 'potential' as well as effective connexions, i.e., connexions which transmit impulses which by themselves would not be strong enough to cause excitation of the neurons to which they are conducted, unless they are reinforced (through summation) by other impulses arriving there more or less at the same time, as well as connexions carrying impulses sufficiently strong by themselves to transmit excitation.
+<br>
+
+<details>
+<summary></summary>
+最后应记住，在下文的全部讨论中，当我们说起“联结”的时候，包括“潜在联结”和“有效联结”（effective connexions）。潜在联结是指甲、乙两神经元之间有如下关系：甲的脉冲单独发生，不足以引起乙的兴奋，但是如果甲的脉冲和其他神经元的脉冲同时到达并加总，则可以引起乙的兴奋。而有效联结是指甲的脉冲自身就足以引起乙的兴奋。
 </details>
 <br><br>
