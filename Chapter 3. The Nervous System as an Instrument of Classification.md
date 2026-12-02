@@ -257,3 +257,106 @@
 最后应记住，在下文的全部讨论中，当我们说起“联结”的时候，包括“潜在联结”和“有效联结”（effective connexions）。潜在联结是指甲、乙两神经元之间有如下关系：甲的脉冲单独发生，不足以引起乙的兴奋，但是如果甲的脉冲和其他神经元的脉冲同时到达并加总，则可以引起乙的兴奋。而有效联结是指甲的脉冲自身就足以引起乙的兴奋。
 </details>
 <br><br>
+
+## 3. Elementary Forms of Classification
+
+<details>
+<summary></summary>
+分类的基本形式
+</details>
+<br><br>
+
+3.25. If we now turn to consider the significance of the fact that the different sensory neurons in the cortex will have acquired various sets of connexions with other neurons, it will at once be evident that if each of two or more neurons should be connected with exactly the same other neurons, so that an impulse occurring in any one of the former will be transmitted to the same group of other neurons, the effects of an impulse in any one of the former will be the same. Their position in the whole structure of connexions would be identical and their functional significance would be the same. (Cf., 2.5).
+<br>
+
+<details>
+<summary></summary>
+如果我们现在转向考虑如下事实——皮层中不同的感觉神经元将与其他的神经元建立起多种多样的联结——的意义，我们很明显可以看到，若有两个或更多神经元，其中每一个都与完全相同的一组其他神经元形成联结，因而，这些神经元中的任何一个产生的脉冲，将传递到相同的一组其他神经元中，那么，任一神经元产生的一个脉冲的效果将会是相同的，这些神经元在整个联结系统中占有的位置一样，它们的功能意义完全一样（见2.5）。
+</details>
+<br><br>
+
+3.26. With this extreme instance of complete identity of all connexions possessed by a number of neurons we may at once contrast the opposite instance where a number of neurons possess no common connexions with the same other neurons. Between these two limiting cases there may exist any number of intermediate positions: groups of neurons which have a larger or smaller part of their connexions in common. We can thus speak of greater or smaller degrees of similarity of the position of the different neurons in the whole system of such connexions.
+<br>
+
+<details>
+<summary></summary>
+借助一些神经元拥有完全相同联结这个极端例子，我们马上想到相反的例子，即许多神经元相互间拥有完全不同的联结（也就是说它们没有与相同的其他神经元形成共同联结）。在这两个极端之间，可能有无数种中间状态：一些神经元之间拥有或多或少的共同联结，而形成的神经元组。我们因此可以谈及，不同的神经元在整个联结系统中的位置的相似性程度。
+</details>
+<br><br>
+
+3.27. This similarity of the positions of the individual neurons in the whole system of connexions can vary not only in degree but also in kind. Of three neurons, *a*, *b*, and *c*, possessing the same number of connexions with other neurons, *a* may have the same number of connexions in common with *b* as it has with *c*, which would mean (at least if all these connexions were also of the same strength) that the similarities between the positions of *a* and *b* and between the positions of *a* and *c* were of the same degree. Yet these similarities might be of different kinds because some or all of the connexions which *a* had in common with *b* might be different from those which *a* had in common with *c*. This means, of course, that although the position of *a* in the whole system of connexions would be similar to that of *b* and to that of *c*, there might be much less similarity or no similarity at all between the positions of *b* and *c*. This merely expresses the fact that the relation of similarity is non-transitive (1.46).
+<br>
+
+<details>
+<summary></summary>
+各个神经元在整个联结系统中的位置相似性，不但有程度的不同，而且有种类的不同。如果三个神经元a、b、c，分别跟数量相等的其他神经元联结。a与b之间拥有相同联结数量，跟a、c拥有的共同联结数一样多，则意味着（至少假定在这些联结的强度也相同时），a、b之间的位置相似性和a、c之间的位置相似性，在相似程度上是一样的。但是这些相似性可能属于不同类型，因为a、b所拥有的共同联结和a、c拥有的共同联结，可能有一部分乃至全部不同。自然，这意味着，尽管a在整个联结系统中的位置分别与b、c是相似的，但是b、c位置相似性可能小得多甚而完全没有。简而言之，相似性是不可传递的（见 1.46）。
+</details>
+<br><br>
+
+3.28. A very high degree of similarity in the position of the different neurons in the system of connexions is likely to exist where-ever the neurons are served by receptors sensitive to stimuli which always or almost always occur together. This is most likely where these receptors are not only sensitive to the same kind of physical stimuli but also situated in close proximity.
+<br>
+
+<details>
+<summary></summary>
+有些刺激总是或几乎总是同时发生，因此，对这些刺激敏感的感受器上所连的神经元，在联结系统中的位置相似度可能很高。当这些感受器不仅对同种类型的物理刺激敏感，而且彼此空间位置又很靠近时，这种情况最可能发生。
+</details>
+<br><br>
+
+3.29. If we can show how all the afferent impulses which give rise to sensations of the same quality are likely to be transmitted to the same group of further neurons, and by this fact will be distinguished from impulses producing different sensory qualities, we shall have provided an answer to our problem in the simplest form in which it occurs: we shall have explained the equivalence of the impulses occurring in different fibres. There are several obvious reasons which lead us to expect that such a classification of certain impulses as equivalent in all or some respects will be brought about as a result of the relative frequency with which different impulses occur together.
+<br>
+
+<details>
+<summary></summary>
+如果我们能够表明，引起同样感觉质的传入脉冲，如何可能传导到同一组后续神经元，而产生相异感觉质的传入脉冲，怎样传导到不同组的后续神经元，那么，我们就在最简单的形式上回答了本研究的问题——我们解释了发生于不同神经纤维的脉冲的等同性（equivalence）。有几个明显的理由使我们相信，在分类过程中某些脉冲在所有方面或者在某些方面被视为等同，是因为它们同时发生的相对频率。
+</details>
+<br><br>
+
+3.30. In the first instance, it is on the whole more likely that receptor organs sensitive to physically similar stimuli will be excited at the same time, and it is therefore to be expected that especially close connexions will be formed between the central neurons to which the corresponding impulses are transmitted. Where the physical stimuli can vary continuously in one or more dimensions, as in the case of light or sound, mixtures or bands of various frequencies of light or sound waves usually occur together and those which are more closely similar in a physical sense probably also occur more frequently together. It is thus to be expected that, e.g., not only all impulses set up by light waves (or by sound waves) will acquire some common connexions but also that there will be more such common connexions according as these stimuli are more or less closely akin physically.
+<br>
+
+<details>
+<summary></summary>
+首先，大体上，对物理上相似的刺激敏感的多个感受器，更可能同时兴奋，由此推测，在接受相应脉冲的中枢神经元之间，会形成特别密切的联结。如果物理刺激是沿着一个或几个维度连续变化的，那么相近的物理刺激很可能同时发生。例如，各种频率的光或各波段的声音经常一起发生，频率相近的光波或声波就更是如此。据此可认为，不仅（比如说）所有光波（或声波）引起的脉冲将获得一些共同联结，而且，物理上越接近的光波（或声波）刺激所引起的脉冲之间，共同联结就越多。
+</details>
+<br><br>
+
+3.31. These connexions are likely to be closest where the receptors are situated near to each other but we shall also expect all the receptors of a given organism which are sensitive to the same kind of physical stimuli to be freguently excited at the same time, so that a fairly dense net of connexions will be formed between the corresponding central neurons. Similarly we shall expect fairly close connexions to be formed between the neurons served by neighbouring receptors which are sensitive to stimuli which occur frequently together because they emanate from the same physical objects, such as pressure and temperature, certain chemical agents acting simultaneously on mouth and nose, etc., etc.
+<br>
+
+<details>
+<summary></summary>
+当一些感受器彼此毗邻时，相对应的脉冲之间的联结可能最密切。但是我们也可以预期，一个有机体对同一种物理刺激敏感的所有感受器（receptor），被经常同时激活，从而在相对应的中枢神经元之间会形成相当厚密的联结网络。相似地，我们将预期，相当紧密的联结将在邻接感受器所服务的神经元之间形成，这些邻接感受器对由于发自同一物理对象，而经常同时出现的一些刺激（比如压力和温度，同时刺激口鼻的化学物质，等等）敏感。
+</details>
+<br><br>
+
+3.32. Secondly, any particular kind of stimulus will usually occur more frequently in the company of some other stimuli than in that of others, and the connexions between the central neurons corresponding to physically different stimuli will thus come to reflect the relative frequency in which these different stimuli occur together. What has been said before about the specially close connexions between impulses caused by physical stimuli of the same kind will also apply to impulses caused by stimuli which, although they are not, like all light waves, physically closely similar, at least, like movement and sound, usually occur together.
+<br>
+
+<details>
+<summary></summary>
+任何刺激可能更经常跟一些刺激同时发生，而较少跟另一些刺激同时发生。这种不同刺激之间同时出现的相对频率，会反映在与刺激相对应的中枢神经元之间的联结上。如前所述，同一种类的一些物理刺激所引起的不同脉冲之间有特别密切的联结，这种规律也可以用于经常一道发生的不同种类刺激所引起的脉冲之间，尽管这些刺激不像所有的光波那样在物理上很相似，但至少像运动和声音那样，两者时常同时出现因而两者所激发的脉冲更容易建立密切联结。
+</details>
+<br><br>
+
+3.33. Thirdly, in many instances it is likely that certain kinds of stimuli will usually act together on the organism when the organism itself is in a particular state of balance or of activity, either because the stimulus regularly occurs under conditions producing that state, or because it occurs periodically so as to coincide with some rhythm of the body. The impulses which register such external stimuli will then become connected with impulses received from the proprioceptors which register the different states of the organism itself.
+<br>
+
+<details>
+<summary></summary>
+在很多情况下，某些种类的刺激，在有机体自身处于某一特定的平衡状态或者活动状态时，有可能同时作用于该有机体，这可能是因为，某刺激经常存在于导致有机体那种特定状态的条件下，也可能是因为，某刺激发生的周期性，与有机体身体节律周期性碰巧相吻合。那么，记录外部刺激的脉冲，将与来自本体感受器（proprioceptors）的记录有机体自身状态的脉冲相联结。
+</details>
+<br><br>
+
+3.34. The result of all this will be that a system of connexions will be formed which will record the relative frequency with which in the history of the organism the different groups of internal and external stimuli have acted together. Each individual impulse or group of impulses will on its occurrence evoke other impulses which correspond to the other stimuli which in the past have usually accompanied its occurrence. We shall call this bundle of secondary impulses which each primary impulse will set up through these acquired connexions the *following* of the primary impulse. It will be the total or partial identity of this following of the primary impulse which makes them members of the same class.<sup>[5]</sup>
+<br>
+
+[5] We cannot, without going more deeply into the physiological problems involved than seems expedient, examine the question whether the group of connected impulses which thus form the following of any particular primary impulses may not come to form relatively stable aggregations in the sense that, by the individual impulses mutually evoking each other, they may maintain themselves for some time beyond the duration of the stimulus. Such a conception appears to underlie the construction of a 'cell assembly' used by D. O. Hebb, 1949.
+<br>
+
+<details>
+<summary></summary>
+上述过程将建立一个联结系统，它将记录有机体的生活历史中来自内部、外部的不同刺激组同时作用的相对频率。每一个或每一组脉冲的出现，将引发过去经常与之伴随的其他刺激相对应的脉冲。我们将把每一个初始脉冲（primary impulse）通过获得性联结所建立的这束次级脉冲（secondary impulse），称为那个初始脉冲的特定跟随（following）。正是初始脉冲的这个跟随脉冲的全部或部分相同，才使得初始脉冲成为同一类的成员<sup>[5]</sup>。
+<br><br>
+[5] 我们只有更加深入地研究相关的生理学问题才能仔细研究下面的问题：作为任一初始脉冲的跟随，一组联结的脉冲，能否在下面的意义上形成相对稳定的聚合体——通过其各个脉冲相互激发，从而在刺激停止之后，这些脉冲自己仍然能够维持一段时间。看来，这个看法似乎支持 D. O. Hebb，1949年使用的“细胞会集（cell assembly）”概念。
+</details>
+<br><br>
