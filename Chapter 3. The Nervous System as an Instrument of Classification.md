@@ -720,3 +720,93 @@
 一旦某个给定初始脉冲（a）同其他一些初始脉冲（b、f、g等）获得了共同的一个确定跟随脉冲（c），前者（a）所获得的任何新联结（d），也将添加到它（a）的跟随（c）的一些脉冲上，并且，新联结（d）也将因此被与它（a）共享部分跟随脉冲的某些其他初始脉冲（b、f、g等）所激活，尽管b、f、g可能从来没有和d同时发生过，b、f、g等只是通过a间接地与d联合起来。我们上面已经说过，记号脉冲（symbolic impulses）代表感觉质，并且被包含在所有拥有那种质的脉冲的跟随脉冲中。如果说，不同的脉冲共同拥有的、所有的不同的质，能够由某些记号脉冲所表征，并被包括在拥有那种质的所有脉冲的跟随脉冲之中，那么，就不难理解一些联合（“association”）将附加到不同的脉冲所共有的这些质后面而不附加到一些单个脉冲后面的方式。学习当中的迁移（transfer）和归纳现象（generalization）（见1.50）就是如下事实的直接结果：同样的一些心理属性由同样的一些生理脉冲所表征。
 </details>
 <br><br>
+
+## 6. The Universal Character of the Process of Classification: Gestalt Phenomena and Abstract Concepts
+
+<details>
+<summary></summary>
+分类过程的普遍性质：格式塔现象和抽象概念
+</details>
+<br><br>
+
+3.71. The fact that relations between the parts of the total sensory situation, which individually may be quite unlike each other, may yet be recognized as similar, of course, is the most general aspect of the problem of gestalt. But while the significance of the phenomenon has come to be generally appreciated mainly as the result of the work of the gestalt school, it is by now recognized by practically all schools of psychology. That in perception we do not merely add together given sensory elements, and that complex perceptions possess attributes which cannot be derived from the discernible attributes of the separate parts, is one of the conclusions most strongly emphasized by practically all recent developments in psychology.
+<br>
+
+<details>
+<summary></summary>
+总体感觉的情境（sensory situation）的各个部分，单独看来可能很不相似，然而它们之间的关系可能被认为是相似的。这一事实，当然就是格式塔问题的最一般的方面。尽管是由于格式塔学派的工作，这个现象的意义才为人觉察，不过，到目前为止，实际上已经为大多数心理学流派所接收。在感知时，我们所做的不仅仅是把给定的感觉的基本要素加起来，有些复杂的感知拥有的一些属性，不能从单个部分的可辨识的（discernible）属性中派生出来，这是几乎所有最近的心理学发展强调的结论之一。
+</details>
+<br><br>
+
+3.72. As we have seen, it is, in fact, no more difficult to explain why different impulses caused by different combinations of stimuli, which singly would occupy altogether different positions in the whole system of relations, should as combinations occupy similar positions in that system than why different single impulses produced by different physical stimuli should acquire the same or a similar functional significance. That the problem of gestalt perception was singled out as a special problem was largely due to the fact that it was still widely believed that the 'elementary' sensory qualities were somehow originally, and in a manner either not requiring or not capable of explanation, attached to the elementary nervous impulses. The fight which even before the rise of the gestalt school some psychologists had conducted against the 'mosaic psychology' which conceived the more complex phenomena as built up from mental elements corresponding to the physiological elements,<sup>[10]</sup> was, however, bound to be unsuccessful so long as the purely relative character of *all* sensory qualities was not recognized.
+<br>
+
+[10] See W. McDougall, 1923, p. x, where James Ward, F. H. Bradley, Dawes Hicks and G. F. Stout are mentioned as protagonists of the fight against the 'mosaic psychology'. A similar list of German writers of that period could be given.
+<br>
+
+<details>
+<summary></summary>
+我们已经看到，事实上要解释，为什么不同的刺激组合所引起的不同的脉冲，单个地在整个关系系统中占居完全不同的位置的刺激，而（这些脉冲）以组合的方式，却在该关系系统中占有相似的地位（拥有相同的跟随），并不比解释，为什么不同的物理刺激所产生的不同脉冲能获得相同或相似的功能意义，更加困难。格式塔感知问题之所以曾经被挑选出来作为一个特殊问题，很大程度上是因为，人们仍然普遍相信基本的神经脉冲上，以某种无需解释或者不能解释的方式，原本就附着有某些“基本”感觉质。甚至在格式塔学派兴起以前，一些心理学家就反对“马赛克心理学（mosaic psychology）”——这种心理学把更加复杂的现象，看成是由与一些特定生理单元相对应的心理单元建立起来的<sup>[10]</sup>。然而，只要所有感觉质的纯粹相对性质未得到认识，这种反对是注定无法成功的。
+<br><br>
+[10] 见W. McDougall，1923年，第10页，在此处James Ward，F. H. Bradley，Dawes Hicks和G. F. Srout作为反对“马赛克心理学”的主要人物被提及。也可以列举出那个时期的相似的德语作者的名单。
+</details>
+<br><br>
+
+3.73. With regard to the more complex sensory phenomena our theory leads indeed to conclusions very similar to those of the gestalt school. This, however, is so because our approach leads us to raise with regard to *all* sensory qualities, even those presumed to be the most 'elementary', the same question which the gestalt school raised with regard to configurations. Once we are led to account even for what used to be regarded as 'simple' or 'elementary' sensory qualities by the principles outlined here, gestalt phenomena and 'abstractions' do not raise any fundamentally new or different problem.
+<br>
+
+<details>
+<summary></summary>
+关于更加复杂的感觉现象，我们的理论确实得到了同格式塔学派非常相似的结论。然而，之所以如此，是因为我们的方法让我们就一切感觉质，甚至是那些被预设为最“基本的”感觉质，提出了和格式塔学派就完形（configurations）所提出的同样问题。一旦我们能够用这里概要描述的原理，甚至解释了过去常被认为是“简单的”或“基本的”感觉质，关于格式塔现象和“抽象（abstractions）”现象就不会再提出任何根本不同或新的问题。
+</details>
+<br><br>
+
+3.74. As a result of the work of the gestalt school the view has now become widely accepted that sensory qualities must not be regarded as atomic fact but should be conceived as determined by the 'organization of the field'. It may be suggested that the theory of the determination of sensory qualities here developed gives this somewhat vague conception of the 'organization of the field' a precise meaning; and, at the same time, that it takes this whole approach some steps further by making it clear, firstly, that the 'organization of the field' is based on, and is in principle capable of explanation in terms of, causal connexions between physiological impulses; and, secondly, that this organization of the field is not additional to the qualities of any kind of atomic sensations (as most of the discussion of 'perceptual organization' still implies), but that it is the structure of that field which determines the peculiar functional significance of the individual impulse, or groups of impulses, which we know as their sensory qualities.
+<br>
+
+<details>
+<summary></summary>
+由于格式塔学派的工作，人们已普遍承认，感觉质绝不能被看成是不可进一步分割的“原子”事实，而是应当被设想为决定于“场域组织（organization of the field）”。这意味着，这里所发展的感觉质的决定理论，可以为有些模糊的“场域组织”概念赋予明确的意义，与此同时，通过阐明下面两方面的问题而将整个方法或思路（approach）向前推进几步：首先，“场域组织”是基于生理脉冲之间的因果联结，并在原则上也能按照该因果联结而得以解释；其次，场域组织并非（如大多数关于“感知组织”的讨论仍然隐含的）任何“原子”感觉质以外存在的东西，毋宁说，正是场域的结构，决定了个别脉冲或脉冲组特有的功能意义，也就是我们所知的它们的感觉质。
+</details>
+<br><br>
+
+3.75. The conception of the 'organized field' is usually applied to the system of qualities belonging to one particular sense or modality. For our purposes it will be necessary to interpret its meaning more widely and to include in the conception not only the relations between the different qualities belonging to the same modality, but also the relations which exist between the qualities belonging to different modalities (1.56–1.67). The fact that the whole system of sensory qualities must in this sense be regarded as one organized field need not prevent us, however from occasionally speaking of different fields as sub-systems of the more comprehensive system—sub-systems within which the elements are differentiated by a more dense and complex system of relations.
+<br>
+
+<details>
+<summary></summary>
+“组织域”（organized field）概念，往往指属于一个特定感觉或者一个模块的一些感觉质所组成的系统。出于我们的目的的需要，有必要对其含义作更广义的解释，不仅包含同一模块的各种质的关系，而且包含不同模块的质的关系（见1.56～1.67）。不过，整个感觉质的系统在这个意义上必须被认为是一个统一的组织域，并不妨碍我们偶尔把范围较小的域，当作整个更广泛系统的子系统，在子系统内部，元素之间通过更为稠密和更复杂的关系来加以区分。
+</details>
+<br><br>
+
+3.76. In treating the so-called elementary sensations and the more complex sensory phenomena as instances of the same process, and, therefore, as being capable of being explained by recourse to the same principle, we arrive (again in agreement with the views of the gestalt school) at the conclusion that there is no substantial difference between the acts of 'sensation' and of 'perception': both appear as essentially similar and, as we shall see later, they constitute merely different stages in an even more comprehensive range of processes, all of which can be interpreted as acts of classification (or evaluation) performed by the central nervous system. We shall therefore henceforth use the terms 'perception' and 'perceiving’ in their popular meaning in which they include the experiencing of 'elementary' sensory qualities as well as the perception of shapes, objects, etc.<sup>[11]</sup>
+<br>
+
+[11] On the apparent conflict with the views of the gestalt school in which we have been led by explaining the formations of gestalt qualities by a sort of experience see 5.16 below.
+<br>
+
+<details>
+<summary></summary>
+把所谓的基本的感觉（elementary sensations）和更复杂感觉现象，当作是同一过程的不同例子，并能够诉诸相同的原理得以解释，由此，我们得出如下结论（再次与格式塔学派一致）：在“感觉（sensation）”和“感知（perception）”的行动之间并无实质区别，两者本质上是相似的，而且，我们将看到，它们只是一些更广泛的过程——中枢神经系统的分类（或评估）活动——的不同阶段。因而，我们此后采用“感知（perception）”和“感知行为（perceiving）”这些术语的普通含义，既包括“基本的”感觉质的体验，又包括形状、物体等的感知。<sup>[11]</sup>
+<br><br>
+[11] 我们用经验来解释格式塔质的形成，这种做法同格式塔学派的观点有明显不同，见5.16。
+</details>
+<br><br>
+
+3.77. It will be shown later (6.44–6.50) that the principle used to explain these phenomena applies also to the so-called 'higher' mental processes such as the formation of abstract concepts and conceptual thought. With regard to those we are, of course, more familiar with the interpretation as processes of classification in which classes of events, or classes of such classes interact in a complex manner. It should be noted, however, that if what are called abstractions are most easily accounted for as classes of classes, etc., this does not mean that they must always be secondary, in the sense of being derived from previous conscious experience. The perception of an abstract feature of a situation may in some measure be independent of the perception of the 'concrete' elements of which that situation may seem to be made up (6.40).
+<br>
+
+<details>
+<summary></summary>
+后文将表明（见6.44～6.50），用于解释这些现象的原理也可以解释一些所谓“高级”心理过程，如抽象概念的形成和概念思维。关于那些现象，我们当然更习惯于把它们解释为分类过程。不过，应当指出，虽然所谓抽象物很自然地被当作类的类，但它们并不一定总是次级的，即它们并不一定总是从先前意识到的经验中派生出来的。对于一个情境的抽象特征的感知，有可能在某些方面独立于对构成该情境的“具体”元素的感知（见6.40）。
+</details>
+<br><br>
+
+3.78. The processes of classification and re-classification on successive levels, and the 'higher' mental processes corresponding to them, will have to be considered further (Chapters V and VI) in connexion with the whole process of the building up of the system of connexions as a whole. Before we can turn to this, however, we must consider another source of classification which, in consequence of the simplifying assumptions made, we have so far disregarded.
+<br>
+
+<details>
+<summary></summary>
+后文将联系建构联结系统的整个过程，来进一步考察在连续层次上的分类和再分类过程以及相应的“高级”心理过程（第五章和第六章）。然而在此之前，我们必须考虑迄今一直被忽略掉的另一个分类来源。
+</details>
+<br><br>
