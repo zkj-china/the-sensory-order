@@ -360,3 +360,174 @@
 [5] 我们只有更加深入地研究相关的生理学问题才能仔细研究下面的问题：作为任一初始脉冲的跟随，一组联结的脉冲，能否在下面的意义上形成相对稳定的聚合体——通过其各个脉冲相互激发，从而在刺激停止之后，这些脉冲自己仍然能够维持一段时间。看来，这个看法似乎支持 D. O. Hebb，1949年使用的“细胞会集（cell assembly）”概念。
 </details>
 <br><br>
+
+## 4. Complex Forms of Classification
+
+<details>
+<summary></summary>
+分类的复杂形式
+</details>
+<br><br>
+
+3.35. Even as a result of the comparatively simple processes discussed in the last section each impulse would become the member not merely of one class but of as many distinct classes as will correspond, not only to the number of other impulses which constitute its following, but in addition also to the number of possible combinations (pairs, triples, quadruples, etc.) of such other impulses; it might have any such part of its following in common with different groups of other impulses and therefore form a distinct class with them. We obtain thus already a somewhat complex form of 'multiple' classification in the first of the senses distinguished before (2.39–2.40).
+<br>
+
+<details>
+<summary></summary>
+即使按照上节相对简单的分类过程方式，一个脉冲不仅只属于一类，而且也属于许多不同的类。一个脉冲属于多少个类，不仅取决于构成其跟随的其他脉冲的数量，而且也取决于这些作为跟随脉冲的其他脉冲之间可能的组合（两个、三个或四个一组，等等）的数量。只要一个脉冲的跟随脉冲，与不同的其他脉冲组之间，有任何的共同成分，这个脉冲与这些其他脉冲组便构成一个类。因此，这是稍显复杂的第一种“多重”分类。（见2.39~2.40）
+</details>
+<br><br>
+
+3.36. Attention should be directed already at this stage to a circumstance which will have to be further considered at a later point (3.52ff.), namely, the fact that the kind of classificatory processes which we are now considering differ from those performed by the machines discussed earlier in one important respect. In the instances which we are now considering, the classificatory responses are not different in kind from, but are events of the same sort as, those which are the object of classification. In consequence, it is possible that one and the same event may appear both as an object of classification and as an act of classification. The impulse produced by a peripheral stimulus is 'classified' by evoking other impulses which might also be produced by peripheral stimuli. We shall see that it is a consequence of this relationship between the classifying and the classified impulses that a process of classification can produce 'models' of extremely complex relationships between stimuli, and indeed can reproduce the order of any conceivable structure.
+<br>
+
+<details>
+<summary></summary>
+在此，应当注意一个后文才能详细讨论的情形（3.52以下），即分类反应（classificatory response）同被分类对象（object of classification）是同类事件，这是这里的分类过程与先前的机器分类的一点重要区别。由此导致，一个事件可能既是分类对象也是分类行为。一个外周（peripheral）刺激所产生的一个脉冲，可以通过引发一些其他脉冲而得以被“归类”，而这些被引发的其他脉冲或许也可以直接由一些外周刺激所产生（译注：这个“其他的脉冲”既可以作为外周刺激的初始脉冲，也可以作为初始脉冲的跟随脉冲）。我们将看到，正是这些分类脉冲（clssifying impulses）和被分类脉冲之间关系的结果，使得分类过程能够为刺激之间极其复杂的关系建立“模型”（models），并可以再现任何可以设想的结构。
+</details>
+<br><br>
+
+3.37. In accordance with the distinction we have drawn between 'effective' and 'potential' connexions between neurons (3.24) we shall also have to distinguish between that part of the following of an impulse which will always occur whenever that impulse occurs, and that part which is merely 'potential' and which will appear only if the tendency towards an excitation of the neurons constituting the 'potential' following is supported by other impulses operating towards the same effect.
+<br>
+
+<details>
+<summary></summary>
+根据我们得到的神经元之间有“有效联结”和“潜在联结”的区别（见3.24），我们也必须区分一个脉冲的跟随中的两个不同部分：其中一部分总是随着那个脉冲出现而出现，另一部分只是“潜在的”，这些构成“潜在”跟随的一些神经元趋向激活的趋势，只有在得到导致同样效果的其他一些脉冲的支持时，这些潜在脉冲才会显现出来。
+</details>
+<br><br>
+
+3.38. In the extreme case where the following acquired by any one neuron of a given class is completely identical with that of the other members of the class, their individual position in the whole system of connexions and therefore their functional significance would also be identical. This result is possible but not likely to occur frequently. When I was first working on these problems I thought I had found an instance of such undistinguishable sensations caused by stimuli operating on different receptors in the case of pressure on teeth standing opposite each other; I am no longer in a position to verify this. Such pressure seemed to me indistinguishable so far as immediate experience was concerned, and I was able to decide which tooth was concerned only by calling in further sensory experience, such as touching the teeth individually with my fingers. This case would, of course, satisfy the condition that the two stimuli almost always occur together.
+<br>
+
+<details>
+<summary></summary>
+在极端的情况下，某类神经元中的任一个，和该类中的所有其他神经元，具有完全相同的跟随脉冲，因而每个神经元在整个连接系统中的位置及其功能意义也完全一样。这种情况虽然可能，但并不常见。当我刚开始思考这些问题时，我自认为发现了，作用于不同感受器的一些刺激，导致难以区分的感觉的一个例子。这个例子就是，即相邻的牙齿所感受到的压力（译注：teeth standing opposite each other，相对而立的牙齿，这里译为相邻的两个牙齿）。现在我已经不再处于验证这一点的情形。就我的直接经验来说，这种压力是难以区分的，我那时不能确定涉及哪一颗牙齿，只能求助于进一步的感觉经验，比如用我的手指逐个地触摸牙齿，才能确定涉及哪颗牙齿。当然，这个例子符合两个刺激几乎总是同时出现这一条件。
+</details>
+<br><br>
+
+3.39. There are undoubtedly other instances where stimuli, although they set up impulses in distinct fibres, remain indistinguishable. As a rule, however, we find that even very similar sensations caused by the stimulation of different receptors differ from each other, if in no other way, at least by an awareness of the different points at which they occur, or by what used to be called their 'local sign'. If we are to account for these differences between the effects of impulses which produce sensation otherwise of the same quality, we shall, in addition to the common following which accounts for their similar quality, have to find differences which account for their assignment to different points in space.
+<br>
+
+<details>
+<summary></summary>
+毫无疑问，还有别的例子也能说明，尽管一些刺激激发了不同神经纤维上的一些脉冲，但仍然无法相互区分开来。但是，通常我们发现，不同的感受器上的刺激所产生的即使非常相似的感觉，如果没有其他方法，至少能通过意识到这些感觉发生的不同位点，或者借助过去常常所说的感觉的“部位记号（local sign）”，使得这些相似的感觉相互区分开来。如果我们要解释，脉冲所产生效应之间的这些差异——产生相同感觉质的感觉但“部位记号”不同，我们除了应发现它们的共同跟随脉冲以说明其相似的质外，还要发现跟随脉冲的差异，以说明这些脉冲分派到不同的空间点上。
+</details>
+<br><br>
+
+3.40. If we examine this problem at first in connexion with vision we enter a field where the kind of explanation which we are attempting to apply generally was first used to account for a special problem: ever since Bishop Berkeley the connexions between the impulses registering the visual stimuli on the retina and the kinesthetic impulses recording the tension of the muscles used for focusing the eye have been employed for explaining the spatial order of sensations. A particular visual impulse may have acquired exactly the same connexions with other visual impulses and thus be classified as differing qualitatively in the same manner from all other visual stimuli, and yet it may differ from the former by being connected with a different set of kinesthetic impulses.
+<br>
+
+<details>
+<summary></summary>
+如果我们首先联系视觉来研究这个问题，我们发现，我们正在试图加以一般化应用的那个理论解释，曾经被用来回答一个特问题——空间视觉秩序。自从Berkeley 主教以来，记录视网膜上视觉刺激的视觉脉冲和记录聚焦眼球的肌肉紧张的动觉脉冲（kinesthetic impulses）之间的联结，就被用来解释感觉（视觉）的空间秩序。两个视觉脉冲同其他视觉脉冲的联结也许一模一样，因而具有同样的质，但是它们可能与不同的动觉脉冲相连，并因而形成不同的质。
+</details>
+<br><br>
+
+3.41. The use we shall make of this fact, however, will in two respects differ from that made of it in the Berkeley-Helmholtz-Mach theory of spatial vision. Firstly, the impulses registering the state of muscular tension will not be conceived as producing distinct sensations but will be considered merely as physiological events which are associated with, and evoked by, the visual stimuli, and which contribute to the peculiar effects which the latter are capable of producing.
+<br>
+
+<details>
+<summary></summary>
+虽然我们将利用上述事实，但是，我们在两个方面，不同于 Berkeley-Helmholtz-Mach 的空间视觉理论对这一事实的利用。首先，我们认为，记录肌肉紧张状态的脉冲本身不能产生不同的感觉，而将只被认为是一些与视觉刺激相关联、由视觉刺激所引起的、并有助于视觉刺激产生特定效果的生理事件。
+</details>
+<br><br>
+
+3.42. Secondly, what we shall regard as connected with the visual impulses will not be the actual movements of the eye muscles but merely the sensory impulses which normally record such movements in the central nervous system but which may also occur, if they are associatively evoked by the visual impulses, without the eye movements actually occurring. It would, therefore, not be a valid objection against this interpretation if it were pointed out that the movements of the eye postulated by the traditional theory do not, in fact, take place.
+<br>
+
+<details>
+<summary></summary>
+其次，我们认为，同视觉脉冲相连的将不是眼部肌肉的实际运动，而仅仅是某些感觉脉冲，这些感觉脉冲一般把这些肌肉运动记录在中枢神经系统中，但是，如果能由视觉脉冲相连带地激发，在没有眼部肌肉运动实际发生的情况下，它们也可以发生。因此，如果有人说，传统理论所要求的眼部肌肉运动并未实际发生，这种说法并不对我们这个解释构成一个有效的反驳。
+</details>
+<br><br>
+
+3.43. The theory of spatial vision serves here merely as an example of the manner in which the spatial order of sensations can in general be accounted for. And even this in turn is significant for us mainly as an illustration of the even more general way in which most specific acts of sensation require particular postures or attitudes of the body in order that the characteristic quality of the sensation should be produced. This fact will have to be considered further in the next chapter (4.35–4.44).
+<br>
+
+<details>
+<summary></summary>
+在这里，空间视觉理论，仅仅作为一般地解释感觉的空间秩序的方式的一个例子。并且，这个例子，转而对我们很重要，主要是它可以用于阐释某种更一般的方式，在这个方式中，感觉的多数精细动作，需要有特定的身体姿势的配合，以便产生某种特有的感觉质。对此下一章将更深入地考察（见4.35~4.44）。
+</details>
+<br><br>
+
+3.44. At this point the artificial separation of the connexions existing between different sensory impulses from those between them and motor impulses becomes difficult to maintain. We have already been forced to take into account the motor responses usually accompanying the acts of perception—motor responses which are probably directed from some lower level of the central nervous system, and which in turn will give rise to kinesthetic and other proprioceptive impulses which will become part of the following of the initial sensory impulse. These matters, however, can only be considered further at a later stage.
+<br>
+
+<details>
+<summary></summary>
+在此，我们已经难以继续人为地把“感觉脉冲之间的联结”，从“感觉脉冲和运动脉冲的联结”中分离开来。我们已经不得不考虑经常伴随着感知行动的运动反应（motor responses）——可能是由中枢神经系统的一些较低层次所指挥的运动反应，这些运动反应又转而引起了动觉（kinesthetic）脉冲和其他本体（proprioceptive）感受的脉冲，而这些脉冲都将成为初始感觉脉冲的跟随脉冲的一部分。然而，这些问题只能留到后面进一步讨论。
+</details>
+<br><br>
+
+3.45. The common spatial order,<sup>[6]</sup> which is part of the common order of all sensations, serves here merely as an instance of the great variety of relations between different sensory impulses which will help to build up that order. The bundles of connexions or the following which anyone of several sensory neurons may acquire can differ from those of others in an almost infinite variety of ways, ranging from complete identity of their following to complete absence of any common connexions; and every difference in the connexions which the individual neurons possess will have its peculiar functional significance.
+<br>
+
+[6] It is significant for our purposes that this common spatial order extends only as far as the same physical events give rise to the stimulation of different senses and that, e.g., as William James has pointed out, our perception of size within the cavity of the mouth, which in the nature of the case is not co-ordinated with visual stimuli, does not fully form part of the same spatial order as our visual experiences.
+<br>
+
+<details>
+<summary></summary>
+共同的空间秩序<sup>[6]</sup>，作为所有感觉的共同秩序的一部分，在这里，只是作为不同的感觉脉冲之间多种多样的关系中一个例子，而正是这些感觉脉冲之间多种多样的关系，建立了感觉的共同秩序。几个感觉神经元中任意一个感觉神经元所获得的一些联结束或者跟随联结，几乎能以无限方式——从完全相同到完全不同——区别于其他一些神经元的跟随联结，并且，这些单个神经元所拥有的跟随联结的每一区别，都具有其特定的功能意义。
+<br><br>
+[6] 对于我们的目的来说，重要的是，这个共同空间秩序扩展的范围，仅限于同样物理事件刺激不同感觉，以及，例如William James所指出的，口腔对于大小的感知，理所当然地并未同视觉刺激协调起来，因此口腔对于大小的感知并不是视觉经验的空间秩序的一部分。
+</details>
+<br><br>
+
+3.46. To the possibilities of functional differentiation of the different impulses by connexions transmitting excitation, we have to add the effects of the second kind of connexions mentioned earlier, namely those transmitting inhibition (3.10). In whatever manner such inhibitory connexions may be acquired in the first instance and later transferred, their existence extends the range of possible differences in the position which any one impulse may occupy in the whole system of connexions: it adds the possibility of different impulses having effects which are directly opposed to each other. In such instances the evocation of certain other impulses normally following upon the occurrence of a given impulse would be prevented if still other impulses occurred at the same time. The range of functional differentiation of the impulses which may be determined by the differences in their following is thus extended, from equality through various degrees of similarity and difference, to contrariness and complete opposition.
+<br>
+
+<details>
+<summary></summary>
+利用神经元联结，可区分不同神经脉冲的功能意义，同时，神经元联结既可以传递兴奋，又可以传递抑制（见3.10）。在神经元联结中，既包括传递兴奋的联结，又包括传递抑制的联结，神经元通过联结进行功能区分就有了更多的可能性。不管这种抑制性联结首先是如何获得的，其后又是如何转移的，抑制性联结的存在，扩展了任何一个脉冲在整个联结系统中占据的位置变异的范围：它增加了不同的脉冲拥有完全相反的效果的可能性。在这样一种情况下，某一给定脉冲的出现，对某些其他脉冲的正常激发，现在，有可能要被同时发生的另外一些脉冲所阻止。不同脉冲功能分殊——由其跟随脉冲的差异所决定的——的范围，因此得以扩展：从相等到各种程度的相似和差异，到不同程度的对立，直至完全相反。
+</details>
+<br><br>
+
+3.47. The significance of the differences in the following which different neurons will have acquired will show itself in the differences between the effects which the impulses occurring in them will produce in different circumstances. The manner in which any newly arriving impulse will modify the existing excitatory state of the whole nervous system, and in which it will combine its effects with those of all other simultaneously arriving impulses, will depend on the different followings of all those impulses. The further course through which any one bundle of impulse-chains will run will be determined by the following of each successive impulse and by the manner in which the impulses of this following will combine with (i.e., reinforce or inhibit) other impulses proceeding at the same time (see 5.53).
+<br>
+
+<details>
+<summary></summary>
+不同神经元所获得的跟随（following）的差异，其意义体现在跟随中的脉冲在不同情形下产生效果的差异上。如前所述，任何新抵达的脉冲将修饰现有的整个神经系统激活状态，同时，新抵达的脉冲将其效果同其他同时到达的脉冲效果相合并，这种修饰和合并的方式都要依赖于所有那些脉冲的不同的跟随脉冲。任何一束脉冲链条的进一步运行路线，取决于它所引起的每一后继脉冲的跟随脉冲，以及取决于这个跟随脉冲，跟其他同时运行的脉冲相合并的方式（即加强或抑制）（见5.53）。
+</details>
+<br><br>
+
+3.48. In the complex interplay of many chains of impulses proceeding at the same time, the identity of the greater part of the followings which two or more neurons possess will bring it about that the occurrence of any one of them will in most situations produce the same or similar results, and that their simultaneous occurrence will tend to reinforce those parts of their following which they have in common.
+<br>
+
+<details>
+<summary></summary>
+在同时运行的许多脉冲链的相互作用中，如果几个神经元所拥有的跟随脉冲之间有较大部分相同，那么其中任一个神经元的单独激发，在大多数情形下，产生相同或相似的结果，而所有神经元的同时发生，则会倾向于加强其跟随脉冲的共同部分。
+</details>
+<br><br>
+
+3.49. Such a system, in which each of a set of events is connected with many others in such a way that the occurrence of any one or of any group of them causes (or contributes to bring about) the occurrence of certain others, evidently performs classifications in the sense in which we have defined this term. All the impulses or groups of impulses which evoke the same other impulses will belong to the same 'class' because they have this particular effect in common. Individual impulses or groups of impulses will of course almost always belong to a great many different classes, that is, multiple classification in the first of the different senses we have distinguished (2.40) will be the rule.
+<br>
+
+<details>
+<summary></summary>
+在这样一个系统中，一组事件中的每一个都同许多其他事件以某种方式相连，以至于它们中任何一个或一组事件的发生将引发（或有助于引发）某些其他事件。这样一个系统显然执行了我们所说的那些分类。那些脉冲或脉冲组，如果能引发同样的其他脉冲的脉冲或脉冲组，则它们属于同“一类”，因为它们拥有共同的那种特定效果。当然，一些单个脉冲或脉冲组几乎总是属于很多类，也就是说，采用的规则是我们所说的第一种多重分类（见2.40）。
+</details>
+<br><br>
+
+3.50. Since the different individual impulses will become members of a class through the fact that each of them evokes the same other impulses, it seems permissible to say that the latter *represent* the common attribute of the members of the class—though it would be more correct to say that they *constitute* that attribute. The classification is effected by the evocation of certain other impulses, and the latter serve, as it were, as the 'signs' or 'symbols' representing the class; the expression 'representative processes in the brain' which has been much used in recent physiological psychology,<sup>[7]</sup> can therefore appropriately be applied to them.
+<br>
+
+[7] See C. T. Morgan,1943, pp.467,476.
+<br>
+
+<details>
+<summary></summary>
+由于一些脉冲中的任一个引起了同样的其他脉冲，这些脉冲从而成为同一类的成员，因此似乎可以说，所引起的共同其他脉冲代表了这类成员的共同属性，尽管，说共同的其他脉冲“构成了那个属性”可能更准确些。分类是通过激发某些其他脉冲来实现的，而被激发的脉冲仿佛是代表那个类的“记号”或“标志”。因此，最近生理心理学中常见的表达“大脑中的表征过程（representative processes in the brain）”，能够适当地用于这些记号或标志<sup>[7]</sup>。
+<br><br>
+[7] 见C. T. Morgan，1943年，第467页至第476页。
+</details>
+<br><br>
+
+3.51. It has been suggested above (2.20–2.31, 2.44) that the mechanism which we are considering can be conceived either 'statically', as an apparatus capable of performing classifications or 'dynamically', as a process of classification. In the preceding discussion we have sometimes spoken in terms of the former, e.g., when we spoke of connexions between neurons through which impulses are transmitted, and sometimes in terms of the latter, when we spoke of the impulses evoking each other. These two aspects of the same phenomenon correspond to the two aspects of the system of sensory qualities which we discussed then. It should now be clear that it is the dynamic aspect which is the really relevant one and that the static view is merely a method which is sometimes convenient to use for describing the potential operations of the system.
+<br>
+
+<details>
+<summary></summary>
+上文已经说过（见2.20~2.31），我们正在考虑的机制，既能“静态地”看作执行分类的器官，又能”动态地”看作分类的过程。在前面的讨论中，我们有时候用的是前一种意义，如当我们说到可以传递脉冲的神经元之间的联结时，有时候我们用的是后一种意义，如当我们提到互相激发的脉冲时。同一现象的这两个方面，对应于我们曾经讨论过的感觉质系统的两个方面（译注：第二章第2节：感觉质的秩序的静态和动态方面）。现在应当明白，只有动态方面是真正相关的，静态方面只是为了描述系统的潜在运行而采用的权宜之计。
+</details>
+<br><br>
