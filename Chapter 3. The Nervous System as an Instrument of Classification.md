@@ -531,3 +531,192 @@
 上文已经说过（见2.20~2.31），我们正在考虑的机制，既能“静态地”看作执行分类的器官，又能”动态地”看作分类的过程。在前面的讨论中，我们有时候用的是前一种意义，如当我们说到可以传递脉冲的神经元之间的联结时，有时候我们用的是后一种意义，如当我们提到互相激发的脉冲时。同一现象的这两个方面，对应于我们曾经讨论过的感觉质系统的两个方面（译注：第二章第2节：感觉质的秩序的静态和动态方面）。现在应当明白，只有动态方面是真正相关的，静态方面只是为了描述系统的潜在运行而采用的权宜之计。
 </details>
 <br><br>
+
+## 5. The Classification of the Relations Between Classes
+
+<details>
+<summary></summary>
+类间关系的再分类
+</details>
+<br><br>
+
+3.52. There is no reason why such connexions as we have been considering should be formed only between primary sensory impulses, i.e. between impulses arriving through afferent fibres at the higher centres; they can evidently be formed in a similar manner between the further impulses which are evoked by the former and which represent classes of them. Any impulse which occurs as part of the following of one or more other impulses will, on each occasion when it thus occurs, acquire or strengthen connexions with other impulses which form part of the same following. Connexions of this kind will therefore also be formed between impulses which as primary impulses rarely if ever occur at the same time, but which on different occasions have become connected with the same third impulse, in the following of which they have in consequence become included.
+<br>
+
+<details>
+<summary></summary>
+没有理由认为，我们正在考虑的神经元联结，只有初始感觉脉冲之间才会形成，也就是说，在经由传入神经纤维抵达较高级中枢的脉冲之间形成。很显然，初始脉冲所引发的、作为初始脉冲的类别表征的一些后续脉冲之间，也能用类似的方式形成联结。任一脉冲可以是一个或多个其他脉冲的跟随脉冲的一部分，在每一种情形下，当该跟随脉冲发生时，它会获得（或者强化）与同一跟随的其他脉冲的联结。这样的联结因此也可以在下面这些脉冲之间形成：这些脉冲作为初始脉冲很少（即使有过）同时发生，但是在多个不同情形下与同样的第三个脉冲建立联结，并因此被包含在第三个脉冲的跟随脉冲之中（译注：本句话需要一点想象，也就是说，a、b作为初始脉冲，不同时发生，因此，难以建立联结，但是，a与c在一些情形下可以同时发生，因此，a、c可以建立联结。类似地，b与c在另一些不同的情形下同时发生，b、c建立联结，这样，a、b、c之间建立了联结，并且，a、b成为c的跟随脉冲之一部分）。
+</details>
+<br><br>
+
+3.53. This acquisition of connexions between impulses in consequence of their simultaneous occurrence in a secondary or derived character is specially important in so far as those neurons in the cerebral cortex are concerned which are not directly served by sensory receptors but which appear to act solely as intermediaries between other sensory neurons or between sensory and motor neurons. Impulses in such neurons will occur, and in turn themselves acquire connexions only in so far as they are part of the following of other impulses; but once they have acquired such a position in the system of connexions, they will in turn be able to acquire their own following and this will include impulses belonging to the following of all the different other primary impulses of which they form a part.
+<br>
+
+<details>
+<summary></summary>
+这种由于次级的或派生的脉冲同时发生而所建立的联结，对于大脑皮层的那些神经元来说特别重要。这些大脑皮层神经元并不直接接受来自一些感受器的脉冲，而似乎是完全作为感觉神经元之间或者感觉与运动神经元之间的中介。只有当大脑皮层神经元构成其他脉冲的跟随脉冲的一部分时，这些大脑皮层神经元才会发生脉冲，并转而在它们之间获得联结。但是，一旦大脑皮层神经元在联结系统中获得了这样一个地位，它们将转而能够获得自己的一个跟随，这个大脑皮层神经元的跟随，将包括属于“所有其他不同的初始脉冲的跟随”的一些脉冲，而大脑皮层神经元又是“所有其他不同的初始脉冲的跟随”的一部分。（译注：这句似乎比较拗口。字面上，大脑皮层神经元的跟随，可以包括所有初始脉冲的跟随的脉冲，而大脑皮层神经元又是所有其他初始脉冲跟随的一部分。你中有我，我中有你，有些循环跟随，这是否违背了脉冲传递的单向性？关键是这样理解，大脑皮层神经元既是所有其他的初始脉冲的“跟随”的一部分，但是所有的初始脉冲的跟随脉冲又要到作为高级神经中枢的大脑皮层中集合，大脑皮层神经元的“跟随”如何包括了所有其他的初始脉冲的“跟随”中的脉冲，在3.52中的第一层意思一个跟随脉冲如何与同一跟随的其他脉冲建立联系机制中得到了说明）。
+</details>
+<br><br>
+
+3.54. In the higher centres there occur undoubtedly a great many impulses which do not uniquely correspond to particular stimulations of sensory receptors but which represent merely common qualities attributed to the primary impulses, these representatives of classes of primary impulses will in turn become the objects of further processes of classification; the classes for which they stand will be further grouped into classes of classes, and this process can be repeated on many successive levels. We need, of course, not assume that these 'levels' are clearly separated or that the same impulse may not form part of the following of several other impulses which belong to different 'levels'.
+<br>
+
+<details>
+<summary></summary>
+在高级神经中枢中，无疑有大量的脉冲发生，这些脉冲并不唯一地对应于一些特定感受器的某些特定的兴奋，而只是代表赋予初始脉冲的共同的质（common qualities）；初始脉冲的一些类的表征，随后又转而成为进一步分类过程的对象；它们所代表的一些类将进一步组合到类的类，而且这一过程可以在多个连续层次上一再重复。当然，我们不必假定，这些“层次”之间能清楚地分开，或同一个脉冲不可以同时作为几个不同“层次”脉冲的跟随脉冲的一部分。
+</details>
+<br><br>
+
+3.55. The process of classification which we are considering is therefore 'multiple' not only in the two senses which we have discussed before (2.39–2.43), but also in a third sense: it can take place on many successive levels or stages, and any one of the various classes in which an impulse maybe included may in turn become the object of further classification. This third sense in which this process of classification may be multiple must not be confused with the second (2.41); the latter refers to the case where groups of simultaneously occurring impulses (*a*, *b*, *c*,), (*e*, *f*, *g*), (*i*, *k*, *l*), which, when they occur as groups, are as groups treated as members of the same class of groups. In the third sense multiple classification refers to the class *A* (of which individual impulses *a*, *b*, *c*, or groups of impulses (*a*, *b*, *c*), (*e*, *f*, *g*), etc. may be members) and the class *B* (of which the impulses *m*, *n*, *o*, or the groups of impulses (*m*, *b*, *o*), (*p*, *q*, *r*), etc. are members) and the similar class *C*, or rather to the 'symbols' representing the classes *A*, *B*, and *C*, which, by the common following they acquire, become members of a class of a higher order.
+<br>
+
+<details>
+<summary></summary>
+因此，我们正在考虑的这种分类过程，不仅在前面讨论的两种意义上（见2.39～2.43）是“多重”的，而且在如下第三种意义上也是如此：分类可以相继发生于多个层次或阶段，一个脉冲所属的不同类进而又可以成为继续分类的对象。绝不要把第三种意义上的多重分类同第二种多重分类（见2.41）相混淆。第二种多重分类指的是这样的情况，同时发生的几组脉冲，如（a，b，c）、（e，f，g）、（i，k，l），按照组间（groups）同时发生的情形，对组与组进行分类这些组被当作同一类型组群的成员；而第三种多重分类是指，类A（其中，单个脉冲a、b、c，或成组脉冲（a，b，c）、（e，f，g）等，为其成员）、类B（其中，单个脉冲 m、n、o，或成组脉冲（m，n，o）、（p，q，r）等，为其成员）以及相似的类C，甚至代表类A、B、C的一些“符号”（symbols），通过获得共同的跟随，成为一个更高一级类别的成员。
+</details>
+<br><br>
+
+3.56. These different forms of multiple classification which it is necessary to distinguish conceptually, will, of course, occur in various combinations, and we obtain thus possibilities of classification of (or discrimination between) the different individual impulses and groups of impulses which are practically unlimited. The consequent differences in the influence which different impulses will exercise on the whole course of the nervous processes, varying from identity through various degrees of similarity to complete difference, would be adequate for building up an extremely complex system of relations among the millions of impulses.
+<br>
+
+<details>
+<summary></summary>
+这些有必要在概念上加以区分的、不同形式的多重分类，在实际发生时，当然是交织在一起的。因此，几乎存在无限多种对不同的单个或成组脉冲进行分类（或相互区分）的可能性。不同的脉冲对整个神经过程的影响，从完全相同、不同程度的相似直至完全不同。不同脉冲之间的这种影响上的差异，足以在上百万个脉冲之间，构建一个极其复杂的关系系统。
+</details>
+<br><br>
+
+3.57. The word classification scarcely conveys an adequate idea of the almost infinite wealth of variety and gradation of the discriminations which can be performed by such an apparatus. Since it is not merely a question of a particular impulse either belonging or not belonging to a particular class, but also of its belonging to it more or less 'strongly' (according as the connexions with the classifying impulses are 'effective' or merely 'potential', and therefore in the latter case requiring more or less support in order to become 'effective'—3.24 and 3.37), it would be more appropriate to describe these complex processes by some such term as 'evaluation'. We shall occasionally employ this latter term in the place of 'classification' in order to stress that the process is capable of making distinctions of degree as well as distinctions of kind.
+<br>
+
+<details>
+<summary></summary>
+分类（classification）这个词，基本没有充分表达出这样一个器官所执行的、按照几乎无限多种类和等级加以区分的丰富意思。因为，这不仅是一个脉冲属于或不属于一个类问题，而且是它在多大程度上属于一个类，这取决于该脉冲与分类脉冲（classifying impulse）之间的联结是“有效的”或仅仅只是“潜在的”，若是后者，则需要或多或少的支持，联结才能成为“有效的”（见3.24和3.37）。这些复杂的过程用“评估（evaluation）”来表述可能更恰当。我们将偶尔使用“评估”代替“分类”，意在强调这个过程既能做出类型上的区分，又能做出程度上的区分。
+</details>
+<br><br>
+
+3.58. The combination of the different kinds of multiple classification opens up the possibility of a still further organization of the order of the impulses, because through it the differences of the positions occupied in the whole system of classification by the impulses belonging to different classes may themselves become the object of classification and thereby acquire distinct qualities of their own.
+<br>
+
+<details>
+<summary></summary>
+各种类型多重分类的混合，为脉冲秩序的进一步组织提供了新的可能，因为，通过它，隶属于不同类别的一些脉冲在整个分类系统中所占位置的差异本身，又成为分类的对象，并因而获得它们自己的明确的质。
+</details>
+<br><br>
+
+3.59. It has been pointed out before (3.17) that it is a somewhat misleading and artificial approach to trace the effects of a single afferent impulse as if it ever occurred in isolation and as if its position were to be determined in an otherwise quiescent system; and that it is doubtful whether such a single isolated impulse, even if it ever occurred, could produce a sensory quality. It is probable that only groups of impulses as such can acquire that distinct position in the whole system which we call its quality. There exists, moreover, a good deal of physiological evidence which makes it probable that it is the so-called 'gradients' between different impulses rather than the individual impulses which are the significant features<sup>[8]</sup>. We must, therefore, consider more fully this case where not a single impulse but only certain groups of impulses as groups acquire a distinct following of their own (the second kind of multiple classification) and where in consequence the specific following determining a class of groups of impulses will be evoked only if the whole of a group belonging to this class occurs.
+<br>
+
+[8] Cf. E. D. Adrian, 1947, p.82, and especially V. von Weizsaecker, 1947, passim.
+<br>
+
+<details>
+<summary></summary>
+前已指出（见3.17），追踪一个单独的传入脉冲的效果，仿佛该脉冲是单独发生的，仿佛脉冲的位置将在一个静止不动（除了该脉冲外）的系统中等待被决定，这种做法有些误导，并且是人为假定的。即使这样一个孤立脉冲曾经发生过，但它能否产生一个感觉质是值得怀疑的。很可能，只有成组的脉冲才能在整个系统中获得明确的位置，也就是我们所说的它的质。而且，有大量生理学证据认为，可能是不同脉冲之间的所谓“梯度（gradients）”而非一些单个脉冲，才是重要的特征<sup>[8]</sup>。因此，我们必须更充分地考虑如下情况：并非单一脉冲，而是某些脉冲组，作为组（as groups），获得了一个它们自己明确的跟随脉冲（多重分类的第二种意义上的分类），结果，这个特定的跟随脉冲代表了由一些脉冲组所组成的一类，只有当该类中任一整组脉冲发生时，才会被引发。
+<br><br>
+[8] 参见E. D. Adrian，1947年，第82页，以及特别是 V. von Weizsaecker，1947年，各处。
+</details>
+<br><br>
+
+3.60. The constituents of a following that will appear only if certain impulses forming a group occur together must be connected with the individual impulses forming the group by what we have called 'potential' connexions. The simplest instance of such a position would be provided by several primary impulses which possess potential connexions with the same other secondary impulse which will be called forth only if all the primary impulses forming the group occur at the same time (or in rapid succession). Several different groups of such individual impulses may evidently thus become connected with the same symbolic impulse (or following of impulses) which will then stand for a class of such groups of impulses. And the symbolic or secondary impulse (or following of such impulse) which stands for any one of this class of groups of impulses (performing thus the second kind of multiple classification) may then (by the third, or relay type, of multiple classification) become itself a member of some new and higher class of impulses representing classes of groups of impulses. This higher class will then be represented by impulses which are symbols of classes of symbols, and so on.
+<br>
+
+<details>
+<summary></summary>
+某些脉冲只有形成一个脉冲组，并整组地同时发生，才会引发一个跟随脉冲的某些组成部分。因此，该脉冲组中一些脉冲，必定与该跟随脉冲的一些组成部分，形成我们称之为“潜在”联结的关系。这种情形的最简单的例子是：几个初始脉冲，都与某个相同的次级脉冲之间形成了“潜在”联结关系，那么，只有这几个初始脉冲形成脉冲组，同时发生（或很快地相继发生）时，才会引起那个次级脉冲的发生。因此，这样一些单个脉冲所组成的一些不同的脉冲组，显然与那个相同的标记脉冲（或那些脉冲的跟随脉冲）产生联结，这个标记脉冲则代表了这些脉冲组所组成的一个类，也可以说，代表了该类中的任何一组脉冲（因此执行的是第二种多重分类）。这个标记脉冲或者次级脉冲（通过第三种或者相继的多重分类），其自身又可能成为一个新的、更高一级的脉冲类的一个成员，这个更高级的类表征了由许多脉冲组所组成的许多类。然后，这个更高一级的类，会被标记脉冲所组成的一些类的一些标记脉冲所表征，如此等等。
+</details>
+<br><br>
+
+3.61. As a result of such combinations of the different kinds of multiple classification it is evidently possible that the simultaneous occurrence of members of several different pairs (or groups) of different classes of impulses, will be classed as similar events or, we might say, as different events related similarly to each other. Since in such a case the same classifying impulse or impulses will be evoked by different pairs (or groups) of impulses which separately do not belong to the same class, it is legitimate to speak here of a classification of the difference (or relations) between classes of the first kind.
+<br>
+
+<details>
+<summary></summary>
+由于不同种类的多重分类的交织，显然有可能发生这种情况：一些不同脉冲组成不同的脉冲类，不同的脉冲类又进一步组成不同的一些脉冲类对（或一些脉冲类组）（译注：原文中，不同的“脉冲类组”用different groups of different classes of impulses表示，不同的“脉冲类对”用different pairs of different classes of impulses表示，脉冲类对显然不一定只是两类脉冲结成的对，可以有多类脉冲结成的对），当这些不同脉冲类对（类组）的一些成员同时发生时，这些同时发生的脉冲，将被归类为一些相似的事件，或者我们可以说，作为不同的事件，但是彼此有相似的联系（译注：这些脉冲属于不同的事件，是因次脉冲属于不同的脉冲类，但这些脉冲对由于同时发生而在建立了联结，这就成为不同脉冲类之间的共同联结，这类联结越多，两个脉冲类的相似性越高。3.62有例子说明脉冲对）。由于在这种情况下，同样一个或多个分类脉冲（译注：classifying impulse对其他的脉冲进行分类），将被不同的成对（或者成组）脉冲所引发，而这些脉冲对或者脉冲组中的脉冲单独来看并不属于同一类，所以，可以合理地说这是对第一种分类的类间差异（或关系）的再分类（译注：第一种分类也就是一些单个脉冲组成的类）。
+</details>
+<br><br>
+
+3.62. In order to bring out distinctly the meaning of such a classification of the difference (or relation) between different classes, it will be useful to consider the different meanings of the expressions 'respond differently to different impulses', 'show the same difference in the response to different pairs of impulses', and 'respond to a difference between impulses'. In these expressions 'respond', of course, does not necessarily refer to any peripheral response of the organism but to the symbolic or classifying responses in the central nervous system. 'To respond differently to different impulses' then corresponds to what we have called simple classification. 'To show the same difference in the response to impulses of different pairs which in other respects are classified as equal' means that although, e.g., the impulses *a* and *b* in most respects belong to the same classes and similarly the impulses *e* and *f* also belong in most respects to the same other classes, there is at least one reaction which *a* and *e* and another which *b* and *f* have in common. 'To react to a difference', finally, means that any member of the class *A* occurring with any member of class *B* will produce the same response. If this same classifying response is also evoked by the occurrence of any member of class *E* together with any member of class *F*, and by the occurrence of any member of class *K* together with any member of class *L*, we can say that the differences or relations between the classes (or qualities) *A* and *B*, *E* and *F*, and *K* and *L* are the same.
+<br>
+
+<details>
+<summary></summary>
+为了清晰地说明对类间差异（或关系）的这样一种再分类的意义，让我们考虑如下说法的不同含义：“对不同脉冲作不同反应”，“对不同的脉冲对（pairs of impulses）的反应表现同样的差异”及“对脉冲之间的一个差异作反应”。当然，这些说法中的“反应”（respond），所指的并不必然是指有机体的外周反应，而是中枢神经系统的标记性或分类性反应。“对不同脉冲作不同反应”因此对应于我们所说的简单分类。“对在其他方面属于相同的类的几对脉冲的反应，呈现同样差异”可以用一个例子说明：脉冲a和b在大多数方面属于同样的一些类，相似地，脉冲e、f也在大多数方面属于同样的另一些类，但a和e两者至少有一个反应是一样的（译注：假设两者都引发脉冲g），同样，b和f两者至少有另一个反应是一样的（译注：假设两者都引发脉冲h。在这里脉冲对分别为（a，b）和（e，f），它们在其他方面都被划进一些相同的类，但是，至少有一个反应在a、b之间是不同的，在e、f之间也至少有一个反应不同，但是，a、b所引发的反应的差异和e、f所引发反应的差异，是相同的，即为g、h之差）。最后，“对一个差异作反应”意味着，类A的任何一个成员和类B的任何一个成员同时发生时，将产生一个同样的反应（译注：如引发脉冲X）。如果类E和类F的任何一个成员的同时发生，也能引起这个同样的分类反应（译注：如引发脉冲X），相似地，类K和类L也能引起这个同样的分类反应，那么，我们可以说类（或质）A、B之间，类E、F之间，类K、L之间的差异或关系是同样的。（译注：三个脉冲组（A、B）、（E、F）、（K、L）都归为一类）。
+</details>
+<br><br>
+
+3.63. The impulses which in this manner come to stand for, or to represent, particular classes of relations between other impulses will in turn also acquire their own following and thereby obtain their own distinct functional significance: the qualities represented by their common following would attach to the relations between the primary impulses rather than to those impulses themselves. Or, to express the same idea differently, the various kinds of relations between different impulses may themselves become differentiated from each other and thus become capable of forming the starting points of distinct chains of further impulses.
+<br>
+
+<details>
+<summary></summary>
+这些脉冲——以这种方式来代表或表示其他脉冲之间的一些关系所组成的一些特定的类——也将转而获得它们自己的一个跟随脉冲，并因此拥有一个独特的功能意义：由它们共同的跟随脉冲所代表的质，将附加在初始脉冲之间的关系上，而不是赋予初始脉冲本身。换言之，不同脉冲之间所形成的一些关系的不同种类本身，可以彼此区分（归类），因而能够成为一些独特的后续脉冲链条的起点。
+</details>
+<br><br>
+
+3.64. The relations between impulses or classes of impulses may thus be ordered as a system, or be classified, in the same way and by the same kind of process by which the individual impulses or groups of impulses are arranged in an order. It is in fact only at this point that, strictly speaking, we are entitled to speak of different relations between the impulses (see 1.56–1.61 and 2.20). It will now be seen how, as a result of the hierarchical organization of the connexions between different impulses, the one kind of 'relation' from which we started (namely the causal connexion between the impulses) can be used to build up complex structures with regard to which it is legitimate to speak of different kinds of relations existing between the various elements.
+<br>
+
+<details>
+<summary></summary>
+就这样，按照将一些单个脉冲或脉冲组有序安排所采用的同样（分类）方式和过程，把脉冲之间的关系，以及一些脉冲类之间的关系，也被组织为一个系统或被分类。事实上，只有到这时，严格地说，我们才有资格谈论脉冲之间的不同关系（见1.56～1.61和2.20）。现在读者可以看出，由于不同脉冲之间的联结的层级组织结构，我们是如何从一种“关系”（即2.20中提到的脉冲之间的因果联结）开始，建立起复杂的结构，进而依据这个复杂的结构，我们才有理由谈及存在于不同的基本要素之间的各种不同的关系。
+</details>
+<br><br>
+
+3.65. This process, by which the relations on which the classification of the primary impulses is based, become in turn the object of classificatory processes, can evidently be repeated on many levels. Not only relations between impulses, but relations between relations between impulses, and so forth, may all acquire their distinct following and in consequence become capable of forming the starting point for distinct further processes.
+<br>
+
+<details>
+<summary></summary>
+对初始脉冲分类所依据的关系，接着又成为分类过程的对象。显然，这个过程可以在许多层次上重复。不但脉冲之间的关系，而且脉冲之间的关系的关系，等等，都可以获得各自独特的跟随脉冲，并因此能够成为独特的新过程的起点。
+</details>
+<br><br>
+
+3.66. The complexity of the order which can be built up by means of this variety of relations is for all practical purposes unlimited. Given the number of separate neurons in the higher nervous centres and the number of the possible connexions between them, the problem is not one of the limitation of the number of possible differences between their respective positions in the whole system, but rather the inadequacy of our mind to follow out the full degree of complexity of the order which can thus be determined. It seems indeed that any conceivable order or structure of relationships could be reproduced within such a system.
+<br>
+
+<details>
+<summary></summary>
+通过这种关系的变化所能够建立的秩序，实际上可以无限复杂。给定高级神经中枢内单个神经元的数量，以及它们之间可能联结的数量，问题不是这些神经元各自在整个系统中的位置（译注：神经元的位置是指它在大脑中的拓扑位置）的可能差别的数量限制，而是我们的心不足以彻底弄清楚这样建立起来的秩序的复杂程度。确实，这样一个系统，似乎可以再生任何可想象的关系秩序或结构。
+</details>
+<br><br>
+
+3.67. The differences in the functional significance or in the 'quality' which different groups of impulses may acquire as groups, and which may be independent of the functional significance which the individual impulses forming these groups possess if they occur singly, is thus a problem of the same character as that of the functional differentiation of the individual impulses, and can be answered by recourse to the same principle. But although the processes which bring about these differentiations are in principle independent of each other, and while it is even possible that only the classification of the groups and never that of individual impulses is the significant phenomenon, these classifications on different levels will, of course, interact with each other.
+<br>
+
+<details>
+<summary></summary>
+因此，脉冲组的功能意义或“质”的差异，可以是各个脉冲组以组为单位而获得的，并可以独立于组中的单个脉冲发生（如果它们能够单独出现的话）所获得的功能意义的差异。脉冲组之间的功能意义的差异或者“质”的差异，与个别脉冲的功能区分是同样性质的问题，并可诉诸同样的原理来回答。虽然在原则上，导致这些区分的一些过程原则上相互独立，同时，甚至可能只有对组的分类是重要的现象，而对个别脉冲的分类并不重要，各个层次的分类当然会产生相互作用。
+</details>
+<br><br>
+
+3.68. There will thus exist as much justification for saying that the capacity of the individual impulses to combine with others into groups possessing distinct functional significance will contribute to the distinct character which these impulses possess individually, as there is for saying that the latter will contribute to the distinctive following possessed by the group as group. Neither of these two aspects of what is a single process can in any sense be regarded as more fundamental. Both contribute in the same way to the organization of the whole system of sensory qualities; and it is the whole complex order thus produced which determines the characteristic position within this order of individual impulses as well as of groups of impulses.
+<br>
+
+<details>
+<summary></summary>
+因此，这里有很多理由认为，一些单个脉冲同其他脉冲结合成为拥有独特功能意义的脉冲组的能力，有助于这些脉冲分别单独拥有清晰的特征。同样，我们也有同样的理由认为，后者有助于脉冲组作为整组拥有清晰的跟随脉冲。这两个方面是单一过程，不能说哪个方面更为基础。它们都以同样的方式对组织整个感觉质的系统作了贡献。正是由此形成的全部复杂秩序，决定了个体脉冲和脉冲组在其中特有的位置。
+</details>
+<br><br>
+
+3.69. The fact that chains of further processes ('associations') can be evoked not only by the 'elementary' sensory qualities (which were supposed to correspond to the occurrence of particular primary impulses), but also by certain 'abstract' attributes of different groups of sensations (such as figures, tunes, rhythms, or abstract concepts), has usually been regarded as an insurmountable obstacle to any physiological explanation of mental processes.<sup>[9]</sup> For the approach followed here no such difficulty arises: the problem of the equivalence of 'similar' complexes of stimuli is not different in principle from the problem why the same associations should become attached to different impulses which correspond to the same 'elementary' qualities. The problem of equivalence in both these instances is basically the same and can be solved by the application of the same general principle of explanation.
+<br>
+
+[9] Cf, e.g., G. F. Stout, 1915, p. 88, and E. D. Adrian, 1947, p. 82; 'The nervous system reacts to relations between stimuli and performs the appropriate task with any part of the motor system that is available. We cannot represent it as a series of machines for operating upon the map of events unless we add a number of devices to make good this fundamental difference. On the sensory side there must be something to abstract the significant element of a pattern and on the motor side something to do just the reverse, to convert the abstraction into concrete movement.
+<br>
+
+<details>
+<summary></summary>
+某些“基本”感觉质（被认为对应于一些特定的初始脉冲的发生），甚至是一些不同的感觉组（groups of sensations）的某种“抽象”属性（比如图形、曲调、节奏或者抽象概念），都可以激发一些后续过程链（即“联合”）（译注：原文中联合用associations表示）。这个事实往往被视为用生理过程解释心理过程所不可逾越的障碍<sup>[9]</sup>。采用我们这里的方法，就没有这样的困难：“相似”的刺激的复合体（complexes of stimuli）的等价问题，在原则上等同于这样的问题——为什么相同的联合（associations，后续过程链）应附加到不同脉冲后面，而这些不同脉冲对应于同一种“基本”感觉质（译注：这里后续过程或者说“联合”就是所谓的跟随脉冲，把所有关联的脉冲联合起来，代表着一种“基本”质，可以为不同的脉冲所引发）。这两种情况下的等效问题基本上相同，并可运用同样的一般解释原理将予解决。
+<br><br>
+[9] 例如参见G. F. Stout，1915年，第88页和E. D. Adrian，1947年，第82页：“神经系统对于刺激之间的关系作出反应，并同可利用的运动系统的任何部分一起执行恰当的任务。我们不能将其描述为一系列在事件地图上运行的机器，除非加入很多装置来补偿这个根本的差异。在感觉这方面，必须有某些东西把一个模式的重要元素抽象出来，而在运动方面恰恰相反，把抽象转化为具体运动。”
+</details>
+<br><br>
+
+3.70. Once a given impulse has acquired a definite following in common with other impulses, any new connexion which it acquires will become attached also to the impulses of its following and will be evoked, therefore, also by the other primary impulses with which it shares part of its following, although those other primary impulses may never have occurred at the same time with those others with which they become in this indirect manner associated. If all the different qualities which different impulses have in common are represented by certain symbolic impulses standing for these qualities and included in the following of all the impulses possessing that quality, there is no difficulty about the manner in which associations will become attached to such common qualities of different impulses rather than to the individual impulses. The phenomena of transfer and generalization of learning (1.50) are a direct consequence of the fact that identical mental attributes are represented by identical physiological impulses.
+<br>
+
+<details>
+<summary></summary>
+一旦某个给定初始脉冲（a）同其他一些初始脉冲（b、f、g等）获得了共同的一个确定跟随脉冲（c），前者（a）所获得的任何新联结（d），也将添加到它（a）的跟随（c）的一些脉冲上，并且，新联结（d）也将因此被与它（a）共享部分跟随脉冲的某些其他初始脉冲（b、f、g等）所激活，尽管b、f、g可能从来没有和d同时发生过，b、f、g等只是通过a间接地与d联合起来。我们上面已经说过，记号脉冲（symbolic impulses）代表感觉质，并且被包含在所有拥有那种质的脉冲的跟随脉冲中。如果说，不同的脉冲共同拥有的、所有的不同的质，能够由某些记号脉冲所表征，并被包括在拥有那种质的所有脉冲的跟随脉冲之中，那么，就不难理解一些联合（“association”）将附加到不同的脉冲所共有的这些质后面而不附加到一些单个脉冲后面的方式。学习当中的迁移（transfer）和归纳现象（generalization）（见1.50）就是如下事实的直接结果：同样的一些心理属性由同样的一些生理脉冲所表征。
+</details>
+<br><br>
