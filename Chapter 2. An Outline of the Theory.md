@@ -123,7 +123,7 @@
 2.10. Isomorphism between two structures or orders does not imply isomorphism between any properties their elements may possess apart from their place in the structure. This needs special emphasis as the term isomorphism has been used by Boring<sup>[3]</sup> to describe a correspondence between individual mental events (i.e., parts of our third order) and individual physical and neural events. He speaks of 'isomorphic transmission' of some constant structural feature from the stimulus through the impulse to the sensation, and in this sense the concept of isomorphism would indeed, as he points out, be merely a form of the naïve conception against which Johannes Müller's theory of the specific energy of nerves was directed. It is possible that in the vague use made of the concept by the gestalt school this meaning has been mixed up with the other one, but it need hardly be stressed that it has nothing to do with the sense in which the concept is employed here.
 <br>
 
-[3] E. G. Boring 1935, p. 244, 1936, pp. 574-575, and 1942, pp. 83–90.
+[3] E. G. Boring 1935, p. 244, 1936, pp. 574–575, and 1942, pp. 83–90.
 <br>
 
 <details>
