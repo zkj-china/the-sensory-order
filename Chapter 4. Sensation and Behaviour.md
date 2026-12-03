@@ -1,4 +1,4 @@
-# Chapter 3. Sensation and Behaviour
+# Chapter 4. Sensation and Behaviour
 
 <details>
 <summary></summary>
