@@ -267,7 +267,9 @@
 
 <details>
 <summary></summary>
-正如我们已经看到的，对不同刺激越来越细的相互区分，以及相伴随的，对任何一些刺激亚组的反应的可变性和复杂程度的增加，要求这些刺激的代表脉冲被带到一起（译注：即同时发生），从而它们能够以一种再现它们一些重要关系的方式相互作用。这种调节越是综合，越是需要中枢神经系统精巧复杂，越是需要不管并能够取消刺激和反应间的直接联结的因果效应。（新版译文：越是综合的调节，就要求中枢神经系统以越复杂的方式超越刺激-反应的简单对应。）
+正如我们已经看到的，对不同刺激越来越细的相互区分，以及相伴随的，对任何一些刺激亚组的反应的可变性和复杂程度的增加，要求这些刺激的代表脉冲被带到一起（译注：即同时发生），从而它们能够以一种再现它们一些重要关系的方式相互作用。这种调节越是综合，越是需要中枢神经系统精巧复杂，越是需要不管并能够取消刺激和反应间的直接联结的因果效应。
+<br><br>
+最后一句的新版译文：越是综合的调节，就要求中枢神经系统以越复杂的方式超越刺激-反应的简单对应。
 </details>
 <br><br>
 
@@ -742,14 +744,12 @@
 </details>
 <br><br>
 
-4.69. But although the order of affective qualities will constitute a sub-system in the more comprehensive system of qualities (in the sense that the impulses belonging to it will be less closely connected with impulses in other parts of the larger system than they are connected among themselves), this does not prevent this subsystem from contributing to the differences between sensory qualities, and vice versa. By becoming connected with sensory qualities those differently organized qualities can add, as it were, an additional dimension to the order of sensory qualities, and similarly the differences between the different sensory qualities associated to different groups of the latter may assist in enriching the variety of differentiations between the former.
+4.69. But although the order of affective qualities will constitute a sub-system in the more comprehensive system of qualities (in the sense that the impulses belonging to it will be less closely connected with impulses in other parts of the larger system than they are connected among themselves), this does not prevent this sub-system from contributing to the differences between sensory qualities, and vice versa. By becoming connected with sensory qualities those differently organized qualities can add, as it were, an additional dimension to the order of sensory qualities, and similarly the differences between the different sensory qualities associated to different groups of the latter may assist in enriching the variety of differentiations between the former.
 <br>
 
 <details>
 <summary></summary>
 但是，尽管情感质的秩序构成了一个更综合的心理质系统的子系统（子系统意味着属于此子系统的脉冲之间的联结更紧密，而它们与更大的系统的其他部分的脉冲的联结较少一些），这并不妨碍这个系统帮助区分感觉质之间的差异，反之亦然。那些按不同方式组织起来的情感质，通过与感觉质建立联结，似乎成为感觉质的秩序的一个附加的维度，类似地，不同感觉质之间的差异，与不同组的情感质联合，也有助于丰富感觉质之间差异的多样性。（译注：原文如此，意义与前面相一致，但最末一句中的“感觉质”也可以改为“情感质”。）
-<br><br>
-（新版译文：那些按不同方式组织起来的情感特质，通过与感觉特质建立连接，似乎成为感觉的秩序的一个附加维度。类似地，不通感质之间的差异，与不同的情感特质联合，也有助于丰富情感差异的多样性。）
 </details>
 <br><br>
 
@@ -759,8 +759,6 @@
 <details>
 <summary></summary>
 这里对情感质的决定过程的解释，与人们所熟知的詹姆士-兰格的情绪理论相符合。如同我们前面提到的贝克菜的空间视觉理论（见3.40~3.42），詹姆士-兰格理论可以被认为是这里概述的心理质理论的一个特例。为了使得詹姆士-郎格理论适合我们的结构，需要作一定的修改，实际上是与我们曾经做出过的、关于本体感受脉冲在决定空间感知中的作用所作的修饰一样。我们不应认为，与一个给定刺激相伴随的身体反应所产生的实际感觉，决定这个刺激的情感含义（affective value），而只是记录身体状态的生理脉冲的跟随脉冲决定了情感的质，这样的跟随脉冲也以同样的方式决定了特定的功能意义，这就是我们所知的感觉质（译注：不是实际的身体感觉本身，而是记录身体状况的生理脉冲的跟随脉冲，决定情感质或感觉质）。
-<br><br>
-（新版译文：事实上，同感质的决定类似，一个刺激的情感价值（affective value）并不是由它造成的身体感受决定的，而是由记录身体状态的神经脉冲的跟随脉冲决定的。）
 </details>
 <br><br>
 
