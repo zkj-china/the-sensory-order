@@ -688,3 +688,96 @@
 我们现在的目的仅仅是要说明，某些不同的刺激，除了由于它们与其他刺激有规则地联合出现，而获得了对于某个有机体来说某种“客观”意义之外，它们也将通过满足有机体某种需求的能力而获得一个特别的“主观”或“实用”意义。这些赋予刺激这种主观意义的联结，不仅在有需求的条件下通过某些固定的刺激反应而发挥作用，而且，也通过某些内在的需求使得有机体主动寻找某些刺激而发挥作用（译注：前者是被动的，后者是主动的）。根据瞬时需求（momentary needs）所决定的目标对刺激作出评估，我们将在研究一个环境表征如何使得有机体“有目的”地行动这个一般问题的时候，作进一步的探讨。
 </details>
 <br><br>
+
+## 8. Emotions and the James-Lange Theory
+
+<details>
+<summary></summary>
+情绪和詹姆士-兰格（James-Lange）理论
+</details>
+<br><br>
+
+4.64. The second kind of dispositions, emotions, are dispositions for a type of actions which in the first instance are not made necessary by a primary change in the state of the organism, but which are complexes of responses appropriate to a variety of environmental conditions. Fear and anger, sorrow and joy, are attitudes towards the environment, and particularly towards fellow members of the same species, which may become attached to, and then regularly evoked by, a great many different classes of stimuli.
+<br>
+
+<details>
+<summary></summary>
+有一种倾向是，情绪对某一类型行为的倾向——这些倾向首先并非是有机体状态的基本变化所必需的，而是适用于不同环境条件的反应复合体（complexes of responses）。恐惧和愤怒，悲伤和愉快，是对于环境的不同态度，尤其是对同一物种的同伴的态度。这些情感逐渐跟许多不同类型的刺激联系起来，并且被这些刺激有规律地激发出来。
+</details>
+<br><br>
+
+4.65. This means that a great variety of external events, and also some conditions of the organism itself, may evoke one of several patterns of attitudes or dispositions which, while they last, will affect or 'colour' the perception of, and the responses to, any external event. In the mental order of events, that is in the influence which external stimuli can exercise on further mental processes and on behaviour, these states will occupy positions which in many ways will be similar to those of the sensory qualities: the occurrence of any one of them will be capable of modifying the result of a given sensory situation in the same kind of way in which the appearance of a new sensory experience could do so.
+<br>
+
+<details>
+<summary></summary>
+这意味着，许多不同的外部事件，以及有机体自身的某些状况，可能引发某一种态度或倾向模式。当这些态度或倾向存在时，它们将会影响或“着色（colour）”对任何外部事件的感知及反应。在事件的心理秩序中，这种效应表现在外部刺激对进一步心理过程和行为产生的影响中。这些情绪状态拥有的地位在许多方面同感觉质的地位很相似：任何一个情绪的出现都能够修改一个给定情景的感知的结果，正如一个新获得的感觉经验会对后面或前面的情景感知产生影响那样。
+</details>
+<br><br>
+
+4.66. Emotions may thus be described as 'affective qualities' similar to the sensory qualities and forming part of the same comprehensive order of mental qualities. But they differ, of course, in some respects from the sensory qualities and must be regarded as forming a distinct sub-system of the more comprehensive mental order. The relation between the order of affective qualities and the order of sensory qualities must be conceived as somewhat similar to the relations between the orders of the different sensory modalities which also form sub-systems of the more comprehensive order of all sensory qualities (3.75).
+<br>
+
+<details>
+<summary></summary>
+因此，情绪可以被称为“情感的质”（affective qualities），类似于感觉的质（sensory qualities），并构成相同的心理的质（mental qualities）的综合秩序的一部分。但是，情感的质当然在一些方面同感觉的质有所不同，必须被看作更为综合的心理秩序的一个子系统。情感质的秩序和感觉质的秩序之间的关系，一定程度上应当被看作类似于不同的感觉模块所构成的秩序之间的关系，而不同的感觉模块也是感觉质的综合秩序的子系统。
+</details>
+<br><br>
+
+4.67. The most conspicuous difference between the order of the sensory qualities and the order of the affective qualities is that, while the former is organized with spatial relationships as one of its main ordering principles, the affective qualities do not refer to particular points in space. They represent not qualities of particular things but rather a condition of an interval of time as a whole. They will refer not to what is to be expected of an external position but are rather a temporary bias or preference for certain types of responses towards any external situation.
+<br>
+
+<details>
+<summary></summary>
+感觉质的秩序和情感质的秩序之间最明显的不同是，感觉的质是以它们的空间关系作为主要的排序原则，而情感的质并不指代空间上的特定的点。它们并不代表特定事物的质，而是代表一个时间段作为一个总体的状况。它们并不指代一个期望的外部位置，而是指对外部情境作出某种类型反应的暂时偏爱（bias）或偏好（preference）。
+</details>
+<br><br>
+
+4.68. These important differences between sensory and affective qualities, however, do not alter the fact that the general principle by which they are determined is the same. The similarity of the response to different stimuli will in both instances be determined by the fact that the corresponding different nervous impulses will evoke the same following of other impulses. Similar emotions, as similar sensations, are nervous impulses which evoke the same following and which are therefore functionally equivalent and classified as the same kind of event. The main difference is that within the sensory sub-system of the mental order the classifying connexions will be mainly with other impulses representing sensory stimuli, while in the affective sub-system the classifying connexions will be mainly with impulses representing certain types of behaviour.
+<br>
+
+<details>
+<summary></summary>
+然而，感觉质和情感质之间的这种重要区别，并不能改变这样一个事实：决定它们的一般原理是相同的。在这两种情况下，对于不同刺激产生反应的相似性，都是由于对应的不同神经脉冲具有相同的跟随脉冲。相似的情感，如同相似的感觉，就是那些能够引发相同跟随脉冲，因而在功能上等效，而被划入同一类的神经脉冲。感觉质和情感质的主要区别是：在心理秩序的感觉质子系统内，分类联结主要是涉及表征感觉刺激的脉冲，而在情感质这个子系统中，分类联结主要是涉及代表某类行为的脉冲。
+</details>
+<br><br>
+
+4.69. But although the order of affective qualities will constitute a sub-system in the more comprehensive system of qualities (in the sense that the impulses belonging to it will be less closely connected with impulses in other parts of the larger system than they are connected among themselves), this does not prevent this subsystem from contributing to the differences between sensory qualities, and vice versa. By becoming connected with sensory qualities those differently organized qualities can add, as it were, an additional dimension to the order of sensory qualities, and similarly the differences between the different sensory qualities associated to different groups of the latter may assist in enriching the variety of differentiations between the former.
+<br>
+
+<details>
+<summary></summary>
+但是，尽管情感质的秩序构成了一个更综合的心理质系统的子系统（子系统意味着属于此子系统的脉冲之间的联结更紧密，而它们与更大的系统的其他部分的脉冲的联结较少一些），这并不妨碍这个系统帮助区分感觉质之间的差异，反之亦然。那些按不同方式组织起来的情感质，通过与感觉质建立联结，似乎成为感觉质的秩序的一个附加的维度，类似地，不同感觉质之间的差异，与不同组的情感质联合，也有助于丰富感觉质之间差异的多样性。（译注：原文如此，意义与前面相一致，但最末一句中的“感觉质”也可以改为“情感质”。）
+<br><br>
+（新版译文：那些按不同方式组织起来的情感特质，通过与感觉特质建立连接，似乎成为感觉的秩序的一个附加维度。类似地，不通感质之间的差异，与不同的情感特质联合，也有助于丰富情感差异的多样性。）
+</details>
+<br><br>
+
+4.70. This account of the determination of the affective qualities of course corresponds very closely to the familiar James-Lange theory of emotions. As we said before of the Berkeleyan theory of spatial vision (3.40–3.42), the James-Lange theory also may be regarded as a special case of the theory of mental qualities here outlined. The modifications which are required to make the James-Lange theory fit into our scheme are practically the same as those which we had to make with regard to the rôle which proprioceptive impulses play in determining the perception of space. We shall not regard the actual sensations produced by the various bodily accompaniments of a given stimulus as determining its affective values, but merely the following of physiological impulses which record the states of the body and which, in the same manner in which such a following can determine the peculiar functional significance which we know as sensory qualities, can also determine affective qualities.
+<br>
+
+<details>
+<summary></summary>
+这里对情感质的决定过程的解释，与人们所熟知的詹姆士-兰格的情绪理论相符合。如同我们前面提到的贝克菜的空间视觉理论（见3.40~3.42），詹姆士-兰格理论可以被认为是这里概述的心理质理论的一个特例。为了使得詹姆士-郎格理论适合我们的结构，需要作一定的修改，实际上是与我们曾经做出过的、关于本体感受脉冲在决定空间感知中的作用所作的修饰一样。我们不应认为，与一个给定刺激相伴随的身体反应所产生的实际感觉，决定这个刺激的情感含义（affective value），而只是记录身体状态的生理脉冲的跟随脉冲决定了情感的质，这样的跟随脉冲也以同样的方式决定了特定的功能意义，这就是我们所知的感觉质（译注：不是实际的身体感觉本身，而是记录身体状况的生理脉冲的跟随脉冲，决定情感质或感觉质）。
+<br><br>
+（新版译文：事实上，同感质的决定类似，一个刺激的情感价值（affective value）并不是由它造成的身体感受决定的，而是由记录身体状态的神经脉冲的跟随脉冲决定的。）
+</details>
+<br><br>
+
+4.71. We do, therefore, not propose to say, with William James, that emotions are 'a set of kinesthetic and organic sensations'. We shall merely contend that the connexions with impulses recording certain connected sets of changes in the general state of the body can give certain central impulses that peculiar position in the whole system of mental events which we know as the different affective qualities.
+<br>
+
+<details>
+<summary></summary>
+因此，我们不想赞成威廉姆·詹姆士的说法：情绪是“一套运动感觉和器官的感觉”（译注：1884年美国心理学家威廉·詹姆斯提出情绪变化是对自身身体变化的感知的理论。情绪只是对于一种身体状态的感觉。1885年丹麦生理学家卡尔·兰格也不约而同提出了基本相同的理论，认为情绪是一种内脏反应。后来人们把两人提出的理论合称为詹姆斯-兰格情绪学说）。我们仅仅要主张，一些记录了身体一般状态由一种状态到另一种相关状态的变化的脉冲联结，能够在整个心理事件系统中，赋予某些中枢脉冲一个特定位置，这就是我们所知的不同的情感的质。
+</details>
+<br><br>
+
+4.72. The James-Lange theory of emotions (like Berkeley's theory of spatial vision) would thus appear to be justified in its endeavour to reduce the qualitative attributes of those mental events to relations between different impulses which, if fully evaluated, might evoke certain other sensations. Both theories, however, fall short of a real answer to their problem, and in fact merely shift the problem to a different point, because they attempt to explain the quality of one kind of experience by reference to qualities occurring in another kind of experience, which latter they take as not requiring explanation. In so far as they were concerned with only that one kind of mental quality this procedure was inevitable. But if we consistently follow up and generalize the principle underlying those theories, there remain of course no given mental qualities; we are forced to replace the whole system of qualities by a system of relations between initially undifferentiated elements which can be conceived to be isomorphic with the system of qualities which we have to explain.
+<br>
+
+<details>
+<summary></summary>
+因此，詹姆士·兰格的情绪理论（正如贝克菜的空间视觉理论）如果努力把那些心理事件的质的维度，简化为不同脉冲——如果得到充分的评估可能激发其他的感觉——之间的关系（译注：评估隐含与其他的脉冲联结分类，充分的评估，意味着更多的其他脉冲，评估的含义见3.57），这使得此理论更令人信服。但是，詹姆士·兰格和贝克莱的理论都没有为他们的问题给出一个真正的答案，因为他们试图解释一种经验质的策略是，参照另一种经验中的质，并把它假定为不需要解释的（译注：两个理论仅仅是把问题转移了）。只要这两个理论仅仅关注一种心理质，这样的做法（译注：把问题转移）就是不可避免的。但是，如果我们把他们的理论贯彻到底，并且将这些理论背后的原理一般化，那么当然不会存在给定的心理质。我们不得不把整个质的系统，用一个由原本无差异的元素之间的关系所组成的系统来取代，而这个关系系统能够被认为是与我们要解释的质的系统同构的。
+</details>
+<br><br>
