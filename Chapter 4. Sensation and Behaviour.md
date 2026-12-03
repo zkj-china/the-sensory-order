@@ -103,3 +103,170 @@
 在研究本体感受脉冲的意义时，我们不仅要简略地考虑，记录与感知相伴随的一些姿势和动作的一些脉冲，对区分感觉的效果，还要考虑在这种情形下，一些刺激在不同皮下层水平（subcortical levels）上产生的一些反应的回复报告（back-reports of responses）的作用，而且还要特别考虑，各种“维持生命过程所必需的”（biogenic）脉冲的意义。这种维持生命过程所必需的脉冲是由有机体的植物性调节过程产生的，与各种本能冲动（urges）、内驱力（drives）、欲望（wants）密切相关。当然，这些本能性的欲望和冲动对于有目的行为的任何解释是至关重要的。
 </details>
 <br><br>
+
+## 2. Evolution and the Hierarchical Order of the Central Nervous System
+
+<details>
+<summary></summary>
+中枢神经系统的演化和层级秩序
+</details>
+<br><br>
+
+4.11. The continued existence of those complex structures which we call organisms is made possible by their capacity of responding to certain external influences by such changes in their structure or activity as are required to maintain or restore the balance necessary for their persistence. This involves, even in the most primitive organisms, some capacity of discriminating responses to different physical stimuli, and perhaps even some capacity of 'learning',<sup>[1]</sup> although we know very little about the nature of such individual learning (as distinguished from the process of hereditary selection of such individuals as show appropriate adjustments).
+<br>
+
+[1] See H. S. jennings, 1906.
+<br>
+
+<details>
+<summary></summary>
+我们称之为生物体的这种复杂结构之所以能够持续存在，是因为它们能够通过结构或者行为的调整，对某种特定的外界影响作出反应，以保持或恢复它们生存所需的平衡。尽管我们对个体学习（不同于个体遗传选择的过程，因为学习能够使个体表现出适当的调整）的本质知之甚少，但我们知道，即使是最原始的生物体，这种调整也涉及对不同的物理刺激作出不同的反应的能力，或许还涉及某些“学习”能力<sup>[1]</sup>。
+<br><br>
+[1] 参见H. S. Jennings，1906年。
+</details>
+<br><br>
+
+4.12. The fact that an organism will respond differently to different external forces acting upon it is, of course, not peculiar to organisms. It would be merely an instance of different causes producing different effects. The peculiar problems presented by organisms appear only where they respond to particular stimuli in the manner which will secure their continued existence, and in so far as they develop specific organs which enable them not only to discriminate between different stimuli, but to react differently to the same stimuli if they appear in different combinations with other stimuli or when the organism itself is in different states.
+<br>
+
+<details>
+<summary></summary>
+事实上，对不同的外部刺激作出不同的反应不是生物体所特有的。生物对作用于它的不同刺激作出不同的反应，仅仅是不同原因导致不同结果的一个例子。生物所提出的特有的问题是，它们能以特定的方式对特定的刺激作出反应，从而保证它们的长期存续，生物演化出了一些特定的器官，不仅让它们可以区分不同的刺激，而且对同样的刺激，如果该刺激同其他刺激以不同的组合出现，或者有机体处于不同状态，生物也能作出不同的反应。
+</details>
+<br><br>
+
+4.13. It is perhaps worth stressing that the problem of purposive adjustment of organisms to changes arises long before the problem of its purposive behaviour with regard to external objects. The question of what determines (or what is meant by) purposiveness is in the last instance really the same question as that of what ensures the continued existence of the organism. It arises as much in connexion with the normal functioning and growth of the organism, the processes of metabolism and the replacement of damaged parts, as in connexion with those movements of the organism which we commonly describe as behaviour.
+<br>
+
+<details>
+<summary></summary>
+也许值得强调的是，生物体对变化进行有目的的调节问题，早在生物针对外部对象的目的性行为问题之前就出现了。在后一种情形（译注：生物对外部对象的目的性行为）下，什么决定了（或什么是）目的性（purposiveness），或者说，什么保证生物体的继续存在，这两个问题实际上是一回事。这个问题，既与有机体的正常功能和生长、新陈代谢过程和受损部位替换有关，也与生物的各种动作——我们称之为行为——有关。
+</details>
+<br><br>
+
+4.14. It has already been suggested that in a certain sense any attempt to explain the highly complex kind of purposive action made possible by a developed central nervous system may be premature so long as we do not possess a fully adequate biological theory of the comparatively simpler kind of purposive functioning. Many of the problems often regarded as peculiar to mental phenomena in fact arise already at a much earlier stage, where there can be no question yet of that complex order that is shown in the response to external stimuli which we have described as mind. It cannot be our task here to restate the present position of biological theory with regard to these problems, and we must content ourselves to refer in this connexion to W. B. Cannon's concept of homeostasis and its development by other authors, and especially to the more recent and most promising work of L. von Bertalanffy. His theory of 'open systems' in a steady state (*Fliessgleichgewicht*) in which 'equifinality’ prevails because the equilibrium that will be reached will be in some measure be independent of the initial conditions, seems to provide the most helpful contribution to this problem.<sup>[2]</sup> Any further comments we shall have to make with particular reference to the problem of purposiveness will be reserved to the next chapter (5.63–5.76).
+<br>
+
+[2] W. B. Cannon, 1932; L.V. Bertalanffy, 1942, 1949. See also J. H. Woodger, 1929.
+<br>
+
+<details>
+<summary></summary>
+从某种意义上说，如果我们要解释由于一个高度发达的中枢神经系统的存在而可能出现的高度复杂的目的性行为，可能时机还不成熟，因为我们就连一个解释相对简单的目的性功能的完整生物学理论也不具备。许多被认为是心理现象的特有的问题，其实远在所谓的大脑出现之前就已经出现了。我们的任务并不是重述生物学在这些问题上的最新状况，而只是关注于W. B. Cannon的体内平衡概念（homeostasis）以及其他作者对这个概念的发展，尤其是最近冯·贝塔朗菲（L. von Bertalanffy）晚近所做的富有前瞻性的工作。他提出了关于在稳定状态（Fliessgleichgewicht）下“开放系统”的理论，在这个理论中，“终点相等”（equifinality）盛行，因为最终将实现的平衡从某种意义上来说独立于它的初始状态。这个理念似乎对于这个（目的性）问题的回答提供了极大的帮助。<sup>[2]</sup> 对于目的性这一同题的深入讨论我们将留到下一章（见5.63~5.76）。
+<br><br>
+[2] 参见W. B. Cannon，1932年；L. V. Bertalanffy，1942年，1949年；J. H. Woodger，1929年。
+</details>
+<br><br>
+
+4.15. Here we are not directly concerned with the regulative functions of the organism other than those which are effected through the central nervous system. It is merely necessary to remain aware throughout that this system functions within an organism which independently of the former is capable of some adaptive and purposive responses to external causes, responses which are brought about through a system of neuro-chemical regulation. Our task begins essentially where the somatic nervous system makes possible discriminatory responses to a great variety of combinations of stimuli, and particularly where learning becomes the dominant factor.
+<br>
+
+<details>
+<summary></summary>
+这里，除了那些经由中枢神经系统而影响到的调节功能以外，我们不直接讨论生物体的调节功能。我们只需要一直意识到：这些中枢神经系统是在一个生物体内运行，而生物也能独立于中枢神经系统，对外部动因作出适应性和目的性的反应——一种通过神经-化学调节系统来完成的反应。当体干神经系统（somatic nervous syste，是外周神经系统的一部分，负责将运动和感觉信息输往和输自中枢神经系统）使得生物对不同的刺激组合能够作出不同的反应，特别是学习成为决定行为的支配因素时，我们的任务实质上开始了。
+</details>
+<br><br>
+
+4.16. The mere fact that the organisms in the course of their evolution develop specific receptor organs which are sensitive only to fairly narrow ranges of stimuli must not be confused with the development of a sensory order and of distinct sensory qualities. It is to be assumed that this development goes hand in hand with the acquisition of different motor responses to the different stimuli. But even an organism which had developed distinct receptors sensitive to all those various stimuli which in a highly developed central nervous system produce different sensory qualities, for that reason could not yet be said to discriminate in terms of a system of sensory qualities similar to that familiar to us.
+<br>
+
+<details>
+<summary></summary>
+有机体在进化的过程中，演化出了一套只对很窄范围内的刺激敏感的、特珠的感受器官。这一事实不要与感觉的秩序和感觉质的发展相混淆。我们假定，这种感觉的秩序和感觉质的发展，与有机体对不同刺激作出不同运动反应的能力发展相配合。即使一个有机体进化出了不同的感受器，对所有那些能够在高度发达的中枢神经系统中产生不同的感觉质的各种不同刺激都敏感，也不能说有机体是按照我们所熟悉的、类似的感觉质系统在进行区分（译注：仅仅发展出能够接受不同的刺激的感受器不能决定我们感觉的秩序或者感觉质）。
+</details>
+<br><br>
+
+4.17. While such an organism would perform the simplest kind of classification we have discussed (2.35–2.38), it would still be unable to perform the multiple classifications which alone give rise to the system of sensory qualities. The different stimuli which evoke the different sensory qualities would, if occurring in isolation, all produce different effects, but these different effects would not differ from each other in the specific manner in which the sensory qualities differ from each other.
+<br>
+
+<details>
+<summary></summary>
+如前所述，尽管这样一个有机体能够进行最简单的分类（见2.35~2.38），但它无法进行多重分类，而正是这种多重分类可以独自产生感觉质的系统。那些能产生不同感觉质的某些不同刺激，如果单独存在时，都会产生不同的效应，但是，这些不同的效应相互区分的方式，不同于那些感觉质相互区分的特定方式。
+</details>
+<br><br>
+
+4.18. The essential characteristic of the order of sensory qualities is that, within that order, each stimulus or group of stimuli does not possess a unique significance represented by the particular response, but that they are given different significance if they occur in combination with, or are evaluated in the light of, an infinite variety of other stimuli which may originate from the external world or from the organism itself.
+<br>
+
+<details>
+<summary></summary>
+感觉质的秩序的本质特征在于：在这个秩序中，一个刺激或一组刺激不拥有一个由特定反应所代表的独特意义，但是当这些刺激与无数来自外部世界或者有机体内部的其他刺激结合起来同时发生时，或者当它们根据无数种来自外部世界或者有机体内部的其他刺激加以评估，它们就获得了独特的意义。
+</details>
+<br><br>
+
+4.19. Such an order implies that any impulse recording a particular stimulus is connected not merely with one particular motor response, but that some apparatus exists by which the effects of any impulse are adjusted to, and integrated with, the effects of other impulses proceeding within the central nervous system at the same time. In other words, the various sensory impulses, whose effects are thus to be adjusted to each other, must in some manner be brought together before the effect of their joint action is decided.
+<br>
+
+<details>
+<summary></summary>
+这样一种秩序意味着，任何一个记录了一个特定刺激的脉冲，不仅与一个特定的运动反应相关联，而且存在某个器官，使得任一个脉冲的一些效应，能够适应于并结合到同时运行于中枢神经系统内的其他一些脉冲的效应。换言之，不同的感觉脉冲，它们的效应因此将被相互调适，在它们的联合效应决定之前，必须以某种方式被带到一起来。
+</details>
+<br><br>
+
+4.20. This does not mean that individual afferent impulses, or groups of such impulses, might not also be uniquely connected at low levels with certain efferent impulses so that, as soon as the former occur, a particular movement is produced. Such a relation would correspond to the ideal simple reflex arc of traditional theory. In the present context such reflex responses are important mainly because of the proprioceptive impulses by which they in turn will be recorded in the higher centres. The original exteroceptive impulse which sets up such a reflex will in consequence arrive at the centres to which it is conducted already accompanied (or rapidly followed) by a report of the spontaneous response of the organism to the external stimulus. The impulse recording the external stimulus is thus already 'marked' as meaning (involving) a certain kind of response.
+<br>
+
+<details>
+<summary></summary>
+但是，这并不意味着，一些单个传入神经脉冲，或一些这样的脉冲组成的脉冲组，不能够也在低层次上唯一地与某些传出神经脉冲相关联，以便一旦前者发生时，就会立刻引起一个特定的动作。这样一种关系对应于传统理论中所说的理想的简单反射。在现在的背景下，这些反射性的反应（reflex responses）是十分重要的，主要是因为那些本体感受性神经脉冲（proprioceptive impulses），将这些反射性反应记录在更高级的中枢。结果，激发该反射性反应的初始外感受性神经脉冲（exteroceptive impulse），将按照现在已有的通道，抵达一些神经中枢，与之相伴随（或者快速跟进）的是，有机体对外部刺激无意识反应的一个报告。因此，记录某个外部刺激的脉冲，已经被“标记（marked）”为意指（或牵涉）某种反应。
+</details>
+<br><br>
+
+4.21. This sort of relationship we must suppose to recur in relays, or at many successive stages: the initial sensory impulse at the first stage, the spinal cord, setting up both a motor response and a further afferent impulse proceeding on to the higher centres. At the next level it will arrive together with the report of the motor responses it has produced at the lower level, and with other sensory impulses recording other peripheral stimuli, which may be similarly accompanied by the reports of the reflex responses which they have set up at lower levels. At this stage this particular combination of signals may again produce a distinct motor response, so that at the next higher level the bundle of impulses arriving there will include reports of responses which take already a wider range of exteroceptive impulses into account. And as we ascend to higher and higher levels, both the comprehensiveness of the range of external stimuli which are taken into account in any response, and the number of responses effected at lower levels and reported back to these higher levels will constantly increase.
+<br>
+
+<details>
+<summary></summary>
+我们必须假定这种关系是相继重复发生，或者在许多连续阶段重复发生的：某个初始感觉脉冲在第一阶段（在脊髓中），产生了一个运动反应和一个导向更高级中枢的传入神经脉冲。在下一层次（更高层次），该传入神经脉冲，将与在某个较低水平上产生的某些运动反应的某个报告一起，也和记录其他外围刺激的一些其他感觉脉冲（这些脉冲也类似地伴随着这些脉冲在更低层次上引起的、某些特定反射反应的某些报告）一起到达该层次的中枢。在这一阶段，这种特定的信号（在该层次中枢的）组合，又可能产生一个不同的运动反应，以至于在下一个更高的层次上，到达那里的某一个脉冲束，将包含的一些反应报告（reports of responses），已经把更大范围的外感受性神经脉冲考虑在内了。当层级越来越高时，作出任何反应需要考虑的外部刺激的范围综合性，在低层次实现的反应的数量，以及需要向较高层次回报反应的数量将一直增加。
+</details>
+<br><br>
+
+4.22. It is not difficult to see how such an arrangement for the mutual adjustment of the responses to different simultaneously occurring stimuli is made necessary by the development of specific receptors for different kinds of stimuli. So long as the whole organism was merely susceptible to irritation by a wide range of stimuli, and was capable only of a few simple responses such as contraction and expansion, no special apparatus for co-ordinating the responses to different stimuli was required. But as soon as specific responses became attached to particular classes of stimuli, the mutual adjustment of these responses according to the significance of the particular combination of stimuli became necessary.
+<br>
+
+<details>
+<summary></summary>
+不难看出，这样一种对于同时发生的不同刺激所作出反应的相互调整的安排，是如何由于针对不同种类刺激的特定感受器的发展，而变得可能。只要整个有机体仅仅感受大范围（而非特定）的刺激，却只能作出几个简单的反应，如收缩或者伸展，那么就不需要特定的器官来协调对于不同刺激的反应。但是，只要一些特定的反应与一些特定种类的刺激相关联，那么根据刺激的特定组合的意义，对这些反应进行相互调节就是有必要的。
+</details>
+<br><br>
+
+4.23. Between the case where specific responses are uniquely attached to particular stimuli, and the case where all responses are decided in view of all the stimuli, there is, of course, an enormous range of intermediate possibilities. Nor need in a given organism only either the one or the other type of arrangement exist. Some other stimuli will be more likely to affect the appropriateness of a given response to one particular stimulus than will be true of others, and there will be more need—or it maybe easier for the organism to provide—for the mutual adjustment between those than between others. We must probably assume that, in the course of evolution, the original direct connexions between particular stimuli and particular responses are being preserved but that control mechanisms are being superimposed capable of inhibiting or modifying these direct responses when they are inappropriate in view of other simultaneously acting stimuli.
+<br>
+
+<details>
+<summary></summary>
+特定的反应和特定的刺激一一对应，以及所有的反应取决于所有的刺激，在这两种极端情况之间当然还有很多中间可能性。对于一个有机体来说，它可以同时采用其中的多种方式。这里有三类刺激，A为一些刺激，B为另一些刺激，C为某种特定刺激。与刺激B相比，刺激A更可能影响有机体对一特定刺激C作出的适当反应，并且，相对于B、C之间，A、C之间相互的调整，将更加必要，或者，生物体更容易做到。我们可能必须假定，在演化的过程中，一些特定的刺激和特定反应之间的原本直接联结被保留下来了，但又在其上附加了一些控制机制，当那些直接反应，在考虑到其他同时发生的一些刺激后，已经变得不适当的时候，这些控制机制能够抑制或者修正这些直接反应。
+</details>
+<br><br>
+
+4.24. Parallel with this progressively more complex evaluation of the stimuli in the light of an ever more comprehensive collection of other stimuli, a similar organization will operate on the motor side: instead of simple movements of particular muscles, more and more complex patterns of behaviour will be evoked as a whole, and the groups of impulses which evoke this pattern of movements are probably evoked as groups by a few central impulses which 'stand for' the whole pattern (4.48–4.51).
+<br>
+
+<details>
+<summary></summary>
+刺激与其他刺激的组合越来越复杂，导致了对这些刺激的评估越来越复杂，与之相平行地，一个相类似的组织方式也运行于机体的运动反应方面：不再是某些肌肉的一些简单运动，取而代之的是，一些越来越复杂的行为模式作为整体被激发。而激发这一套动作模式的一些脉冲组，则又可能只是由“代表”这整个动作模式的少数几个中枢脉冲所激发，所采用的激发方式则是以成组的形式激发的（见4.48～4.51）。
+</details>
+<br><br>
+
+4.25. The sketchy manner in which these questions must be treated here ought not to give the impression that these relations are simple. It is neither to be assumed that comparatively simple patterns of stimulation will normally produce comparatively simple responses, and that the integrative action of the higher centres will operate only when more complicated stimulation patterns are involved; nor that the motor responses are built up in a simple additive manner from the effects of individual impulses producing the movement of individual muscles. It is very likely that, just as more than one afferent impulse will generally be required to produce anything like a 'simple' (or sharply discriminated) sensation, so a single efferent impulse will as a rule produce somewhat diffuse movements and only the overlapping of many such impulses will produce a clearly differentiated movement of the separate muscles.<sup>[3]</sup>
+<br>
+
+[3] V. von Weizsaecker, 1940, p. 48.
+<br>
+
+<details>
+<summary></summary>
+尽管我们把这些问题阐述得很简略，但是不要认为这些关系也很简单。既不要假定，一些相对简单的刺激模式将自然会产生一些相对简单的反应，只有在牵涉到更复杂的刺激模式，一些高级中枢的整合行动，才发挥作用，也不要认为，某些运动反应，就是一些单个刺激所产生的单个肌肉运动的效果，以一种简单累加的方式积累起来的。很可能是，恰如一般要求有多个传入脉冲以产生如同一个“简单”（或清晰地区分的）感觉那样的东西，因而，一个简单的传出脉冲，一般将会引发相当弥散的运动，而只有许多这样的传出脉冲的重叠才能产生单个肌肉的一个清晰可区分的动作。<sup>[3]</sup>
+<br><br>
+[3] V. von Weizsaecker，1940年，第48页。
+</details>
+<br><br>
+
+4.26. The increasing differentiation of the different stimuli from each other, and the accompanying increased variability and complexity of the responses to any subgroups of stimuli, involves, as we have seen, that impulses representative of these stimuli are brought together so that they can act upon each other in a manner which reproduces their significant relations. The more comprehensive this adjustment is, the more elaborate must be the centres set aside from, and capable of overruling the effects of, the more direct connexions between stimulus and response.
+<br>
+
+<details>
+<summary></summary>
+正如我们已经看到的，对不同刺激越来越细的相互区分，以及相伴随的，对任何一些刺激亚组的反应的可变性和复杂程度的增加，要求这些刺激的代表脉冲被带到一起（译注：即同时发生），从而它们能够以一种再现它们一些重要关系的方式相互作用。这种调节越是综合，越是需要中枢神经系统精巧复杂，越是需要不管并能够取消刺激和反应间的直接联结的因果效应。（新版译文：越是综合的调节，就要求中枢神经系统以越复杂的方式超越刺激-反应的简单对应。）
+</details>
+<br><br>
