@@ -463,3 +463,43 @@
 还要指出的是，其他同时发生的刺激，对于机体应对某个特定刺激所作出反应的可修饰程度，与这些反应可被个体经验改变的程度，并不严格对应：对某一给定刺激所习得的反应，可能是唯一的，仅由这一刺激所决定，而一个先天性的反应可能会随着相伴随的环境的不同出现相对大的变化。
 </details>
 <br><br>
+
+## 5. Postures and Movements Connected with Perception
+
+<details>
+<summary></summary>
+与感知相连的姿势或动作
+</details>
+<br><br>
+
+4.45. The first group of motor responses to sensory stimuli which we must consider further are those which assist perception directly and which might almost be described as part of the act of perception. We have already mentioned the classical instance of the kinesthetic sensations connected with the focusing of the eye. The familiar effects of displacing the eyeball or of crossing the fingers on the localization of the sensations affected belong to the same category. It is becoming increasingly clear that these are merely special instances of a very general phenomenon, and that the proprioceptive reports of the body postures and movements designed to help perception serve always as a sort of indispensable background for the proper evaluation of the stimulus.
+<br>
+
+<details>
+<summary></summary>
+在对感官刺激作出的运动反应中，我们首先必须进一步考虑的是，那些直接协助感知（perception）、并几乎可被描述为感知活动的一个组成部分的肌肉运动反应。前面我们已经提到过一个与眼睛的聚焦相关联的动觉的经典例子。我们所熟悉的转动眼球（displacing the eyeball），或者用手指瘙痒来定位受影响的感觉部位，其效果属于同一类（译注：转动眼睛需要用肌肉运动来聚焦视线，手指瘙痒也是通过手指肌肉运动帮助感觉定位）。越来越清楚的是，这些只是一个非常普遍现象中的一些特例，并且，对身体的姿势和动作所产生的本体感受报告，对于某个刺激的适当评估，总是一种不可或缺的背景。
+</details>
+<br><br>
+
+4.46. Recent investigations of the relation between sensation and movement show that this connexion is even closer than had been commonly supposed and that practically all sensory impulses are evaluated in the light of, or corrected for, simultaneous muscular activities. V. von Weizsaecker, to whom we owe a great deal of knowledge on this question, speaks with considerable justification of a complete 'entwinement' (*Verflechtung*) of sensation and movement.<sup>[7]</sup> This seems to apply as much to the evaluation of external stimuli in the light of the simultaneous proprioceptive impulses as reciprocally to the evaluation of the latter in the light of the usually accompanying exteroceptive impulses. Stretching my leg downwards means for me that I expect to feel the ground, and stretching my whole body means that I expect it to cool more rapidly than in a crouched position, etc., etc, The proprioceptive impulses thus receive their significance as much from the exteroceptive ones which are associated with them, as the reverse is true.
+<br>
+
+[7] V. von Weizsaecker, 1940. See also K. Goldstein, 1939; and E. G. Boring, 1942, p. 563: 'In the twentieth century it eventually became apparent that the organism behaves first and feels afterwards just as James, speaking of emotions, said it does.'
+<br>
+
+<details>
+<summary></summary>
+对感觉和动作关系的最新研究表明，它们之间的联结比我们一般假想的更加密切，并且，实际上几乎所有的感觉脉冲，都是根据同时发生的肌肉活动进行评估或者被修正。V. von Weizsaecker，由他那里我们获取了很多关于这个问题的大量知识，他以相当有分量的理由谈到感觉和动作之间的“交织”（英文，entwinement，德文，Verflechtung）。<sup>[7]</sup> 这似乎既适用于根据同时发生的本体感受脉冲来评估外部刺激，也同样地适用于根据经常伴随的外感（exteroceptive）脉冲来评估发生的本体感受脉冲。向下伸腿，对我意味着，我预期要触到地面，舒展整个身体，意味着我期望能够比蜷缩姿势更快散热，等等。本体感受脉冲从与之相联的外感脉冲获得意义，外感脉冲也从本体感受脉冲获得意义，两方面一样多。
+<br><br>
+[7] V. von Weizsaecker，1940年；K. Goldstein，1939年，E. G. Boring，1942年，第563页：“在20世纪，最终变得很明显，生物体行动在前，感觉在后，这也和James，谈到情绪时说，正是如此。”
+</details>
+<br><br>
+
+4.47. Every sensory situation thus means, among other things, that various movements will have such and such effects, and the totality of the simultaneous exteroceptive and proprioceptive impulses forms the background, as it were, against which the individual impulse is evaluated. It might even be said that every single sensory impulse is probably multivalent, capable of producing various different sensations, and that which sensation it will produce will depend on what other impulses occur at the same time.
+<br>
+
+<details>
+<summary></summary>
+因此，每一种感觉情境都意味着，不同的动作将可能产生这样或那样的效果，并且可以说，同时发生的外感受和内感受脉冲形成了背景，在此背景之下，对单个的脉冲进行评估。因此，甚至可以说，每个感觉脉冲可能都有多种意义，能产生各类不同的感觉，哪一感觉将会发生，取决于与之同时发生的其他脉冲是什么。
+</details>
+<br><br>
