@@ -503,3 +503,98 @@
 因此，每一种感觉情境都意味着，不同的动作将可能产生这样或那样的效果，并且可以说，同时发生的外感受和内感受脉冲形成了背景，在此背景之下，对单个的脉冲进行评估。因此，甚至可以说，每个感觉脉冲可能都有多种意义，能产生各类不同的感觉，哪一感觉将会发生，取决于与之同时发生的其他脉冲是什么。
 </details>
 <br><br>
+
+## 6. Patterns of Motor Responses
+
+<details>
+<summary></summary>
+肌肉运动反应的模式
+</details>
+<br><br>
+
+4.48. The manner in which the separate motor impulses are co-ordinated so as to produce complex patterns of behaviour consisting of many simultaneous and successive movements can be considered here only very briefly. We must probably assume that these patterns can be elicited as wholes by a few signals sent out from the higher centres, and that we have thus on the motor side to deal with a phenomenon of 'bundling' which in some respects is the converse of the process of classification on the sensory side. As in the latter case, different complexes of sensory impulses will be represented at the higher centres by a few 'representative' impulses, so that a few central impulses may suffice to evoke bundles of motor impulses producing complex patterns of behaviour. The particular manner in which this behaviour is executed may then be determined by the interplay of motor and sensory impulses at lower levels.
+<br>
+
+<details>
+<summary></summary>
+复杂的行为模式是由许多同时发生的或者相继发生的动作所构成，那么一些单独的运动神经脉冲是怎样通过相互协调来产生复杂的行为模式的呢？对于这个问题在这里我们只进行非常简略的讨论。我们或许必须假定，这些复杂的行为模式，能以整体的形式被高级神经中枢所发出的一些信号所激发，并且，我们因此要在运动方面处理一种“聚束”（bundling）现象，它在某些方面刚好是感觉方面分类过程的逆过程。在感觉方面，感觉脉冲的不同的联合体（complexes）为较高级中枢内少数“代表”脉冲所表征，从而少数的中枢神经脉冲就足够引发一些产生复杂的行为模式的运动神经脉冲束。然后，执行这个行为的特定方式可能是由低层级上的感觉和运动神经脉冲的相互作用所决定的。
+</details>
+<br><br>
+
+4.49. These behaviour patterns, however, must not be conceived as fixed but as highly variable. Just as at the higher centres it will not be only one particular sensory impulse, but any one of a class of many different combinations of impulses, which will give rise to a particular response, so the motor signal sent out from the higher centres will be for the execution not of one particular pattern of co-ordinated movements but for any one of a class of such patterns. Such a class of patterns will consist of those different combinations of movements which under different conditions will produce a particular result. Which of these patterns will be put into effect will be decided in the light of the whole sensory position.
+<br>
+
+<details>
+<summary></summary>
+然而，这些行为模式绝不能设想为固定不变的，相反它们是高度可变的。这就好比在较高级中枢中，将不仅是某个特定的感觉脉冲，而且是脉冲间许多不同的组合所形成的一个类中的任何一个脉冲，将引发某个特定的反应，因此，从较高级中枢所发出的某个运动信号，不是为了执行一个特定的协作动作（coordinatedmovements）模式，而是为了执行由一些这样的模式所组成的一类动作模式中的任何一个模式。这样一类动作模式，将包含有那些动作组成的不同组合，这些组合在不同的环境下，将产生一个特定的结果。至于这些模式中的哪一个模式会被激发，将取决于整体的感觉状态。
+</details>
+<br><br>
+
+4.50. At the higher centres the connexions will thus increasingly exist, not between particular stimuli and particular responses, but between classes of stimuli and classes of responses, and between classes of classes of stimuli and classes of classes of responses, etc. The order given by the highest centre in response to a particular situation may thus be of the kind which we have called a general 'directive' for an action of a certain class, and it may be only at lower levels that the appropriate response is selected from the class of behaviour patterns which in different situations may produce the desired result.
+<br>
+
+<details>
+<summary></summary>
+因此，在较高级中枢中，联结不是越来越多地存在于一些个别刺激和一些个别反应之间的，而是存在于由刺激组成的一些类与由反应组成的一些类之间，以及存在于刺激类的类与反应类的类之间……依此类推。因此，最高级中枢所给出的、应对某一个特定情境的指令，可能是关于类的，我们称之为针对一个特定类采取动作的一般“指令”。而只有在低层级上，某个适当的反应，从某一类行为模式中被挑选出。该类行为模式是由许多的行为模式组成，可以在不同的情形下产生所希望的结果。
+</details>
+<br><br>
+
+4.51. The extent to which behaviour patterns can be adjusted to the sensory situation probably varies with the level which is in control. There is reason to believe that some highly stereotyped or 'mechanical' patterns, such as those of the movements of flying and running, are co-ordinated on a fairly low level and that even at these low levels the execution is constantly controlled and modified by sensory signals from the kinesthetic receptors and the semicircular canals. At higher levels the pattern of movement will be variable to a higher degree.
+<br>
+
+<details>
+<summary></summary>
+神经系统层次的不同，它们根据感觉到的情形，对所采取的行为模式加以调整的程度也不相同。有理由相信，一些固化的或者“机械的”模式，比如飞翔或者跑动的动作模式，是在相当低层次上进行协调的。即使是在这些低层次上，动作的执行还是不断地被来自一些动觉感受器和（内耳的）半规管的感觉信号所控制和修改。在更高层次上，动作模式具有更高程度的可变性。
+</details>
+<br><br>
+
+4.52. We can again not concern ourselves here with the question to what extent behaviour patterns are innate to the individual and how the innate and the learned behaviour pattern interact.<sup>[8]</sup> There can be little doubt that even fairly complex behaviour patterns, or rather classes of behaviour patterns from which a selection will be made in the light of the whole sensory situation, are innate and can be elicited by fairly simple stimuli. A well-known instance is the evocation of the maternal behaviour in the rat by definite chemical stimuli.<sup>[9]</sup>
+<br>
+
+[8] K. Lorenz, 1943, passim.
+<br>
+
+[9] C. T. Morgan, 1943, p. 411.
+<br>
+
+<details>
+<summary></summary>
+在这里，我们依然不关注，行为模式在多大程度上对个人来说是先天性的，以及先天的和后天习得的行为模式是怎样相互作用的这样的问题。<sup>[8]</sup> 几乎没有疑问的是，即使一些相当复杂的行为模式，或者一些行为模式所组成的多个类型（在实际情形中要根据整个感觉状态将要从其中选择一个行为模式），也可以是遗传获得的，并可以被很简单的刺激所激发。一个著名的例子是，老鼠的母性行为可以被特定的化学刺激所引发。<sup>[9]</sup>
+<br><br>
+[8] K. Lorenz，1943年。
+<br><br>
+[9] C. T. Morgan，1943年，第411页。
+</details>
+<br><br>
+
+4.53. The selection of the particular behaviour pattern from the class of such patterns appropriate to the result aimed at, must not be conceived as taking place in one act. The choice of a kind of behaviour pattern and its continued control, modification, and adjustment while it takes place will be a process in which the various factors act successively to produce the final outcome. It is not as if the whole behaviour pattern were determined upon before any movement takes place but rather that during the process of execution further adjustments are constantly made to secure the result.
+<br>
+
+<details>
+<summary></summary>
+从这些适于所希望的结果一类行为模式中，选择一个特定模式，绝不能认为是一蹴而就的。对一种行模式的选择，以及行为发生后对它的持续控制、修正和调节，是一个多方面因素接连作用以产生了最终结果的过程。似乎并不是整个行为模式在任何行为发生之前就已经决定的，而是在执行的过程中不断地对行为做进一步的调整，以确保相应结果的产生。
+</details>
+<br><br>
+
+4.54. In connexion with these continuous adjustments, made while the movement proceeds, the interaction between the exteroceptive and the proprioceptive impulses and the operation of the 'feed-back' principle<sup>[10]</sup> become of special significance. In the first instance, the sensory representation of the environment, and of the possible goal to be achieved in that environment, will evoke a movement pattern generally aimed at the achievement of the goal. But at first the pattern of movement initiated will not be fully successful. The current sensory reports about what is happening will be checked against expectations, and the difference between the two will act as a further stimulus indicating the required corrections. The result of every step in the course of the actions will, as it were, be evaluated against the expected results, and any difference will serve as an indicator of the corrections required.
+<br>
+
+[10] N. Wiener, 1948 a and b; w.s. McCulloch, 1948; W.R. Ashley, 1947, 1948, and 1949.
+<br>
+
+<details>
+<summary></summary>
+外感脉冲和本体感受脉冲之间的相互作用以及“反馈”原理的运作<sup>[10]</sup>，对于这些在动作进行时所作出的持续调整，有着特殊的意义。首先，环境的感觉表征，以及在此环境下将要取得的可能目标，将激发一个一般性地指向目标的动作模式。但是，最初，启动的这种动作模式可能不完全成功。当前的感觉报告——正在发生什么——将与预期（expectations）相对比，两种的差异将会成为下一步的刺激，指示需要的矫正。可以说，在动作执行的过程中每一步的结果，都将与预期的结果相对照，任何的差异将作为所需要矫正的一个指标。
+<br><br>
+[10] N. Wiener，1948 a和b；W. S. McCulloch，1948，W. R. Ashley，1947年，1948年，1949年。
+</details>
+<br><br>
+
+4.55. In this process the intervention of the highest centres is probably needed only to give the general directions, while the execution and current adjustment is left to the guidance of the lower centres. Once the 'course is set', the deviations will be automatically corrected by the differences between the expected and the effective stimuli acting as the signs which produce the correction. Such responses to a difference between expectations and outcome are merely a special case, on the one hand, of the general principle that a response to any new stimulus is determined by the pre-existing sensory state, and, on the other, of the capacity of the nervous system to respond in a particular manner to certain kinds of relations between impulses rather than merely to particular impulses. Both these characteristics of the higher centres, the predominant importance of the pre-existing excitatory state, and the tendency to respond to differences between expected and realized impulses, will have to be considered further in the next chapter.
+<br>
+
+<details>
+<summary></summary>
+在此过程中，最高中枢的干预可能只限于给出某些大体的方向，而执行和实时的调控都留给较低级的中枢去指导。一旦“路线确定了”，那么，期望的和实际的刺激之间的差异将作为产生矫正的信号，产生的偏离就会自动得到纠正。对期望和结果之间的一个差异作出的这样一些反应，仅仅是一个特别的例子，一方面，它说明了一般原则——对任何新刺激的一个反应都是由先存在（pre-existing）的感觉状态所决定的；另一方面，它也说明了神经系统有能力以特定的方式，不仅能对单个脉冲作出反应，而且还能对脉冲之间的某些种类的关系作出反应。高级中枢的这两个特点，已存兴奋状态的支配地位，以及对期望脉冲和现实脉冲之间的差异作出反应的趋势，将在下一章进行深入的讨论。
+</details>
+<br><br>
