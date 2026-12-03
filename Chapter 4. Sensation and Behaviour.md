@@ -360,3 +360,106 @@
 因此，在高层次上，对某一刺激的反应更容易受到来自其他方面的脉冲的修饰。从简单反射到有意识行为，联结复杂性连续增加，这意味着不同刺激的数量不断增加，以共同决定某个反应。有意识行为考虑到的刺激的综合性被假定达到了最高的程度。虽然我们只直接熟悉对导致意识行为的刺激的分类，但至少有大量的可观察的行为，可能是由介入简单反射行为和有意识行为之间的一些过程所指导。
 </details>
 <br><br>
+
+## 4. Proprioception of Low Level Responses
+
+<details>
+<summary></summary>
+低层次反应的本体感受
+</details>
+<br><br>
+
+4.35. The fact that the sensory impulses may evoke responses on many successive levels has great influence on the manner in which they will be discriminated at the higher levels. In so far as sensory impulses evoke such responses at lower levels, they will arrive at the higher levels accompanied by the proprioceptive impulses recording those responses. The higher centres will in consequence at any one time receive reports not only of given external stimuli but also of the body's spontaneous reaction to those stimuli. The effect of a bright light will not be only a visual impulse but also an impulse reporting the contraction of the pupil, etc. So far as the higher centres are concerned, the self-moving organism must indeed be regarded as part of the environment in which they live.
+<br>
+
+<details>
+<summary></summary>
+某些感觉脉冲可以引起一连串的层次上的反应。这一事实对它们在更高层次上的区分方式有很大的影响。就感觉脉冲在低层次上引发这些反应而言，感觉脉冲将到达更高层次，并伴随有记录这些反应的本体脉冲。最终结果是，高级中枢在任一时间不仅收到了给定外部刺激的报告，而且也收到了身体对于那些刺激的自发反应的报告。一道亮光不仅产生一个视觉脉冲，而且也产生一个报告瞳孔收缩等的脉冲。只要涉及这些高级中枢，自主行动的有机体必须作为它们生存环境的一部分。
+</details>
+<br><br>
+
+4.36. Since as a result of the excessive stress placed by the behaviourists on the peripheral responses, certain misconceptions about their significance are still prevalent, it will be necessary to consider with some care the rôle which such peripheral movements can play in the structure of nervous action. The first point which requires emphasis is that peripheral events, in order to influence further central nervous processes, must be reported back to the centres in which these processes take place. It will therefore be neither the resulting movements as such, nor the efferent motor impulses, but the proprioceptive impulses recording these movements which affect the further neural processes. (The theoretical possibility that part of every efferent neural impulse may, as it were, be branched off before it leaves the centre from which it originates, so as to represent there the resulting movement, can be disregarded because there appears to exist no evidence for this.)
+<br>
+
+<details>
+<summary></summary>
+由于行为主义者对外周反应（peripheral responses）的过分强调，某些对外周反应的意义的误解仍然很流行。因此，有必要仔细考察这样一些外周运动在神经活动的结构中所起的作用。首先要强调的是，外周事件，要影响进一步的一些中枢神经过程，就必须将外周反应回报给发生这些神经过程的某些中枢。因此，既不是这样产生的一些动作，也不是传出的运动神经脉冲，而是记录了这些动作的本体感受的脉冲，影响了进一步的神经过程。（理论上，源自中枢的每一传出神经脉冲，在离开中枢之前，可能产生分叉，以便代表在那里（中枢）正在产生行动，但可以不考虑这种理论上的可能性，因为没有证据支持这一论点。）（译注：分叉的一支代表传出神经脉冲，指导行动，另一支为本体感受神经脉冲，报告这次行动的发生。）
+</details>
+<br><br>
+
+4.37. This means not only that, even where distinct motor responses to the individual stimulus take place, it will still be the (proprioceptive) sensory impulses and not the motor impulses themselves which are important for our purposes, but also that, once a certain peripheral response has become the regular effect of any group of stimuli, it will no longer need actually to occur, since the reports of its occurrence will be associatively evoked by the original stimulus. The emphasis placed by the behaviourists on actual movements, and their efforts to discover at least traces of such movements in the form of 'implicit speech' and the like, were thus misplaced. They are not required and the establishment of their existence would not help to answer the problem of what, for instance, constitutes thought.<sup>[6]</sup>
+<br>
+
+[6] See C. T. Morgan, 1943, p. 476.
+<br>
+
+<details>
+<summary></summary>
+这不仅意味着，即使当一个刺激产生了一些清晰的运动反应，对我们的目的而言重要的仍然是（本体感受的）感觉脉冲而不是运动脉冲本身，而且还意味着，一且某种外周反应成为任何一组刺激的常规结果，那么那个外周反应不再需要实际发生，因为最初的刺激可以连带地激活某个报告脉冲，向更高级中枢报告那个外周反应的发生（而实际上并没有真正的外周反应发生）。因此，行为主义者对实际行动的强调，以及他们试图发现以“内隐语言”和类似物的形式存在的这样一些动作的踪迹的努力，都是误入歧途。实际的动作不是必需的，并且，证明这些动作的存在不能帮助回答是什么构成了思维这类问题。<sup>[6]</sup>
+<br><br>
+[6] 参见C. T. Morgan，1943年，第476页。
+</details>
+<br><br>
+
+4.38. Nevertheless, it is true that the sensory order with which we are concerned is both a result and a cause of the motor activities of the body. Behaviour has to be seen in a double rôle: it is both input and output of the activities of the higher nervous centres. The actions which take place independently of the higher centres help to create the order of the sensory impulses arriving at that centre, while the actions directed from that centre are determined by that order.
+<br>
+
+<details>
+<summary></summary>
+然而，不可否认，我们所关心的感觉的秩序，既是身体活动的结果，又是身体活动的起因。在这之中，行为扮演了双重角色：它是高级神经中枢活动的输入和输出。独立于某些高级中枢而发生的某些行为，协助创建了抵达那个中枢的感觉脉冲的秩序，而由那个中枢所指导的动作，正是由那个中枢的感觉脉冲的秩序决定的。
+</details>
+<br><br>
+
+4.39. The evaluations of sensory impulses arriving at the highest centres may be compared to the appreciation of the events on the road observed by a person who is being driven in a car, or to the judgements of the pilot of an aeroplane which is being steered by an automatic pilot. In these instances different observed events will lead the passenger of the car, or the pilot of the plane, to expect certain responses of the car or the plane, and those events will come to 'mean' for the person particular kinds of responses of the vehicle, just as certain kinds of stimuli mean certain spontaneous responses of the body. The sight of an oncoming car will come to mean the sensation of the car in which the person rides drawing to the right, and the sight of a red traffic light will mean the feeling of the car slowing down. Very soon what will actually be noticed will no longer be that normal response, but only its absence if it fails to occur.
+<br>
+
+<details>
+<summary></summary>
+评估一些到达最高级中枢的感觉脉冲，就好比一个人乘车欣赏沿路的风景，或者是在自动驾驶的飞机上，飞行员对飞行状况进行判断。在这些例子中，观察到的不同事件，将导致乘客或者飞行员，预期汽车或飞机的某些反应，那些事件对于观察者来说，就意味着汽车或者飞机的一些特定种类的反应，就像某些种类的刺激意味着身体的某些自发反应一样。看到一辆迎面开来的车，意味着观察者乘坐的汽车感觉向右开，看到红灯，意味着车子的感觉要减速（译注：乘客在看环境，同时他也在预期汽车要作出相应的动作）。很快地，乘客不再注意对于外界刺激的正常反应，而只是注意到在应该作出正常反应的情况下，却没有作出正常的反应的情形（译注：如前面有障碍物本应该减速的时候车子没有减速，就会引起乘客的警觉）。
+</details>
+<br><br>
+
+4.40. The position of the highest centres in this respect is somewhat like that of the commander of an army (or of the head of any other hierarchical organization) who knows that his subordinates will respond to various events in a particular manner, and who will often recognize the character of what has happened as much from the response of his subordinates as from direct observation. It will also be similar in the sense that, so long as the decision taken by his subordinates in the light of their limited but perhaps more detailed observation seems appropriate in view of his more comprehensive knowledge, he will not need to interfere, and that only if something known only to him but not to his subordinates makes those normal responses inappropriate will he have to overrule their decisions by issuing special orders.
+<br>
+
+<details>
+<summary></summary>
+在这方面，最高级中枢的作用，有点像军队的指挥官（或其他等级组织的首脑）的作用，他知道其部下将对不同事件以一个特定的方式作出应对措施，他通常能够通过对下属作出的反应和自己的直接观察来认识所发生事情的特点。两者的相似还表现为，只要下属根据他们有限但却是更详尽的观察所作出的决定，按照指挥官的更丰富、更综合的知识来看，似乎是合适的，他就不需要干预，只有当某个只有他知道而部下不知道的事情使得部下的那些常规反应变得不合适的时候，他才会发布一些特殊的命令，否决下属的决定。
+</details>
+<br><br>
+
+4.41. In the same manner as, for instance, the captain of a battleship may sometimes recognize the nature of an observed object less from his direct perception of it than from the responses of his ship, so the brain often may get a direct report merely about the action of one of a large class of stimuli and yet be able to recognize its character from the almost simultaneous reports of the responses of the body directed by lower levels. At the same time these responses of the lower centres to particular stimuli, of which the higher centres have no reports, may be governed by general 'directives' issued by the higher centres. (We shall see presently that this 'set' of the whole organism which determines what the response to a particular stimulus shall be, may in turn be determined either by processes in the highest centre or be the result of subcortical regulation).
+<br>
+
+<details>
+<summary></summary>
+一艘战舰的舰长有时可能更多的是通过战舰的反应，而不是通过他的直接感知来认识所观测到的物体究竟是什么。类似地，大脑也经常获得一个关于一大类刺激中仅仅某一刺激所产生的行动的直接报告，它仍能根据许多同时抵达的、由低级中枢所控制的身体反应的报告，来识别出这个行动的特点。与此同时，一些低级中枢也对一些特定刺激作出某些反应，关于这些反应，高级中枢没有接收到报告，这些反应可以受到高级神经中枢下达的一般性“指令”的控制。（现在我们将看到，决定对一个特刺激采取何种反应的整个有机体的“预备状态”或者“势”，反过来又是由最高级中枢的活动所决定的，或者是皮下神经调节的结果。）
+</details>
+<br><br>
+
+4.42. So far as the higher centres are concerned, a given combination of external stimuli will not merely mean that such and such other external events are to be expected, but also that certain adjustments of the organism are taking place. The significance of the effect of cold on the skin will not only be that certain action is indicated, but also that certain responses of the body will automatically come about—not merely a report of a single external stimulus but at the same time also of a change in the state of a great part of the body.
+<br>
+
+<details>
+<summary></summary>
+对于较高级中枢而言，一个给定的外部刺激组合（译注：即某些外部刺激同时发生），将不仅意味着预期这样或那样的其他外部事件将要发生，而且意味着正在进行某些有机体本身的调节。用寒冷刺激皮肤的效应，不仅意味着某种行动将要发生，而且意味着身体的某些反应将自动产生——不仅仅是要报告单个外部刺激，与此同时，还有很大部分身体的状态的改变。
+</details>
+<br><br>
+
+4.43. While it is on the whole more likely that responses via the lowest centres will be innate for the individual, that is, acquired by the race in the course of evolution, while the responses effected by the higher centres will be largely based on individual experience, this cannot be regarded as a universal rule. Probably some inherited responses are effected on fairly high levels while some learned responses may, after sufficient repetition, become almost completely automatic and be effected at low levels.
+<br>
+
+<details>
+<summary></summary>
+尽管总的来说，更有可能的是，经由最低级中枢所作出的反应是个体先天的，这是物种在进化过程中获得的，而高级中枢的执行的反应更多的是基于个体经验，但是这并不能当作一个普适的规则。也许有些先天反应是由高级中枢作出的，而有些习得的反应，经过多次重复，可能变得几乎完全自动化，可以由低级中枢产生。
+</details>
+<br><br>
+
+4.44. It should also be noted that the degree of modifiability of the response to a particular stimulus by other simultaneous stimuli need not vary in strict correspondence with the extent to which these responses can be altered by individual experience: an acquired response to a given stimulus may be uniquely determined by that one stimulus, while an inherited response may be capable of considerable variation according to the accompanying circumstance.
+<br>
+
+<details>
+<summary></summary>
+还要指出的是，其他同时发生的刺激，对于机体应对某个特定刺激所作出反应的可修饰程度，与这些反应可被个体经验改变的程度，并不严格对应：对某一给定刺激所习得的反应，可能是唯一的，仅由这一刺激所决定，而一个先天性的反应可能会随着相伴随的环境的不同出现相对大的变化。
+</details>
+<br><br>
