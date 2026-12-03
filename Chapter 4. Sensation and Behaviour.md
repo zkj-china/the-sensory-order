@@ -147,7 +147,7 @@
 4.14. It has already been suggested that in a certain sense any attempt to explain the highly complex kind of purposive action made possible by a developed central nervous system may be premature so long as we do not possess a fully adequate biological theory of the comparatively simpler kind of purposive functioning. Many of the problems often regarded as peculiar to mental phenomena in fact arise already at a much earlier stage, where there can be no question yet of that complex order that is shown in the response to external stimuli which we have described as mind. It cannot be our task here to restate the present position of biological theory with regard to these problems, and we must content ourselves to refer in this connexion to W. B. Cannon's concept of homeostasis and its development by other authors, and especially to the more recent and most promising work of L. von Bertalanffy. His theory of 'open systems' in a steady state (*Fliessgleichgewicht*) in which 'equifinality’ prevails because the equilibrium that will be reached will be in some measure be independent of the initial conditions, seems to provide the most helpful contribution to this problem.<sup>[2]</sup> Any further comments we shall have to make with particular reference to the problem of purposiveness will be reserved to the next chapter (5.63–5.76).
 <br>
 
-[2] W. B. Cannon, 1932; L.V. Bertalanffy, 1942, 1949. See also J. H. Woodger, 1929.
+[2] W. B. Cannon, 1932; L. V. Bertalanffy, 1942, 1949. See also J. H. Woodger, 1929.
 <br>
 
 <details>
@@ -172,7 +172,7 @@
 
 <details>
 <summary></summary>
-有机体在进化的过程中，演化出了一套只对很窄范围内的刺激敏感的、特珠的感受器官。这一事实不要与感觉的秩序和感觉质的发展相混淆。我们假定，这种感觉的秩序和感觉质的发展，与有机体对不同刺激作出不同运动反应的能力发展相配合。即使一个有机体进化出了不同的感受器，对所有那些能够在高度发达的中枢神经系统中产生不同的感觉质的各种不同刺激都敏感，也不能说有机体是按照我们所熟悉的、类似的感觉质系统在进行区分（译注：仅仅发展出能够接受不同的刺激的感受器不能决定我们感觉的秩序或者感觉质）。
+有机体在进化的过程中，演化出了一套只对很窄范围内的刺激敏感的、特殊的感受器官。这一事实不要与感觉的秩序和感觉质的发展相混淆。我们假定，这种感觉的秩序和感觉质的发展，与有机体对不同刺激作出不同运动反应的能力发展相配合。即使一个有机体进化出了不同的感受器，对所有那些能够在高度发达的中枢神经系统中产生不同的感觉质的各种不同刺激都敏感，也不能说有机体是按照我们所熟悉的、类似的感觉质系统在进行区分（译注：仅仅发展出能够接受不同的刺激的感受器不能决定我们感觉的秩序或者感觉质）。
 </details>
 <br><br>
 
@@ -268,5 +268,95 @@
 <details>
 <summary></summary>
 正如我们已经看到的，对不同刺激越来越细的相互区分，以及相伴随的，对任何一些刺激亚组的反应的可变性和复杂程度的增加，要求这些刺激的代表脉冲被带到一起（译注：即同时发生），从而它们能够以一种再现它们一些重要关系的方式相互作用。这种调节越是综合，越是需要中枢神经系统精巧复杂，越是需要不管并能够取消刺激和反应间的直接联结的因果效应。（新版译文：越是综合的调节，就要求中枢神经系统以越复杂的方式超越刺激-反应的简单对应。）
+</details>
+<br><br>
+
+## 3. From Specific Reflex to Generalized Evaluation
+
+<details>
+<summary></summary>
+从特殊反射到一般性评估
+</details>
+<br><br>
+
+4.27. It is doubtful whether the ideal simple reflex arc, where the impulse from a single afferent fibre is transmitted to a single efferent fibre, is of any importance, and even whether it occurs at all. But between it as the one extreme ideal type and the other extreme of the 'voluntary' or 'conscious' responses there exists probably a continuous range of connexions between stimuli and responses of intermediate types in which processes of classification take place which are more or less analogous to those which determine the system of sensory qualities. The simplest of these intermediate cases which is of interest is that in which a particular motor response becomes attached to every one of a group of sensory impulses, so that any one of the latter will be transmitted to the motor fibre and produce the response in question. This represents the simplest possible instance where we can speak of a classifcation of the stimuli.
+<br>
+
+<details>
+<summary></summary>
+脉冲由一条传入神经传递到另一条传出神经纤维，这样的理想的简单反射弧，是否重要，甚至是否存在，是值得怀疑的。它是一种极端理想类型。另一种极端情况是有机体“自主地”或者“有意识地”对刺激作出反应。在这两个极端之间，可能存在一些刺激与反应之间联结的一个连续变化范围，这些中间情形中发生的分类过程，或多或少类似于感觉质的决定过程。这些中间类型中一个有趣的最简单例子就是，一组感觉脉冲中的每一个都与某一个特定的运动反应相连，所以，任何一个感觉脉冲将被传递到那个运动神经纤维，并产生那个反应。这代表了我们所说的刺激分类中最简单的可能例子。
+</details>
+<br><br>
+
+4.28. The operation of this simple kind of classification is familiar from the experiments with conditioned reflexes and from the phenomenon known as generalization. It has been found that after a conditioned response has been developed to one stimulus, other 'similar' stimuli may also elicit the same response.<sup>[4]</sup> In these instances the grouping of certain impulses as similar has the effect that further impulses which become connected to some of these impulses become also attached to the other impulses forming the group.
+<br>
+
+[4] E. R. Hilgard and D. G. Marquis, 1940, p. 46.—The conditioned reflex is usually represented as a comparatively recent discovery, but the bare facts have been known for a very long time and were already described by M de Montaigne in the chapter on "The Force of Imagination" of his *Essais* (1580, Book l, Chapter 20). He there describes the case of a man who, after he had for a long time regularly tested with his hand the temperature of the water prepared for an enema, found that the actual injection had become unnecessary because his taking up the appropriate posture together with his placing the hand in the water already produced the desired effect.
+<br>
+
+<details>
+<summary></summary>
+这种简单分类的操作是一些条件反射实验和所知的“一般化（generalization）”现象中所常见的。人们发现，在一个刺激建立了一种条件反射后，其他“相似的”刺激也可能引发相同的反应。<sup>[4]</sup> 在这些例子中，某些脉冲由于相似而聚组，可以使得与这些脉冲中的某些脉冲相连的后续脉冲，也与构成这组脉冲的其他脉冲相连。
+<br><br>
+[4] E. R. Hilgard和D. G. Marquis，1940年，第46 页——条件反射被描述为一个相对较近的发现。但是条件反射的事实很早就已经被人们所认识到了。M de Montaigne 在他的“想象的力量”（1580年，第一册，第20章）一章中对此进行了描述。书中，他讲述了一个男人的案例，一个人经常用他的手测试用于灌肠的水的温度，然后他发现他实际的注入变得不必要，因为每次当他把手放进灌肠的水中，摆出灌肠的姿势的时候，灌肠的效果就已经产生了。
+</details>
+<br><br>
+
+4.29. A higher degree of selection or classification is reached when several responses are alternatively connected with each of a given group of sensory impulses, so that which of these responses will be elicited by a particular stimulus depends on which of a number of other sensory impulses occur at the same time with the former. Which response will be produced in this case by any sensory stimulus will depend on what other stimuli accompany it, and any particular sensory impulse may in some context produce results which are similar to those produced by others, and in other contexts produce results which are different.
+<br>
+
+<details>
+<summary></summary>
+当几个反应可以替代性地联结到某一给定感觉脉冲组中的每一个脉冲，这样，其中的哪一个反应将被一个特定的刺激所激发，取决于那个给定脉冲组以外的许多其他感觉脉冲中的哪些脉冲同时发生，这样，就遇到了更高层次的选择和分类。在这种情况下任何一种感觉刺激究竟会产生何种反应，将取决于与它同时发生的其他刺激，同时，任何一个特定的脉冲，在某些背景下可能与其他脉冲产生相似的结果，而在其他情况下可能是不同的。
+</details>
+<br><br>
+
+4.30. On the lower levels on which connexions of this still relatively simple or quasi-reflex type prevail, there will thus already exist some sort of qualitative ordering or discrimination. But it will be greatly limited in two respects: it will involve selective responses to the stimulation of particular sensory receptors for only a very few kinds of responses; and it will select between this limited number of possible responses only with regard to a limited number of simultaneously occurring other stimuli.
+<br>
+
+<details>
+<summary></summary>
+因此，在以这种相对简单的、准反射类型联结为主的低层次上，也存在着某种对感觉质的组织排序和区分。但是，这种能力在两个方面受到了极大的限制：一是，刺激一些特定的感受器后，它所作出的选择性反应仅限于很少几种；二是，只能针对数量有限的同时发生的其他刺激，作出有限的几种选择性反应。
+</details>
+<br><br>
+
+4.31. While on these lower levels the discrimination may thus be fairly detailed in so far as it refers to particular responses or functions, it will be specific in the sense that it will be effective only with regard to a particular group of responses, and take into account only a comparatively small range of stimuli. In the famous case of the decapitated frog which is still capable of wiping a drop of acid from its back, the signal evoked by the drop of acid will be sufficiently discriminated as regards location to guide the movement of the leg. But the localization of the stimulus which this proves will probably be specific in the sense of being effective only with respect to this particular response.
+<br>
+
+<details>
+<summary></summary>
+尽管在这些低层次上，只要是涉及一些特定的反应和功能，区分可以是非常精细的，但是，它的有效性仅限于一组特定反应以及相对较小范围的刺激，在这个意义上，这种区分是特定性的。例如，有一个非常著名的实验，实验中去首的青蛙仍然能够用腿去擦拭滴在背上的硝酸液。酸液所激出的信号足够使机体辨别出“事发地”在哪，然后精确地指导腿部动作。但是，这个例子所展示的刺激的定位反应可能是特异性的，因为它只对这类特定的反应才是有效的。
+</details>
+<br><br>
+
+4.32. Such limited classification may be effected in subcentres which offer the opportunity for connexions among a limited number of sensory and motor fibres. As the impulse is transmitted to higher and more comprehensive centres, there will arise opportunities for more extensive connexions, and with them will appear the possibility of a more complex discrimination both with regard to the range of different responses and to the variety of stimuli which will contribute to the decision which of the potential responses will take place.
+<br>
+
+<details>
+<summary></summary>
+这种有限的分类可以在一些次级神经中枢实现，这些次级神经中枢为少数感觉和运动神经纤维建立联结提供了可能。随着脉冲传到一些更高级、更综合的中枢，出现了建立更广泛的联结的可能性，与之相伴随的，出现了进行更加复杂区分的可能性，反应的范围增加了，能够区分的刺激多样性也增加了，而正是这种刺激的多样性有助于决定哪一个潜在的反应发生。
+</details>
+<br><br>
+
+4.33. The increasing opportunities for connexions between fibres carrying sensory impulses from different parts of the body, and the correspondingly increased comprehensiveness of the net of connexions which can be formed on the higher levels, does mean neither that at these higher centres the individual stimuli must always be represented by individual impulses as they are on the lower levels, nor that the lower level connexions are confined to impulses belonging to the same sense modality.<sup>[5]</sup> It means merely that at the lower levels only such other sensory impulses will generally be able to modify the response to a particular impulse as are most immediately relevant to the interpretation of (or most frequently associated with) the particular stimulus, while at the higher levels a wider range of less immediately significant other factors will have an opportunity of modifying the result. Similarly, the increasing comprehensiveness of the connexions possible at the higher levels *need* not mean the possibility of connexions with a larger *number* of individual impulses, but may mean merely the possibility of connexions with impulses representing a greater variety of stimuli.
+<br>
+
+[5] V. von Weizsaecker, 1940, p. 55, points out that, e.g., to the more than four million points on the skin below the neck which produce distinct sensations correspond at most one half million fibres conducting the impulses set up by these stimuli beyond the spinal level. That in spite of this these individual stimuli can be distinguished is presumably due to the fact that with the report of any stimulus acting on the skin there will also arrive reports of the low level reflexes caused by them, reflexes which may be different for stimuli whose direct report arrives in the brain through the same last common path.
+<br>
+
+<details>
+<summary></summary>
+在一些较高层次上，来自不同部位的感觉脉冲的神经纤维之间，建立联结的机会越来越多，以及相应地，这些联结形成的网络的复杂性也增加了，这并不意味着，在这些较高级神经中枢中，如同在较低层次中那样，单个刺激总是用单个脉冲来表征，也不意味着较低级中枢中联结仅限于相同的感觉模块的脉冲之间。<sup>[5]</sup> 它只是意味着，在较低层级，只有这样一些其他感觉脉冲，因为与特定刺激的解读最直接相关，或者说与特定的刺激最经常地联系在一起，因而，一般能够修饰对一个特定脉冲作出的反应，而在较高的层次，较宽范围的、较不直接相关的其他因素，会有机会修饰结果。类似地，在较高层次上，可能建立的联结具有越来越多的综合性，但也不必然意味着可能有更多数量的单个脉冲参与联结，而仅仅可能意味着，代表更多种刺激的脉冲参与联结的可能。
+<br><br>
+[5] V. von Weizsaecker，1940年，第55页指出，例如，在脖子以下的皮肤上。超过四百万个点都能产生不同的感觉，这些点对应着的神经纤维最多有五十万条，传导源自脊髓水平一些刺激所产生的脉冲。尽管如此，这些单个刺激能够被区分开来，这一事实被假定是，由于伴随着任何作用于皮肤的刺激的报告，也抵达了这些刺激所引起的低层级反射的报告，这些反射可能对不同刺激而不同，这些刺激的直接报告通过相同的最后的路径抵达大脑。
+</details>
+<br><br>
+
+4.34. The responses to any given stimulus thus become at the higher levels more and more liable to be modified by the influence of impulses from other sources. The continuous range of connexions between the simple reflex and conscious action thus becomes one in which an ever-increasing number of different stimuli contribute jointly in determining the response. Even though we are directly familiar only with the classification of stimuli which lead to behaviour that is conscious, and in which this comprehensiveness of the stimuli taken into account has presumably reached the highest degree, at least a great part of observable behaviour is probably guided by processes which are intermediate between this and reflex action.
+<br>
+
+<details>
+<summary></summary>
+因此，在高层次上，对某一刺激的反应更容易受到来自其他方面的脉冲的修饰。从简单反射到有意识行为，联结复杂性连续增加，这意味着不同刺激的数量不断增加，以共同决定某个反应。有意识行为考虑到的刺激的综合性被假定达到了最高的程度。虽然我们只直接熟悉对导致意识行为的刺激的分类，但至少有大量的可观察的行为，可能是由介入简单反射行为和有意识行为之间的一些过程所指导。
 </details>
 <br><br>
