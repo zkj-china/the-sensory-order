@@ -598,3 +598,93 @@
 在此过程中，最高中枢的干预可能只限于给出某些大体的方向，而执行和实时的调控都留给较低级的中枢去指导。一旦“路线确定了”，那么，期望的和实际的刺激之间的差异将作为产生矫正的信号，产生的偏离就会自动得到纠正。对期望和结果之间的一个差异作出的这样一些反应，仅仅是一个特别的例子，一方面，它说明了一般原则——对任何新刺激的一个反应都是由先存在（pre-existing）的感觉状态所决定的；另一方面，它也说明了神经系统有能力以特定的方式，不仅能对单个脉冲作出反应，而且还能对脉冲之间的某些种类的关系作出反应。高级中枢的这两个特点，已存兴奋状态的支配地位，以及对期望脉冲和现实脉冲之间的差异作出反应的趋势，将在下一章进行深入的讨论。
 </details>
 <br><br>
+
+## 7. Biogenic Needs and Drives
+
+<details>
+<summary></summary>
+生理需求（needs）和内趋力（drives）
+</details>
+<br><br>
+
+4.56. We still have not yet noticed the prime sources of activity of the organism, namely those changes in its constitution or balance which occur periodically as a result of its normal vegetative processes and which make action by the organism necessary if it is to survive. In consequence of our stress on the sensory organization we have so far treated the whole problem as if it were mainly one of adaptation of the organism to changes originating in the environment. But even more important than the question why the organism will behave differently in different environments is the question why it will at different times behave differently in the same environment.
+<br>
+
+<details>
+<summary></summary>
+我们仍然没有注意到有机体活动的根本的源头，即由于正常生长过程而周期性出现的、有机体的构造或平衡状态方面的那些变化，这些变化使得有机体采取那些生存所需的行为。由于我们对于感觉的组织（sensory organization）的强调的缘故，我们目前为止把整个问题主要当作是，有机体对源自环境的变化的一种适应，但是，比“为什么有机体在不同环境中行为不同”这个问题，更重要的是，为什么在同样环境中的不同时间，有机体的行为不同。
+</details>
+<br><br>
+
+4.57. Even more than before our discussion must here presuppose a great deal which belongs to theoretical biology and physiology. As has already been pointed out (4.13), there is really no other difference between the problem of the purposive internal functioning of the organism and that of its purposive behaviour towards its environment, than that the latter raises the problem of a comprehensive order of the various external stimuli which determines how in different combinations they will modify each other's effects. This includes the problem of why internal stimuli may bring it about that a given organism will at different times respond differently to the same set of external stimuli.
+<br>
+
+<details>
+<summary></summary>
+和前面相比，我们这里的讨论必须要求更多的、属于理论生物学和生理学方面的知识。在4.13中已经指出，有机体目的性的内部机能问题和有机体对环境的有目的的行为问题，这两个问题的唯一不同是，后者提出了一个关于不同的外部刺激所形成的综合秩序的问题，这个综合秩序问题决定了，这些刺激如何结合成不同的组合，相互修饰彼此的效果。这包括这样的问题——为什么内部刺激可以导致一个特定有机体在不同时刻对同一外部刺激作出不同的反应。
+</details>
+<br><br>
+
+4.58. What is significant here for our purposes is not so much the precise nature of the physiological processes which determine such states as hunger, thirst, and the like, but what the 'attitudes', 'dispositions', or 'sets' corresponding to these physiological states mean for the responses of the organism towards its environment. Since these various 'needs' or 'drives' may be produced by visceral, glandular or general metabolic processes, it is convenient to refer to them by the generic term 'biogenic needs'.<sup>[11]</sup>
+<br>
+
+[11] C. T. Morgan, 1943.
+<br>
+
+<details>
+<summary></summary>
+对我们的目的来说，在这里重要的并不是决定饥、渴和类似状态的生理过程的准确本质是什么，而是对应于这些生理状态的“态度（attitudes）”“倾向（dispositions）”或“预感（sets）”对于有机体对其环境作出反应意味着什么。由于这些不同的“需求”或“内驱力”可能是由内脏器官、腺体或一般的新陈代谢过程所产生，可以方便地称其为“生理需求（biogenic needs）”。<sup>[11]</sup>
+<br><br>
+[11] C. T. Morgan，1943年。
+</details>
+<br><br>
+
+4.59. It may be mentioned at once that these 'needs' resulting from the spontaneous vegetative processes of the body are, of course, closely related to, and sometimes practically indistinguishable from, another kind of attitudes or sets such as fear or rage, which, though usually caused by some sensory perception, also consist of a disposition for a certain range or type of actions. The problems which these 'emotions' or 'feelings' raise are thus very similar to those raised by the needs in the narrower sense. It would be difficult to decide whether the sexual urge provoked by a sensory impression is in this sense a 'need' or an 'emotion'. Similarly, appetite may be stimulated by the smell of some delectable food without hunger being present, or a sense of fear caused by bodily processes without any sensory (i.e. exteroceptive) experience inspiring the fear.
+<br>
+
+<details>
+<summary></summary>
+需要立即指出的是，这些在身体的生长过程中自发产生的“需求”，当然和另外一类态度或预感，比如恐惧或愤怒，是紧密相连的，有时实际上是不可区分的。后者虽然通常是由某些感官知觉所引起，但也包含了某个范围或某些类型的行为的倾向。在狭义上这些“情感”（emotions）或“感情”（feelings）所提出的一些问题，和那些需求所提出的问题非常相似（译注：这里的“问题”是，为什么有机体在不同的时间对相同的外部刺激的反应不同）。很难决定，由某种感觉印象所激发的性欲，从这个意义上看是一种“需求”或是一种“情绪（emotion）”。类似地，在不感到饥饿的条件下，食欲也可以为看到的食物的气味所激起，或者没有任何（外界刺激导致的）恐惧的感觉，恐惧感可以由体内的一些变化所引起。
+</details>
+<br><br>
+
+4.60. While we shall in the first instance consider the significance of needs and wants proper, and leave to the next sections any more specific comments on emotions, most of what is to be said about needs applies equally to emotions. Both involve not only a disposition of the organism towards a certain class of actions, but also a special receptivity for certain classes of stimuli. As a result of a peculiar state of balance the whole organism comes to 'like' or 'dislike' particular kinds of stimuli. We shall later in connexion with 'attention', (6.26–6.27) have to consider more fully the nature of this state of excitatory preparedness.
+<br>
+
+<details>
+<summary></summary>
+尽管我们首先应考虑需求和欲望（wants）的固有的意义，把任何关于情绪更特别的讨论留到下面几个部分，但是，下面关于“需求”的大多数的论述，也同样适用于情绪。两者都不仅涉及有机体趋于某一类行为的倾向，而且也涉及对某些类型刺激的特殊接受能力。有机体的一个特定的平衡状态，会使得整个有机体就变得“喜欢”或“不喜欢”某些特定种类的刺激。我们后面要联系到“注意力”更深入地讨论这种“兴奋准备（excitatory preparedness）”状态的本质是什么。
+</details>
+<br><br>
+
+4.61. It is perhaps useful to distinguish between the term 'set'<sup>[12]</sup> as the name for the preparedness of the organism for certain kinds of actions, and the term 'expectancy' for the increased receptivity for certain kinds of stimuli which will elicit the corresponding responses. But such a distinction between the sensory and the motor aspect of what is essentially a relation between a class of stimuli and a class of responses must not lead us to treat them as if they were really separate. The important point is their close connexion, the fact that the organism will be disposed to respond in a particular manner to any one of a class of stimuli.
+<br>
+
+[12] See J. J. Gibson, 1941.
+<br>
+
+<details>
+<summary></summary>
+或许，将“预感”（set）<sup>[12]</sup> 和“预期”（expectancy）两个名称加以区分是有益的。预感是指有机体为了某类行为的准备状态，而预期则表示有机体对引起特定反应的一类刺激的接收能力增强。但是，这样一种感觉和运动方面的区别，本质上是一类刺激和一类反应之间的关系，绝不能使我们把它们看成是真的两个分离部分。重要的一点是它们之间的密切联系：有机体倾向于以特定的方式对某一类刺激的任何一个作出反应。
+<br><br>
+[12] 参见J. J. Gibson，1941年。
+</details>
+<br><br>
+
+4.62. At this stage of the exposition it is yet too early to try to show even in outline how such a state of need, which at first may produce merely an aimless increase of motor activity, may become directed towards the purposive search for certain kinds of stimuli, so that the animal searches for food or for a sex partner, which, when found, will produce the consuming activity. This will have to be attempted in the next chapter.
+<br>
+
+<details>
+<summary></summary>
+在目前这个阐释阶段，我们甚至还不能尝试概要地说明这样一个问题：这样一种需求状态，刚开始可能只是引起肌肉运动的无目的的增多，如何后来被导向有目的地寻找某些种类的刺激，因而有了动物寻找食物或性伴侣——一旦发现目标，将引发消费活动。这个问题现在讨论还为时过早，我们将把它留到下一章。
+</details>
+<br><br>
+
+4.63. Our present purpose was merely to show that in addition to the 'objective' significance which the different stimuli will acquire for the organism as the result of their regular association with other stimuli, they will also acquire a special 'subjective' or 'pragmatic' significance through their capacity of satisfying certain needs. The connexions which will give them this significance will operate not only through certain stimuli producing certain actions if the need is present, but also through the need of making the organism search for stimuli of the appropriate kind. This evaluation of stimuli with respect to goals which are determined by the momentary needs will have to be considered further when we examine the general problem of how a representation of the environment enables the organism to act 'purposively' (5.64 ff.).
+<br>
+
+<details>
+<summary></summary>
+我们现在的目的仅仅是要说明，某些不同的刺激，除了由于它们与其他刺激有规则地联合出现，而获得了对于某个有机体来说某种“客观”意义之外，它们也将通过满足有机体某种需求的能力而获得一个特别的“主观”或“实用”意义。这些赋予刺激这种主观意义的联结，不仅在有需求的条件下通过某些固定的刺激反应而发挥作用，而且，也通过某些内在的需求使得有机体主动寻找某些刺激而发挥作用（译注：前者是被动的，后者是主动的）。根据瞬时需求（momentary needs）所决定的目标对刺激作出评估，我们将在研究一个环境表征如何使得有机体“有目的”地行动这个一般问题的时候，作进一步的探讨。
+</details>
+<br><br>
