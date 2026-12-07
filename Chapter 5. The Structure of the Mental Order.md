@@ -329,3 +329,184 @@
 我们已经讨论了这种中枢神经系统的层级结构的意义，以及脉冲的分类对于整体运作的意义（4.11～4.26），至于在某些最高级层次发生的某些过程的“意识”特征，这个问题我们将留到下一章讨论。尽管在此章的后部分才有充分的讨论，但现在就可以看出，一般认为的只是“机械的”过程和“心理的”过程之间不存在质的区别，而只有程度的区别。而且，一个过程在多大程度上带有“心理”特征，其实取决于某些分类过程的复杂程度，该分类过程介于刺激和反应之间，或者不如说是介于感觉器官的激发状态和作为其结果的行动之间，因为“刺激-反应”这个术语到了论述的这个阶段已经有些不恰当了。
 </details>
 <br><br>
+
+## 3. The 'Map' and the 'Model'
+
+<details>
+<summary></summary>
+“地图”和“模型”
+</details>
+<br><br>
+
+5.33. We must now consider the manner in which, within a given structure of connexions, the many impulses proceeding at any one moment, can mutually influence each other. Up to this point we have examined only the mutual effects which new afferent impulses arriving more or less at the same time will exercise upon each other. The centres at which such impulses arrive will, however, never be found in an inactive state. As we ascend to higher and higher levels the function of new impulses arriving there will be less and less to evoke specific responses but increasingly merely to modify and control behaviour in the light of the whole situation, represented not only by simultaneously arriving other impulses but also by the retained picture of the environment. This involves that a sort of record of recently received stimuli is kept at these higher centres.
+<br>
+
+<details>
+<summary></summary>
+现在我们必须考虑，在一个给定的联结结构中，任意时刻行进中的诸多脉冲之间相互影响的方式。到目前为止，我们只考虑了或多或少同时抵达的新的传入脉冲对彼此的效应。然而，这些脉冲即将抵达的某些中枢，从来不被发现处于非活跃的状态。当上升到越来越高的层次上，到达那里的新脉冲的功能，将是越来越少地引起一些特定反应，而越来越多地限于根据整个情境修改和控制行为，而这种情境不仅是同时到达的其他脉冲所表征，而且也是由所留存的关于环境的图像所表征。后者涉及在这些高级中枢里保存记录新近接收到的刺激。
+</details>
+<br><br>
+
+5.34. As any afferent impulse is passed on to higher levels, it will send out more and more branches which will potentially be capable of reinforcing or inhibiting an ever-increasing range of other impulses. This increasing ramification of every chain of impulses, as it ascends through successive relays to higher levels, will mean that at any moment the general excitatory state of the whole nervous system will depend less and less on the new stimuli currently received, and more and more on the continued course of chains of impulses set up by stimuli which were received during some period of the past. In consequence, an ever-increasing part of the forces determining the response will consist of the pre-existing distribution of impulses throughout the whole system of connected fibres, while the newly arriving impulses will play a correspondingly smaller part.
+<br>
+
+<details>
+<summary></summary>
+当任一传入脉冲传向一些更高层次时，它将发出越来越多的分支，这些分支将会潜在地加强或者抑制越来越大范围内的其他脉冲。每条脉冲链不断增加的分叉，通过连续的传递上升到较高级层次时，这意味着，在任何时候，整个神经系统的一般兴奋状态，将越来越少地取决于当下接收到的新脉冲，而越来越多地取决于过去某段时间接收到的刺激所引起的一些脉冲链条的持续过程。结果是，决定反应的力量中不断增强的部分，是先前存在的脉冲在整个神经纤维联结系统中的分布，而新到达的脉冲所起的作用会越来越小。
+</details>
+<br><br>
+
+5.35. It is a corollary of this steadily increasing influence of the pre-existing excitatory state that the main significance of any new stimulus will be that it will alter the general disposition for responding in particular ways to further stimuli, and that less and less of its effect will consist in producing a specific response. In other words, a greater and greater part of the effects of impulses set up by any new stimuli will go to create a 'set' controlling future responses, and a smaller part directly to influence current responses. As we reach higher levels, the classification of the impulses becomes thus less specific to a particular function, and more general in the sense that it will help to create a disposition to a certain range of responses to an ever-growing variety of stimuli.
+<br>
+
+<details>
+<summary></summary>
+由这种先前存在的兴奋状态的影响不断得到加强，可以推论，新刺激的主要意义是它改变对后来的刺激以特定方式作出反应的一般倾向，新刺激的效果会越来越少地存在于产生某种特定反应。换言之，任何新刺激产生的脉冲，其效果中越来越多的部分是建立一个控制将来反应的“预备（set）”，只有较少部分会直接影响当前反应。当到达更高层次，脉冲的分类将因此变得更少特定于某个功能，而是有助于对不断增加的刺激种类倾向作出某个范围内的反应，在这个意义上，脉冲的分类更加一般化。
+</details>
+<br><br>
+
+5.36. As the classification becomes thus more 'general' and less 'specific', the classifying event also becomes more and more definitely a central process while the relations to any particular peripheral response become at the same time more remote and round-about. As higher and more embracing centres are reached the effect of any newly arriving afferent impulse on the central process will become more and more important compared with its direct effect on peripheral responses. We must think increasingly in terms of a continuous central process which at any moment will merely be somewhat modified by the newly arriving afferent impulses and only part of which will, as it were, continuously spill over into efferent signals producing peripheral responses.
+<br>
+
+<details>
+<summary></summary>
+随着分类因此变得越来越“一般化”而越来越少“具体化”，分类事件（classifying events）也越来越确定地成为一种中枢过程，而跟任一外周反应的关系变得越来越疏远和迂回。当抵达更高级、更综合的中枢时，新到达的传入脉冲，相对于其在外部反应方面的直接效果，它作用于中枢过程的效果就变得越来越重要。我们必须越来越多地按照一个连续的中枢过程来思考，这个过程在任意时刻将仅仅被那些新抵达的传入脉冲作某些修饰，并且，似乎只有一部分中枢过程连续外溢，成为产生外周反应的传出信号。
+</details>
+<br><br>
+
+5.37. It thus will be the totality of all the different impulses proceeding at any given moment in the higher centres which determines what is to be the response to any newly arriving impulse. Since all these impulses thus act as a sort of representation or picture of the momentary environment, to which the response to any new impulse is adjusted, it is not fanciful to describe the whole as an apparatus of orientation.<sup>[5]</sup> By providing a reproduction of the environment in which the organism moves at the moment, it adjusts the responses to those elements in the environment which are represented in it.
+<br>
+
+[5] H. Kleint, 1940, p. 40.
+<br>
+
+<details>
+<summary></summary>
+因此，在任意时刻，较高级中枢中行进的所有脉冲的加总（totality）决定了对于任何新到达的脉冲的反应。由于所有这些脉冲因而作为环境的某个瞬时状态的一种表征或者图像，对于新刺激的反应要根据这些图像进行调节，因此把它（中枢）描述为一种导向装置（apparatus of orientation），并非是一种奇异的空想。<sup>[5]</sup> 通过提供有机体某时刻所在环境的再现（reproduction），中枢可以调节对（中枢中所表征的）环境中的那些元素的反应。
+<br><br>
+[5] H. Kleint，1940年，第40页。
+</details>
+<br><br>
+
+5.38. It seems probable that at these higher centres some of the impulses representing external stimuli continue for a time to circulate in some manner through the same fibres after the stimulus has ceased to operate, and to indicate the presence of an external object although it no longer acts as a stimulus. This may be brought about by the impulses which represent the total sensory situation of a moment becoming associated with each other and mutually evoking each other until this representation of a given object is wiped out by some new stimulus indicating that a different object now occupies the same point in the spatial order. (See 3.15 and 3.34 above.)<sup>[6]</sup>
+<br>
+
+[6] This important point can here only just be touched upon since a fuller discussion would require a more detailed consideration of physiological detail than would be appropriate here. For an important attempt at elaboration in this direction see now D. O. Hebb, 1949.
+<br>
+
+<details>
+<summary></summary>
+有可能，在这些较高级中枢，表征外部刺激的一些脉冲，在刺激停止作用之后，还要以某种方式在同样的神经纤维中继续循环一段时间，以此指示外部对象的存在，即使此对象不再作为一个刺激。这可能是由表征某一时刻整个感觉情境的那些脉冲产生的，这些脉冲变得相互关联起来，并相互激活导致了前面所述的效应滞留，直到这个给定对象的表征被某个新的刺激所抹去，这些新刺激指示一个不同的对象占据了原先对象所处的空间秩序的位置。<sup>[6]</sup>（见3.15～3.34）
+<br><br>
+[6] 由于充分的讨论尚需要一个关于生理细节更详尽的考虑，而不像本文中那般简略就足够的，因此，这个重要的观点在此处仅仅被提到了一下。在此方向上做出重要详述的，参阅D. O. Hebb，1949年。
+</details>
+<br><br>
+
+5.39. It is indeed a difficult problem why and in what circumstances a given set of representative impulses will ever lead to the expectation of a more or less constant environment, or produce the persistence of a given picture of the particular environment in which the organism exists. The explanation probably is that, as suggested, certain constellations of impulses mutually support each other, or that by a sort of circular process they will tend to re-evoke themselves rather than a different constellation corresponding to a different environment. The interaction of the chains of associations attached to the different impulses and groups of impulses will effect some kind of selection from the infinite range of possibilities which the several elements of the complex picture would tend to evoke.
+<br>
+
+<details>
+<summary></summary>
+为什么以及在何种情况下，一组给定的表征脉冲会总是导致稳定环境的预期，或者产生有机体所处的特定环境的一个给定图像的持续，这的确是一个难题。对此的解释可能是，某些脉冲群（constellations of impulses）相互支持，或者通过一种循环过程这些脉冲群会再次将自身引发，而不是激发对应于不同环境的不同脉冲群。附着到不同脉冲或脉冲组的联合链条（chains of associations）之间的互动，将从复杂图像的几个元素要激发的无限可能性中作出某种选择。
+</details>
+<br><br>
+
+5.40. Whether this actually is the case or not, we must certainly distinguish between two different kinds of physiological 'memory' or traces left behind by the action of any stimulus: one is the semi-permanent change in the structure of connexions or paths which we have already discussed and which determines the courses through which any chain of impulses can run; the other is the pattern of active impulses proceeding at any moment as a result of the stimuli received in the recent past, and perhaps also merely as part of a continuous flow of impulses of central origin which never altogether ceases even if no external stimuli are received.
+<br>
+
+<details>
+<summary></summary>
+不论这是否真实，我们一定要区分任何一个刺激的行动所留下的、两种不同的生理“记忆”或痕迹：一是，联结或路径结构的半永久性变化，联结结构在上面已经讨论过，它们决定脉冲链可能行进的路线；二是，在任意时刻行进着的活动脉冲（active impulses）的模式，这种模式是新近接收到的刺激的结果，并且可能也只是源自中枢的持续脉冲流的一部分，它们从不会完全停止，即使没有接受外部的刺激。
+</details>
+<br><br>
+
+5.41. The pattern of impulses which is traced at any moment within the given network of semi-permanent channels may be regarded as a kind of model of the particular environment in which the organism finds itself at the moment and which will enable it to take account of that environment in all its movements. This 'model', which is formed at any moment by the active impulses must not be confused with what we have called the 'map', the semi-permanent connexions representing not the environment of the moment but the kind of events which the organism has met during its whole past. This distinction between what for lack of better terms we shall continue to describe as the 'map' and the 'model' respectively, both of which are reproductions of relations between events in the outside world, is so important that it requires some further elucidation.
+<br>
+
+<details>
+<summary></summary>
+任何时刻，在给定的半永久的通道网络中，脉冲模式（pattern of impulses）可以被看作一种特定环境的模型（model），在这个模型中，有机体在那一时刻知道自己处于该环境中，并且，该模型使得有机体可以察觉在此环境中所有的活动。这种在任意时刻由活动脉冲所形成的“模型”，绝不能跟我们所说的“地图”混淆了，“地图”这种半永久的联结，表征的不是某个时刻的环境，而是有机体在其整个过去遭遇的事件的种类。由于没有更恰当的术语，我们只好继续分别称之为“地图”和模型，两者都是对外界事件的关系的再生，但是两者的区别如此重要，需要我们作一些进一步的阐释。
+</details>
+<br><br>
+
+5.42. The semi-permanent map, which is formed by connexions capable of transmitting impulses from neuron to neuron, is merely an apparatus for classification or orientation, capable of being called into operation by any new impulse, but existing independently of the particular impulses proceeding in it at a given moment.<sup>[7]</sup> It represents the kind of world in which the organism has existed in the past, or the different *kinds* of stimuli which have acquired significance for it, but it provides by itself no information about the particular environment in which the organism is placed at the moment. It is the apparatus of classification in what we have called its static aspect (2.21) and would continue to exist (if this were possible) if at any moment the central nervous system were completely at rest.
+<br>
+
+[7] This manner of stating the difference is correct only on the assumption that the connexions involve structural changes and are not merely 'functional', i.e. produced by something like a continuous circuit of impulses (2.47). If the connexions should prove to be based not on structural changes but or some functional change of the latter kind, this would probably not affect the principle of the distinction made above but would make the description of the mechanism much more difficult.
+<br>
+
+<details>
+<summary></summary>
+半永久性的“地图”是由一些（能够让脉冲在神经元之间传递）的联结（connexions）所组成，它仅仅是分类的或导向的工具，在新脉冲到来的时候，进入运作状态，但它独立于某给定时刻行进于其中的特定脉冲而存在<sup>[7]</sup>。它代表了有机体在过去所处环境的类型，或者表征了已经获得了意义的不同种类的刺激，但是它自身没有提供关于有机体某时刻所处的特定环境的信息。这就是我们所说的分类工具的静态方面（见2.21），即使中枢神经系统在某时刻完全休眠（如果可能的话），“地图”还继续存在。
+<br><br>
+[7] 这种陈述差异的方式仅仅在如下假定基础是正确的，即：联结包括结构的变化。而不仅仅是“功能性的（functional）”，例如。是由某些如连续的脉冲回路所产生的联结（见 2.47）。如果这些联结不应该是基于结构变化而是基于后者所说的功能性变化的话，这可能不影响以上所做的区分的大原则，但是将会使得对于机制的描述更加困难。
+</details>
+<br><br>
+
+5.43. This semi-permanent structure provides the framework within which (or the categories in terms of which) the impulses proceeding at any time are evaluated. It determines what further impulses any given constellation of impulses will set up, and represents the kinds of classes or 'qualities' which the system can record, but not what particular events will be recorded at any moment. This structure itself in turn is liable to change as a result of the impulses proceeding in it, but relatively to the constantly changing pattern of impulses it can be regarded as semi-permanent.
+<br>
+
+<details>
+<summary></summary>
+这个半永久的结构提供了一个框架，在该框架中（或在基于该框架的类别中）任一时刻行进的脉冲将被评估。它决定了任一特定脉冲群将会引起什么样的后续脉冲，而且代表了系统可以记录的类的种类或“质”的种类，但是并不决定在某时刻什么样的特定事件被记录。这个结构本身转而容易被其中行进的脉冲所改变，但是相对于总是在变化的脉冲模式来说，它可以看作是半永久的。
+</details>
+<br><br>
+
+5.44. Within this structural framework of paths the flow of impulses will at any moment trace a further pattern which will have signifcance only by its position in that structural framework within which it moves. This 'model' formed by the moving impulses or by a particular operation of the apparatus of classification manifests the latter in its dynamic aspect. Its nature is of course, limited by the possibilities which the structural 'map' provides, by the connexions or channels which exist; but within these limits its character will be determined by the combined effects of the active impulses.
+<br>
+
+<details>
+<summary></summary>
+在这个路径的结构框架之内，任意时刻的脉冲流将勾勒出进一步的模式，该模式只有凭借自己在结构框架中的位置来获得其意义。由运动着的脉冲所形成的“模型”，或者分类装置的一次特定运行所形成的“模型”，显示了分类装置的动态方面。当然，它的性质受限于结构“地图”所提供的可能性以及已经存在的联结或渠道；但是在这限度之内，它的性质将取决于活动的脉冲的联合效果。
+</details>
+<br><br>
+
+5.45. The response to any newly arriving sensory impulses will thus depend not only on the semi-permanent map formed by the network of connexions; it will also depend on the pattern of the impulses already proceeding at that movement within the pattern of channels; and it will be the position of the former within the latter pattern which will determine the significance of the new impulses. The complete apparatus of orientation thus consists of a structure of which a certain part will be activated, or of a sort of model within a model which has significance only by its position within that model, and which adjusts the responses to any new stimulus not only to the general significance which stimuli of that sort will possess in any circumstances, but to the particular significance which they will possess in the situation existing at the moment.
+<br>
+
+<details>
+<summary></summary>
+因此，对任何新到达的感觉脉冲的反应，不仅取决于半永久的、由联结网络形成的“地图”，而且取决于在那一时刻已经运行在渠道模式中的脉冲模式。正是脉冲模式在渠道模式中的位置，将决定新脉冲的意义。因此，一个完整的导向装置是由某个部分将被激活的一个结构所组成，或者是由一个“模型”中的某种“模型”所组成，后者（即脉冲模式）的意义取决于它在前者（渠道模式）中的位置，它（后者）对于任何新刺激的反应的调节，不仅是根据该类刺激在任何情况下所拥有的一般意义来进行，而且要根据那一时刻情境当中所拥有的特定意义来进行（译注：这里“后者”是指“模型”，“前者”是指“地图”，一般意义取决于地图或者分类装置的静态方面，特定的意义则取决于分类装置的动态方面。）
+</details>
+<br><br>
+
+5.46. This relationship between our 'model' and our 'map' is the same as that which, in a game of war (*Krieg spiel*) played with symbolic figures on a map, exists between the patterns traced on the map by the figures and the map itself. Or we may think of a game of Nine Men's Morris where similarly the relative position of the men to each other is significant only with respect to the pattern on the board on which the game is played. To make the comparison closer we would have to imagine that the 'men' in either instance are individually undistinguishable from one another apart from their position on the map or the board, and that at any moment, in addition to the men present as the result of the preceding moves, new men may appear at certain points and finally, that in moving the men leave traces which gradually alter the pattern on the map or the board. The important point, with respect to which these illustrations correspond with our case is that the pattern traced by the movement of the men is significant not by its shape in space but solely by its relation to the other pattern within which those movements take place (cf. 2.5).
+<br>
+
+<details>
+<summary></summary>
+我们的“模型”和“地图”之间的这种关系，跟一种用象征性的人物在地图上进行战争游戏（krieg spiel）的情况相同，就相当于游戏中人物在地图上行动的路线模式和地图本身之间的关系。或者我们可以考虑九子棋游戏（Nine Men's Morris），类似地，其中人们之间的相对位置只有相对于棋盘上的模式才具有意义。为使这种对比更加贴切，我们想象另外一种情形，这些棋子在每种情形下除了它们在地图或者棋盘上的位置，个体之间没有其他区别，并且在任意时刻，除了由于前面对弈而存在的一些棋子外，一些新的棋子可以出现在特定的位置，最终这些移动的棋子所留下的痕迹将逐渐改变地图上或棋盘上的模式。这些例证中重要的一点是，这些棋子的移动所勾勒出的模式之所以有意义，不是由于其空间形状，而仅仅取决于它跟那些棋子移动于其中的其他模式之间的关系。（见2.5）
+</details>
+<br><br>
+
+5.47. A closer parallel to our case would in some respects be provided by a system of pipes or tubes through which move columns of a pliable substance. If we assume that at many points of interconnexion these tubes are joined by 'afferent' tubes which can bring in from the outside new columns of the substance, and by 'efferent' tubes which may drain such columns from the system, that at any junction the columns may divide, and that the direction of the pressure of the columns meeting at such junctions<sup>[8]</sup> will decide in which further direction they will jointly move on, we get an approximate representation of the situation with which we have to deal. We might even complete the picture by assuming that, e.g., because the system of tubes is bored into some yielding material, pressure from adjoining tubes may lead to some new channels being formed through which the moving substance first seeps and then moves freely. It will then be the pattern which the moving columns trace within (and relative to) the pattern formed by the system of tubes, which will correspond to the pattern traced by the nervous impulses within (and relative to) the structure of connected fibres.
+<br>
+
+[8] Any mechanical model of this kind is misleading in suggesting a transmission of substance or energy, while in the transmission of nervous impulses we have, of course, to deal with a case of 'trigger action' where the connexions between the neurons merely effect a release of energy stored up in the individual neuron (3.8).
+<br>
+
+<details>
+<summary></summary>
+在某些方面跟我们的例子更加接近的例子是一个管线系统，某种柱状柔软物质在其中流动。如果我们假定在许多管道相互连接处，接入“输入”的管子，输入管可以从外界接收新的柔软物质柱，同时连接处也连接有许多输出的管子，让柔软物质柱从系统排出。我们还假定在每一个接头处，物质柱可以分流<sup>[8]</sup>，并且，在这些接头处相遇的物质柱所产生的压力的方向将决定这些物质柱下一步会一起流向何方，这样我们就获得了一个跟我们正在讨论的对象的近似描述。我们甚至可以让这个比拟更加完整，比如说假定，这个管线系统是某种柔软的物质构成，邻接的管子中的压力也许会挤压出新的通道，这些新的通道开始时是渗出，后来就变得畅通。这样，流动的柱体物质在一个管线系统中（或相对于该管线系统）所形成的模式，将对应于神经脉冲在一个神经纤维联结网络中（或相对于该网络）所形成的模式。
+<br><br>
+[8] 任何此种机制模型都错误地暗含着物质或能量的传递，然而，在神经脉冲的传递中，我们当然不得不解释“触发行为（trigger action）”的例子，即，神经元间的联结仅仅只引起单个神经元所储存的能量的释放（见3.8）。
+</details>
+<br><br>
+
+5.48. The relation which exists between our 'model' and the 'map' may also be compared in some respects to the relation existing between some complex geometrical structure and the system of co-ordinates with reference to which it can be defined. The essential characteristics of the structure will be described in terms of an equation which can be interpreted with reference to many possible systems of co-ordinates, and the actual structure will appear different according as we represent it within different (say Cartesian or polar) co-ordinates. What is significant about the structure of our 'model' is not the actual relations in space between the impulses, but solely their relations to the structure of connexions, relations which correspond to those expressed by the equation by which a given structure is defined in analytical geometry.
+<br>
+
+<details>
+<summary></summary>
+我们的“模型”和“地图”之间形成的关系，在某些方面也可以比作，一些复杂的几何结构和它们所处的坐标系之间的关系。几何结构的本质特征，可以用方程来描述，而方程的意义可以参照许多可能的坐标系确定。实际的结构在不同的坐标系中将呈现出不同（如笛卡尔的或者极坐标系）。对我们“模型”的结构来说，重要的不是脉冲之间的空间关系，而仅仅是它们与联结结构的关系，此种关系对应于在解析几何中定义一个给定结构的方程所表达的关系。
+</details>
+<br><br>
+
+5.49. Once such a continuous reproduction of the environment is maintained in the highest centres, it becomes the main function of the sensory impulses to keep this apparatus of orientation up to date and capable of determining the responses to particular stimuli in the light of the whole situation. The classification of these impulses is then no longer specific to particular functions, but has become general in the sense that any one of them may, by its position in the comprehensive pattern, exercise some influence on practically any response. The classified impulses proceeding at any moment operate as symbols representing the significance of the stimuli which have evoked them, for any behaviour which a newly arriving stimulus will tend to evoke, or which would be determined by the joint effect of the multiplicity of processes set in train by stimuli recorded earlier.
+<br>
+
+<details>
+<summary></summary>
+一旦对环境的持续再现在最高中枢中得以维持，感觉脉冲的主要作用就变成了保持这个导向装置的更新，并能够按照整体情境决定对特定刺激作出的反应。它们中的任一脉冲根据它在整个模式中的位置，实际上可以对任何反应都施加一定的影响。在这个意义上，对脉冲的分类将不再具体于特定的功能，而是变得一般化。对于一个新抵达的刺激将要激化的任何行为而言，或者对于由早先记录的刺激所引发的一连串多重过程的联合效应所决定的任何行为而言，在任何时刻，行进中的已被分类的脉冲，将作为符号，代表那些激发它们的那些刺激的意义。
+</details>
+<br><br>
