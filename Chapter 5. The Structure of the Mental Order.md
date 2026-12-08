@@ -510,3 +510,144 @@
 一旦对环境的持续再现在最高中枢中得以维持，感觉脉冲的主要作用就变成了保持这个导向装置的更新，并能够按照整体情境决定对特定刺激作出的反应。它们中的任一脉冲根据它在整个模式中的位置，实际上可以对任何反应都施加一定的影响。在这个意义上，对脉冲的分类将不再具体于特定的功能，而是变得一般化。对于一个新抵达的刺激将要激化的任何行为而言，或者对于由早先记录的刺激所引发的一连串多重过程的联合效应所决定的任何行为而言，在任何时刻，行进中的已被分类的脉冲，将作为符号，代表那些激发它们的那些刺激的意义。
 </details>
 <br><br>
+
+## 4. Associative Processes
+
+<details>
+<summary></summary>
+联合过程
+</details>
+<br><br>
+
+5.50. The pattern of nervous impulses which at any moment will be traced within the structure of connected fibres is, of course, a constantly changing pattern. The representations of the different part of the environment which the impulses produce will derive their significance exclusively from the fact that they tend to evoke certain other impulses. Each impulse representing an event in the environment will be the starting point of many chains of associative processes; in these the various further impulses set up will represent events which in the past have become connected for the individual with those which are represented by the impulses which evoke them. If each of these several chains of associative processes were allowed to run its course unaffected by other similar chains which have been set up by other impulses (which were either part of the same initial position or which are produced by new stimuli), they would tend to produce representations of a variety of consequences which would follow from the initial environment, rather than present a definite picture of that environment.
+<br>
+
+<details>
+<summary></summary>
+任何时刻的神经脉冲模式，将被记录在联结的神经纤维结构中，当然，神经脉冲的模式是不断变化的。某些脉冲所产生的对环境不同部分的表征，将只从这些脉冲将要激发的某些其他脉冲来获得这些脉冲的意义。表征环境中一个事件的每一脉冲，将成为很多联合过程链（chains of associative processes）的起点；在这些链条中，各种进一步引起的脉冲，将表征相应的事件。对个体来说，这些后续脉冲所代表的事件在以往已经和激发这些后续脉冲的脉冲所表征的事件相关联。如果这些联合过程当中的每一条链都被允许按照其路线行进，不受其他类似的、由其他脉冲所激发的链条的影响（可能是同样的初始脉冲引起的链条的一部分，也可能是新刺激引起的），它们将会形成对初始环境带来的多种结果的表征，而不是关于那个环境的一幅确定的图画（译注：单个脉冲链只能表征多种可能的结果，而只有其他脉冲参与，才能使前者得到评估，从而从多种可能结果中确定一个结果）。
+</details>
+<br><br>
+
+5.51. The pattern of impulses formed within the structure of connexions will thus function as an apparatus of orientation by representing both the actual state of the environment and the changes to be expected in that environment. This, of course, must not be understood to mean that representations of several different states of affairs can exist simultaneously. It means that each part and the whole of the representation of the existing environment derive their significance from the penumbra of possible consequences attaching to them: what gives every element or group of elements of which the total situation exists their sensory value is their following representing their various potential effects.
+<br>
+
+<details>
+<summary></summary>
+因此，在联结结构中形成的脉冲的模式，通过表征那个环境的实际状态和预期变化，从而发挥了一个如同导向装置的功能。当然，这不能以为这些对事物的几个不同状态的表征可以同时存在。它只是意味着，现存环境每一部分以及整体的表征是从它们可能带来的结果的“半影”（penumbra）中获得意义（译注：penumbra 可能是各种可能结果的效应的形象表述）：给予整个环境中每个或者每组元素以感觉的含义（value）的是表征它们的各种可能效果的跟随（following）。
+</details>
+<br><br>
+
+5.52. It is particularly important in this connexion not to fall back upon the traditional conception of the individual impulses as such corresponding to particular mental qualities or to conceive of associative processes as simple chains of impulses where physiological elements correspond to mental units. The physiological impulse owes its mental quality to its capacity of evoking other impulses, and what produces the succession of different mental qualities is the same kind of process as that which determines the position of the impulses in the order of mental qualities: it possesses such a quality only because it can evoke a great variety of associated impulses. Association, in other words, is not something additional to the appearance of mental qualities, nor something which acts upon given qualities; it is rather the factor which determines the qualities.
+<br>
+
+<details>
+<summary></summary>
+此处，尤其重要的是，不要回到传统的单一脉冲观念，即认为一些单个脉冲对应着一些特定的心理的质，或者把联合过程设想为一个简单的脉冲链条，其中心理元素对应的是生理单元。生理脉冲之所以拥有心理的质，是出于它引起其他脉冲的能力，并且，产生不同的心理质的过程，跟决定脉冲在心理质的秩序当中的位置的过程，是同样的过程：它能拥有这种质只是因为它可以引起各种联合的脉冲（associated impulses）。换言之，联合并不是心理的质的现象之外的某种东西，也不是作用在给定的质之上的东西，而它正是决定心理的质的因素。
+</details>
+<br><br>
+
+5.53. The mental qualities which succeed each other in the course of associative processes do therefore not correspond to the units between which physiological connexions exist. The sequence of individual mental images (or reproductions) is rather the resultant of the interaction of a multiplicity of streams of impulses, and every new mental quality which is thus evoked will be the effect of not only of those physiological impulses preceding it which have themselves been fully evalued<sup>[?]</sup>, but also of those which have merely contributed to the evaluation of the former, and of others which have not received sufficient support to obtain a distinct following. Even the simplest succession of mental qualities which appear directly to evoke each other must probably be conceived as the resultant of a complex process of convergence of many impulses.
+<br>
+
+[?] evalued -> evaluated
+<br><br>
+
+<details>
+<summary></summary>
+因此，在联合过程中，前后相继的心理的质并不对应于生理联结存在的单元。更确切地，心理意象（或再现）的序列，是多重脉冲流的互动结果，因此，每一个被激发的新的心理质，不仅是此前得到充分评估的生理脉冲的结果，而且是那些仅仅对新激发的心理质的评估作出贡献的脉冲的结果，也是其他还没有获得足够的支持以拥有一个明确的跟随的脉冲的结果。即使是心理质的一个最简单持续（succession），直接看上去似乎是相互激发的，其实可能是复杂的许多脉冲联合汇聚的复杂过程的结果。
+</details>
+<br><br>
+
+5.54. We must probably assume that in order than an impulse should be able to produce its own distinctive following and thus obtain a distinct place in the qualitative order it will as a rule require the support from other impulses whose followings closely overlap with its own. But while those to which these applies will occupy, as it were, the centre of the stage, those which are not sufficiently supported to produce their complete following will nevertheless exercise some influence on the further course of the associative processes. Even though only the concentrated stream of impulses which forms the 'foreground' will be fully evaluated, its effects will also depend on the less distinct background.
+<br>
+
+<details>
+<summary></summary>
+我们必须假定，为使一个脉冲获得自己的明确的跟随脉冲，从而获得在质的秩序中一个明确的地位，它通常必须得到其他脉冲的支持，这些其他脉冲的跟随和该脉冲的跟随有紧密的重叠。但是，尽管符合这一规则的那些脉冲将占据舞台的中央，那些没有得到充分支持以获得它们完全的跟随的脉冲，也会对进一步的联合过程产生某些影响。即使形成“前景（foreground）”的脉冲集结流会被充分评估，它的效果也有赖于不那么分明的背景。
+</details>
+<br><br>
+
+5.55. So far as the appearance in consciousness of successive images is concerned, of which we think in the first instance when we mention 'associations', this means, of course, that what further images will be evoked by a conscious event will depend not only on it but also on much which is not conscious. But, as we shall see more fully in the next chapter, the difference between conscious and non-conscious events is a difference of the same kind as that which appears on the highest level as the difference between more or less fully evaluated events. In all these instances the effect which on a given level will be produced by an event occupying a distinct position in the order of that level will depend not only on itself but also on the substructure of less fully discriminated events on which it rests and which forms its background.
+<br>
+
+<details>
+<summary></summary>
+只要连续图像在意识中的表象得到关注——这是当我们提到“联合”时马上想到的，这当然意味着，任何进一步被有意识的事件引起的图像不仅依赖于这个有意识事件，而且依赖于很多无意识的东西。但是正如我们在第六章中谈到的，有意识和无意识事件之间的区别，就如同在最高层次上出现的、得到和未得到充分评估的事件之间的区别。在所有这些情形之下，在一个给定层次秩序中，占据一个明确位置的一个事件，以此层次产生的效果将不仅取决于事件本身，而且有赖于该事件所依靠的、未得到明确区分事件的子结构（substructure），这种子结构成为该事件的基础及背景。
+</details>
+<br><br>
+
+5.56. The different associations attaching to individual impulses, and still more those attaching to any one of a group of simultaneous impulses, will often not only not be convergent but even conflicting; and not all the representations which will form part of the following of the elements of the complete situation will be capable of simultaneous realization, or would produce a significant new pattern if they did. Since from each element of the structure of connected fibres impulses can pass in a great variety of directions, the initial stream of impulses would merely diffuse and dissipate itself if the overlapping of the following of the many different impulses did not determine a selection of some among the many potential paths on which they might travel.
+<br>
+
+<details>
+<summary></summary>
+连接到单个脉冲而形成的不同的联合，以及更多的是连接到一组同时发生的脉冲中的任一脉冲而形成的不同联合，通常不汇聚收敛，甚至是冲突的。并非所有的将构成整个情境元素的跟随的一部分的表征都能同时被实现，或都能产生一种显著的新模式（如果它们能够同时实现的话）。因为从联结的神经纤维所组成的结构的每一个元素出发，脉冲可以多个方向传递，如果许多不同的脉冲的跟随的叠加没有能够从诸多脉冲行进的可能路径中选择出某些路径的话，初始的脉冲流将会耗散消解掉。
+</details>
+<br><br>
+
+5.57. This selection will be brought about by the fact that, where the followings of the representations of the different parts of the environment overlap, the corresponding impulses will reinforce each other by summation (3.13) and by their joint effects evoke sequences of representations which otherwise would have remained merely 'potential'; while in so far as the various elements set up divergent or even conflicting (mutually inhibiting) tendencies, these flows of impulses will mutually neutralize each other.
+<br>
+
+<details>
+<summary></summary>
+这种路径的选择是这样产生的，即表征环境不同部分的脉冲的跟随相互叠加，则对应的脉冲就会通过积累相互加强（见3.13），其联合效果将引起表征的后续脉冲序列（sequences），如果没有这种积累的话，这种表征的后续链就只能是潜在状态，而只要不同元素产生发散的甚至是冲突（相互抑制）的趋势，这些脉冲流就会彼此中和抵消。
+</details>
+<br><br>
+
+5.58. The representation or model of the environment will thus constantly tend to run ahead of the actual situation. This representation of the possible results following from the existing position will, of course, be constantly checked and corrected by the newly arriving sensory signals which record the actual developments in the environment. The newly arriving impulses, on the other hand, in turn will always be evalued<sup>[?]</sup> against the background of the expectations set up by the previously existing pattern of impulses.
+<br>
+
+[?] evalued -> evaluated
+<br><br>
+
+<details>
+<summary></summary>
+因此，环境的表征或者模型，总是倾向于走在实际情境的前面。当然，对于当下之后可能的后续结果的表征，总是被记录了环境变化的、新抵达的感觉信号所检验和纠正。另一方面，反过来，这些新到达的脉冲也总是在既有脉冲模式所建立的预期背景之下得到评估。
+</details>
+<br><br>
+
+5.59. The representations of the external environment which will guide behaviour will thus be not only representations of the actually existing environment; but also representations of the changes to be expected in that environment. We must therefore conceive of the model as constantly trying out possible developments and determining action in the light of the consequences which from the representations of such actions would appear to follow from it.
+<br>
+
+<details>
+<summary></summary>
+从而，对引导行为的外在环境的表征，不仅是真实存在的环境的表征，而且是对环境中将要预料到的变化的表征。所以，我们必须把模型看作是：它总是试图可能的扩展（development），并根据从这些行动的表征看某个行动可能导致的结果来决定其行为。
+</details>
+<br><br>
+
+5.60. We shall have further to consider the character of these associative processes in the next chapter when we consider conscious thought, and again in the last chapter when we shall have to examine the nature of explanation. At this stage our concern is merely to emphasize that processes essentially analogous to the processes of association which are familiar to us from conscious thought, must be assumed to play a similar rôle already on preconscious levels. The processes of classification with which we are concerned, and which will determine conscious as well as unconscious responses, constitute classifications of complex situations by the joint results to be expected from the simultaneous occurrence of the elements, and this in turn involves the representation of the range of expected results by a pattern of impulses essentially in the same manner in which the actual environment is represented by such a pattern.
+<br>
+
+<details>
+<summary></summary>
+第六章当我们考虑有意识的思维时，并且在最后一章我们考察解释的性质时，我们将继续考虑这个联合过程的性质。在此阶段我们只强调，这些本质上类似于我们有意识思维所熟知的联合过程，必须被假定在前意识（pre-conscious）层次也发挥相似的作用。我们所关注的分类过程，既决定有意识的反应也决定无意识的反应，它通过同时发生的元素的预期联合效果，实现对复杂情境的分类；反过来，这又涉及通过一个脉冲模式对一定范围的预期结果的表征，其方式本质上等同于以这样一个模式对实际环境的表征。
+</details>
+<br><br>
+
+5.61. The representation of the existing situation in fact cannot be separated from, and has no significance apart from, the representation of the consequences to which it is likely to lead. Even on a pre-conscious level the organism must live as much in a world of expectation as in a world of 'fact', and most responses to a given stimulus are probably determined only *via* fairly complex processes of 'trying out' on the model the effects to be expected from alternative courses of action. The reaction to a stimulus thus frequently implies an anticipation of the consequences to be expected from it.<sup>[9]</sup>
+<br>
+
+[9] Cf., R. Dodge, 1933, V. von Weizsaecker, 1947, p.136.
+<br>
+
+<details>
+<summary></summary>
+实际上，对既有情境的表征不能同其可能导致的结果的表征相分离，一旦分离就没有意义了。即使在前意识层次，有机体也生活在一个预期的世界，正如其生活在“事实（fact）”的世界中一样，并且对于一个给定刺激的多数反应，可能仅仅是通过极其复杂的基于模型对各种替代行动过程的预期结果进行“尝试（trying out）”的过程来决定的。因此，对于刺激的反应通常隐含着对于刺激的预期结果的期待。<sup>[9]</sup>
+<br><br>
+[9] 参阅R. Dodge，1933年，V. von Weizsaecker，1947年，第136页。
+</details>
+<br><br>
+
+5.62. It is these chains of symbolic representations of the consequences to be expected from a given representation of events which we must conceive as constituting those 'symbolic processes in the brain' which physiological psychology has been led to postulate<sup>[10]</sup> in order to account for the complex adaptive responses, and to explain the delays involved between stimulus and response even on levels where there is no ground for assuming the presence of consciousness, or where we know that the responses take place without our being aware of the stimulus which has evoked them.
+<br>
+
+[10] Cf., C. T. Morgan, 1943, p.112.
+<br>
+
+<details>
+<summary></summary>
+从事件的一个给定表征中预期结果的符号表征链条，我们必须把它看作在建构那些“大脑中的符号过程”，这是生理心理学已经采用的假设<sup>[10]</sup>，以便解释复杂的适应性反应，以及在没有理由假定有意识存在的层次上，或者在众所周知的、反应的发生不需要意识到引发反应的刺激的存在的层次上，解释刺激与反应之间的延迟问题。
+<br><br>
+[10] 参阅C. T. Morgan，1943年，第112页。
+</details>
+<br><br>
