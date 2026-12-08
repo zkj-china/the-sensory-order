@@ -743,7 +743,7 @@
 5.72. Such a situation would have its neural counterpart in the impulses representing different parts of the environment tending to set up contradictory or incompatible chains of associations which will mutually blot each other out. Because representations of possible developments in the environment will have significance or meaning only as parts of an ordered picture of that environment, the various chains of associations set up by the elements of the representation of a complex situation will produce meaningful results only if they fit into the general order of such representations. The general spatial and temporal order of that representation will, e.g., require that either one thing or another must be in a given place, or that a thing must be either at rest or in motion, etc., etc. In so far as the chains of associations, set up by different parts of the representation of the environment, lead in this sense to conflicting results, e.g., to the representation of two different things as being in the same place at the same moment, or of two incompatible attributes being attached to a particular thing, these tendencies will neutralize each other: no distinct representation will result which could become the starting point for further associations.<sup>[12]</sup>
 <br>
 
-[12] Cf., K. J. W. Craik, 1943, p. 57: 'as a result of such interactive or associative processes we might have, for example, *A*=*B*, *B*=*C*, *A*=*C*, where *A*, *B*, and *C* are neural patterns claiming to represent external things or processes. These patterns clearly cannot remain simultaneously excited; inconsistency means a clash in the interaction patterns'.
+[12] Cf., K. J. W. Craik, 1943, p. 57: 'as a result of such interactive or associative processes we might have, for example, $A$=$B$, $B$=$C$, $A$=$C$, where $A$, $B$, and $C$ are neural patterns claiming to represent external things or processes. These patterns clearly cannot remain simultaneously excited; inconsistency means a clash in the interaction patterns'.
 <br>
 
 <details>
@@ -802,5 +802,148 @@
 <details>
 <summary></summary>
 讨论目的性行为而不采用表示有意识的心理状态的术语，这种困难是众所周知的。然而，目的性行为现象并没有预设存在一个精细的心理秩序——如同我们从意识到的经验中所知的那样，更不用说预设意识本身的存在了。某种程度的目的性，可以由某种远比建构心理秩序的结构（大脑）简单的结构来实现，但是，一旦我们在对刺激与反应组织化中达到一定的复杂程度时，它就会显示出大脑的特点，但这并没有提出一个新的或不同的问题。
+</details>
+<br><br>
+
+## **6**. The Model-Object Relationship
+
+<details>
+<summary></summary>
+模型-对象关系
+</details>
+<br><br>
+
+5.77. It will be useful further to elucidate the character of the relationship between the 'model' and its object, and to illustrate the possibilities of 'reproducing' certain features of a complex structure within certain parts of the same structure, by constructing an imaginary and greatly simplified model of the model-object relationship itself. To be quite satisfactory for our purposes this super-model should be conceived in strictly physical terms, that is, it should be built up from elements whose properties are all defined in terms of explicit relations to the other elements of the system, and which possessed no phenomenal or sensory properties whatever. But as such a purely abstract model would give little help to the imagination, it will be necessary to resort in some measure to visual imagery.
+<br>
+
+<details>
+<summary></summary>
+进一步说明模型和它的对象之间的关系特点，并通过构建一个想象的极其简化的模型-对象关系的模型本身，来阐述在同一结构的某些部分之内“再现”这个复杂结构的某些特征的可能性，这将是很有用的。为了高度适合我们的目的，这个超模型应该用严格的物理术语来构建，即，这个系统应该是由元素构建起来，而元素的属性，都是按照该元素与系统中其他元素之间的明晰关系加以定义，并且，元素不包含任何现象的或感觉的属性。但由于这样一个纯粹抽象的模型不便于想象，因此有必要多少借助于视觉图像。
+</details>
+<br><br>
+
+5.78. While using the conception of a model for this purpose, we must, of course, avoid the suggestion, originally connected with the word model, that it must be the creation of a thinking mind. Since the purpose of introducing the conception is to show how the human mind itself may in a certain sense be conceived as a model of the macrocosm within which it exists, there must be no such three terms as object, model, and the modeller. Our task is rather to show in what sense it is possible that within parts of the macrocosm a microcosm may be formed which reproduces certain aspects of the macrocosm and through this will enable the substructure of which it forms part to behave in a manner which will assist its continued existence.
+<br>
+
+<details>
+<summary></summary>
+尽管出于这个目的而使用了“模型”的概念，我们当然要避免一个原本与模型相联系的看法，即认为模型是一个思维大脑的建构物。既然引入此概念的初衷是为了显示在某种意义上人类心智本身如何可以被设想为宏观宇宙的模型，而心智本身只是宏观宇宙的一部分，那么就必定不会有这样三个词：对象，模型及建模者。我们的任务更确切地说是表明，在何种意义上，在宏观宇宙的一些局部内，一个特定的微观宇宙的形成是可能的，而这个微观守宙再现了那个宏观宇宙的某些方面，由此，使得它自身构成其中一部分的子结构，能够以某种协助它自身持续生存的方式而行动。
+</details>
+<br><br>
+
+5.79. We shall conceive for this purpose of a self-contained system or universe consisting of a cloud of particles which individually differ from each other solely by the different effect which in different combinations or constellations they will exercise upon each other. With regard to this universe we shall assume that we possess the capacity of the Laplacean 'demon' of knowing of every particle all its relations to other particles, and therefore of being able to identify each individual particle by the different effects it will have in all conceivable circumstances. Particles of the same kind would mean particles which in all conceivable circumstances could be substituted for one another without thereby altering the course of events.
+<br>
+
+<details>
+<summary></summary>
+为此，我们设想一个自足的系统或者宇宙，这个宇宙由粒子的云团构成，这些粒子之间唯有根据它们在不同组合或聚群中相互实施的效果的差异，而得到区分。关于该宇宙，我们假定我们拥有拉普拉斯妖的能力，清楚每一个粒子与其他粒子之间的所有关系，从而，可以借助在所有可能的情境下某个粒子所产生的不同效果来识别它。相同种类的粒子则意味着，在所有可能的情境下这些粒子可以彼此替代而不因此影响事件路线。
+</details>
+<br><br>
+
+5.80. Strictly speaking we ought, of course, not even conceive of what we have described as a 'cloud' of particles as being arranged in perceptual space, but should describe the relations of these particles to each other in terms of their acting upon each other in particular ways. But since we must resort to representation in perceptual terms, we cannot dispense with the familiar spatial order, and for the purposes of visualizing the order of our universe it will even be useful to imagine that the individual particles possess perceptible identifying marks, such as different colours, indicating the class to which they belong.
+<br>
+
+<details>
+<summary></summary>
+当然，严格来说，我们甚至不应该设想，我们所描述的粒子的“云团（cloud）”被安排到感知的空间里，而应该仅仅通过粒子之间以特定方式的相互作用，来描述它们的关系。但由于我们必须求助于感知术语来表达，我们不能抛弃熟知的空间秩序，同时，为了让我们的宇宙的秩序可视化，设想单个粒子具有可感知的标记，比如不同的颜色，以表明它们所属的类别，这甚至是很有用的。
+</details>
+<br><br>
+
+5.81. Among the different properties which the different kinds of particles will possess, one of the most important will be their different capacities of combining with other particles of the same or of different kinds into more or less stable structures, which, as structures, will show their own peculiar relations to other particles or structures of particles. By stability of such structures we mean the probability of their persistence in the face of the action upon them by the environment. All the possible structures which groups of particles may form within our universe will in this sense require for their persistence certain environmental conditions, which in the case of some kinds of such structures may almost always be satisfied, while for others they may be of rare occurrence. On the whole, the more complex the structure, the greater will be the number of external influences capable of destroying it, and the more special the circumstances required for its continued existence.
+<br>
+
+<details>
+<summary></summary>
+不同种类粒子所具有的不同属性中，最重要的属性之一是，它们具有跟其他同类或不同类的粒子结合形成或多或少稳定结构的不同能力，并且，这样形成的结构作为结构，它将显示它们自身与其他粒子或粒子结构的独特关系。这样一些结构的稳定性是指，当环境作用于它们时，它们能够继续留存的可能性。在这个意义上说，成组的粒子在此宇宙中形成的所有可能的结构，都需要能够使之得以留存的某些环境条件，对某些种类的结构来说这些条件几乎总是能够达到，对其他来说可能很少能达到。总的来说，结构越复杂，能毁灭它的外部影响越多，它的存留所需要的环境越特。
+</details>
+<br><br>
+
+5.82. Some such structures may persist, not because their coherence resists most external circumstances, but because they will move away from such agents before they are destroyed. In the familiar world a drop of mercury is likely to preserve its cohesion because it is apt to 'get out of the way' of any mass which might squash it, and a leaf avoids being torn to shreds by a high wind by taking up a position of least resistance. There is, of course, nothing 'teleological' in these movements which assist the persistence of such structures; but the cause which would destroy them if it acted in its full force or for any length of time at the same time removes them from its influence.
+<br>
+
+<details>
+<summary></summary>
+某些这样结构得到留存，并不因为这些粒子的结合能抵抗了大多数外部条件，而是因为它们在被毁灭之前就避开了这样的一些毁灭物。在我们熟悉的世界里，一滴水银能够保存它的凝聚，是因为它易于“逃离”可能粉碎它的物质，而一片树叶避免被强风撕裂，是因为它采取最小抵抗的立场。当然，在帮助这些结构得以存留的这些“运动”中，并没有什么“目的性的”成分，而只是一种动因（cause），这个动因如果发挥其最大力量，或者超长时间持续发挥作用，它将毁灭这些结构，它也同时可使这些结构免受其影响。
+</details>
+<br><br>
+
+5.83. In general, if the conditions required for the persistence of any more complex structure are not likely always to prevail at the place where it happens to be, it will continue to exist only if (and we shall encounter such substructures, except as temporary phenomena, only in so far as) they can respond appropriately to certain events, and even in some measure anticipate their occurrence, i.e. perform the appropriate response as soon as certain other events occur which indicate the imminence of the harmful one. It is conceivable, though not very likely, that such structures may persist because they just happen thus to respond to all or most of the events which usually precede those which would destroy them.
+<br>
+
+<details>
+<summary></summary>
+一般来说，如果任一较复杂结构的留存所需要的条件，并不可能总是在其存在的环境中普遍存在，那么，此结构要留存下去，只有当它能够对某些事件作出恰当的反应，甚至能以某种方式预测那些事件的发生，即当预示某个有害事件迫近的某些（前行）其他事件发生时，要尽快作出恰当的反应（我们应该碰到过这样一些子结构，它们要避免成为瞬时现象，就必须按上述方式作出反应）。尽管不是非常可能，但可以想象，这样一些结构可以留存是因为它们恰恰碰巧因此能对那些毁灭性事件的所有的或者大多数的先兆事件作出反应。
+</details>
+<br><br>
+
+5.84. The chance of persistence of any given structure will evidently be increased if it not only happens to respond appropriately to harmful or beneficial influences and to some symptoms of such factors, but if it also possesses the capacity of retaining a 'memory' of the connexions between events which frequently precede such influences and these influences themselves, and thereby becomes capable of 'learning' to perform the appropriate response whenever those signals appear. Relative complex structures which, without this capacity could not exist long, may through it acquire a considerable degree of stability.
+<br>
+
+<details>
+<summary></summary>
+如果任何一个给定结构不仅碰巧对有害的或有利的影响及它们的征兆作出反应，而且拥有保存这些影响因素本身与其经常的先行事件之间的关联的“记忆”的能力，因而，只要那些信号出现，它就够“学习”作出适当的反应，那么，该结构的留存机会将显著增加。相对复杂的结构，如果没有这种能力就不能长期存在，相反，若具有这种能力，它可以获得相当大的稳定性。
+</details>
+<br><br>
+
+5.85. Correct anticipation of future events in the environment can rarely be based on a single present event but will as a rule have to take into account a combination of many present events. It involves thus different responses not only to different individual events but also to different combinations of such events according as they are likely to produce one result or another. Any mechanism which makes the structure respond to different combinations of external events according to the different further events they are likely to produce, implies that there exists inside the structure a system of relationships between events caused by the external circumstances which is in some measure structurally equivalent to the system of relationships which exists between those external events. Such an internal structure which reproduces some of the relations between the outside events we have called a model.
+<br>
+
+<details>
+<summary></summary>
+对环境中未来事件的正确预期，很少能基于单一的当前事件，而通常必须考虑当前诸多事件的组合。因此，这就涉及要根据这些不同的单个事件及其不同的组合产生的这样或那样的结果，不仅对一些不同的单个事件作出不同反应，而且也要对这些单个事件的不同组合作出不同反应。任何一种机制，如果它使得某结构，根据外部事件的不同组合可能产生的不同的进一步事件，而对这些不同的外部事件组合作出反应，那么，这种机制意味着，在这个结构的内部，存在着一个由外部环境所引起的事件之间的关系系统，而这个关系系统，从某种程度上，在结构上等价于那些外部事件之间的关系系统。这样一种重现了外部事件的某些关系的内部结构，称之为模型。
+</details>
+<br><br>
+
+5.86. It is conceivable that a structure endowed with the capacity of retaining experienced connexions might learn separately the appropriate responses to most of the possible combinations of events. But if it had to cope with the complexity of its environment solely by classifying individual events and learning separately for every combination of such events how to respond, both the complexity of the model required and the time needed for building it up would be so great that the extent to which any given structure could learn to adapt itself to varying circumstances would be very limited.
+<br>
+
+<details>
+<summary></summary>
+可以想见，一个赋予了保留经验联结（experienced connexions）的能力的结构（译注：经验联结也就是一次现实体验之中，同时发生的事件会在大脑中产生联结），可能会分别地学习对大多数可能事件的组合作出恰当的反应。但是如果它必须仅仅通过对单个事件进行分类、并分别学习对这些单个事件的每一种组合如何作出反应的办法，来对付环境的复杂性，则所需要的模型的复杂性和建立模型所需的时间将会是如此之巨大，以至于任何给定的结构，其对变化多端的环境进行学习并适应的程度都是非常有限的。
+</details>
+<br><br>
+
+5.87. It is in this connexion that the various processes of multiple classification which we have described, and the phenomena of 'transfer' and 'generalization' which they make possible greatly extend the predicting capacity of any models that can be formed from a limited number of elements. Whenever the classifying mechanism treats as alike, or as alike in certain circumstances, any group of events, it will be able to transfer any experience with any one of them to all of them. The process of learning is thereby greatly abbreviated and the complexity of the apparatus required to cope with a given variety of situations is greatly reduced.
+<br>
+
+<details>
+<summary></summary>
+正是在这种情形下，我们所描述的多重分类的不同过程，以及因之而可能的“转移（transfer）”和“一般化（generalization）”现象，极大地延伸了仅仅由有限数量的元素构成的任何模型的预测能力。每当分类机制把任何一个事件组当作是相似的，或者在某些情形下当作是相似的，那么，分类机制就能够把该组事件中的任何一个事件相关的经验，迁移到该组其他所有的事件上去。学习过程因此大大简化，应对环境的一个给定变异所需的装置的复杂性就大为降低。
+</details>
+<br><br>
+
+5.88. If, for instance, the combinations of any one of the events ($a_1$, $a_2$, $a_3$, ... $a_k$) with any one of the group of events ($b_1$, $b_2$, $b_3$, ... $b_m$) and any one of the group of events ($c_1$, $c_2$, $c_3$, ... $c_n$) produce $X$, there will be $k·m·n$ (or if $k = m = n = 10$, one thousand) possible different combinations of events for each of which it would have to be learnt separately that they produce $X$. But once it has already been learnt that in all other respects all members of class $A$ (i.e., $a_1$, $a_2$, $a_3$, ... $a_k$) are equivalent, and the symbol $o$ substituted for them, and similarly for all members of the class $B$ the symbol $p$, and for all members of the class $C$ the symbol $q$, then the experience that $o + p + q$ produces $X$ will be sufficient to predict the outcome of the $m·n·k$ different combinations of individual events.
+<br>
+
+<details>
+<summary></summary>
+例如，有三组事件（a1，a2，a3，⋯，ak）、（b1，b2，b3，⋯，bm）和（c1，c2，c3，⋯，cn），从各组事件中抽任意一个事件所发生的组合产生X（译注：又代表任一组合产生的效果），那么就有k·m·n（或k = m = n = 10，就是1000）种可能的不同事件组合，这样单独地对每个组合进行学习它们产生的X。但是一旦知道在所有其他方面，这些类的成员都是等价的，如，类A（a1，a2，a3，⋯，ak）中的成员可以是等价的，用符号o代替它们，同样，用符号p代表类B中的所有成员，用符号q代表类C中的所有成员，那么，o+p+q产生X的经验，就足以预测m·n·k种不同的单个事件的组合的结果。
+</details>
+<br><br>
+
+5.89. It is thus the process of multiple classification which builds the model. What we have before called the 'map', the semi-permanent apparatus of classification, provides the different generic elements from which the models of particular situations are built. The term 'map', which suggests a sort of schematic picture of the environment is thus really somewhat misleading. What the apparatus of classification provides is more a sort of inventory of the kind of things of which the world is built up, a theory of how the world works rather than a picture of it. It would be better described as a construction set which supplies the parts from which the models of particular situations can be built.
+<br>
+
+<details>
+<summary></summary>
+因此，正是多重分类过程建立了模型。我们以前说的“地图”，这种半永久的分类装置，提供了不同的类别元素（generic elements），来建立一些特殊情境的“模型”。术语“地图”暗示了一张概要的关于环境的图画，因此在某种程度上是一种误导。分类装置所提供的，更多的是一种建构世界的事件类型的目录清单（inventory），是一个关于世界如何工作的理论，而不仅仅是它的一个图像。最好把分类装置描述为一种建设装置（construction set），这个装置提供了建立特定情境的模型所需要的部件。
+</details>
+<br><br>
+
+5.90. The model-building by such an apparatus of classification simplifes the task and extends the scope of successful adaptation in two ways: it selects some elements from a complex environment as relevant for the prediction of events which are important for the persistence of the structure, and it treats them as instances of classes of events. But while in this way a model building apparatus (and particularly one which can be constantly improved by learning) is of much greater efficiency than could be any more mechanical apparatus which contained, as it were, a few fixed models of typical situations, there will clearly still exist definite limits to the extent to which such a microcosm can contain an adequate reproduction of the significant factors in the macrocosm.
+<br>
+
+<details>
+<summary></summary>
+由这样一个分类装置而进行的模型构建，以两种方式简化了任务，并延伸了能够成功适应的范围：它从复杂环境中挑选了一些元素，作为对事件的预测的相关因素，这种预测对于该结构的留存很重要，并且，它把这些元素当作事件的类的实例对待。尽管以这种方式，一个模型构建装置（尤其是那些可以通过学习而不断改进的建模装置），相对于任何更为机械的装置（可能只包含有关典型情景的少数几个固定模型），具有高得多的效率，但是这样一个微观宇宙，它所容纳的宏观宇宙中重要因素的表征的数量，仍然明显存在着局限性。
+</details>
+<br><br>
+
+5.91. It is, from this angle, no more than a fortunate accident that the different events in the macrocosm are not all fully interdependent to any significant degree, but that as a rule it is possible to base predictions of certain kinds of events on a mere selection from the totality of all events. If it were not possible for practical purposes to isolate quasi-self-contained substructures, containing no more parts which significantly affect the relevant result than can be reproduced, or matched point by point, by 'representative' elements within our organism, prediction and purposive adaptation would be impossible. But while it seems that the complexity of the relations which must be taken into account for most purposes are sufficiently limited to make it possible for some structures to 'contain' adequate reproductions of them, this can evidently not be universally true. We shall have to concern ourselves in the last chapter with the significance of the fact that any coherent structure of this kind which within itself contains a model guiding its actions, must be of a degree of complexity greater than that of any model that it can contain, and therefore than that of any object it can reproduce.
+<br>
+
+<details>
+<summary></summary>
+尽管宏观宇宙中的不同事件之间，并不存在任何重要程度上的完全相互依存，但通常可以基于从所有事件整体中挑选的很少事件，来预测某些种类的事件，正是从这个角度上看，这只是一个幸运的意外。如果不可能出于实用的目的，隔离出一个准自足的子结构，那么，预测和有目的行为是不可能的。该子结构包括的（宏观宇宙中）所有显著影响相关结果的部分，都不过是能够被我们的有机体内部的表征（representative）元素所再现（reproduced）或者说由这些表征元素进行点对点匹配（matched point by point）的那些部分，除此之外，别无其他。如果没有这样一种子结构，那么预测和目的性适应将是不可能的。尽管，为了大多数目的，必须考虑的关系的复杂性似乎要十分有限，以便使得某些结构有可能“包含”有足够数量的关系表征（reproductions），这显然并不总是对的。我们将在最后一章考虑这一事实的意义，即任何这种自身内部包含有指导其行动的模型的逻辑一致的结构，必定比它所包含的任何模型都具有更大的复杂度，因此，也比它能够再现的任何对象更加复杂。
 </details>
 <br><br>
