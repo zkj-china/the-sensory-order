@@ -651,3 +651,165 @@
 [10] 参阅C. T. Morgan，1943年，第112页。
 </details>
 <br><br>
+
+## 6. Mechanical and Purposive Behaviour<sup>[?]</sup>
+
+[?] 6 -> 5
+<br><br>
+
+<details>
+<summary></summary>
+机械的和目的性的行为
+</details>
+<br><br>
+
+5.63. The principles by which the transmission of the individual impulses in the central nervous system is determined are of a kind which might well be described as 'mechanical' in the most general meaning of the word; yet the result of the interplay of these transmissions in the integrated nervous system will clearly show characteristics which are not only very different from, but in some respects even the opposite of, those which we commonly associate with that term. It will therefore be useful explicitly to enumerate the points on which the multiple process of classification will act in a manner different from what we ordinarily regard as mechanical.
+<br>
+
+<details>
+<summary></summary>
+决定单个脉冲在中枢神经系统中的传输原理，可以描述为最一般意义上的“机械的”。然而，在整合的神经系统中这些传输的交互结果，将清楚地显示，它跟我们通常以为的“机械的”意义有着很不相同的甚至截然相反的特点。因此，明确地列举分类的多重过程的运作方式跟我们通常所说的“机械的”方式的不同点，将会是有用的。
+</details>
+<br><br>
+
+5.64. By a 'mechanism' or a 'mechanical process' we usually understand a complex of moving parts possessing a constant structure which uniquely determines its operations, so that it will always respond in the same manner to a given external influence, repeat under the same external conditions the same movements, and which is capable only of a limited number of operations. Such a mechanism cannot 'purposively' adapt its operations to produce different results in the same external conditions, and it is essentially 'passive', in the sense that which of the different operations of which it is capable it will perform will depend exclusively on the external circumstances.
+<br>
+
+<details>
+<summary></summary>
+通过“机制（mechanism）”或者“机械过程”，我们可以理解由活动部件组成的复合体，该复合体拥有一个独特地决定其运行的稳定结构。所以它们会总是以同样的方式对同样的外部影响作出反应，在同样的外部条件下重复同样的动作，而且仅能执行有限数量的动作。这样一个机制，不能在同样的外部条件下“有目的地”调整其操作，以产生不同的效果；在它能够执行的操作中，究竟执行哪个操作，完全取决于外部的环境，从这个意义上，它本质是“被动的”。
+</details>
+<br><br>
+
+5.65. In all these respects the operation of a system organized on the principles here described will show opposite characteristics. It will, as a result of its own operations, continuously change its structure and alter the range of operation of which it is capable. It will scarcely ever respond twice in exactly the same manner to the same external conditions. And it will as a result of 'experience' acquire the capacity of performing entirely new actions. Its actions will appear self-adaptive and purposive, and it will in general be 'active' in the sense that what at any given moment will determine the character of its operation will be the pre-existing state of its internal processes as much as the external influences acting on it.
+<br>
+
+<details>
+<summary></summary>
+在所有这些方面，按这里所描述的原理组成起来的一个系统的运作，将显示出相反的性质。由于该系统本身运行的结果，它将连续地改变其结构及其能够执行操作的范围。它在同样的情境下很少以完全相同的方式作出两次反应。而且由于其“经验”的结果，它将获得执行全新行动的能力。它的行动呈现出自我适应和有目的性，并且，一般来说，在任意时刻，其运行特点取决于系统外部的影响，也取决于系统内部过程的既有状态，从这个意义上，它是“主动”的。
+</details>
+<br><br>
+
+5.66. Since the structure of connexions in the nervous system is modified by every new action exercised upon it by the external world, and since the stimuli acting on it do not operate by themselves but always in conjunction with the processes called forth by the pre-existing excitatory state, it is obvious that the response to a given combination of stimuli on two different occasions is not likely to be exactly the same. Because it is the whole history of the organism which will determine its action, new factors will contribute to this determination on the later occasion which were not present on the first. We shall find not only that the same set of external stimuli will not always produce the same responses, but also that altogether new responses will occur, if we regard as one response not the movement of an individual muscle but the whole complex of co-ordinated movement of the organism.
+<br>
+
+<details>
+<summary></summary>
+由于神经系统联结所组成的结构，会受到外部世界作用于它的每一次新行动的修饰，也由于作用于此结构的刺激并不独自起作用，而总是与先前已经存在的兴奋状态所引起的一些过程联合起作用，很显然在两个不同的情境下，对一个给定的刺激组合的反应，不可能完全相同。因为正是有机体的全部历史决定了有机体的行动，新的因素将会在后来场合（该场合以前未出现过）下贡献于此决定过程。如果我们不是把某个单独的肌肉运动，而是把有机体的整个协调动作的合成当作一个反应的话，我们发现，不仅同样一套的外部刺激并不总是引起同样的反应，而且将会出现全新的反应。
+</details>
+<br><br>
+
+5.67. The appearance of such new forms of behaviour is the effect of the circumstance already noted (4.25, 4.49) that the individual motor impulses sent out by the higher centres will be signals not for particular movements but for classes or kinds of actions, and that the particular movement that will occur will be determined by the joint effect of many such general 'directives'. The signal for a particular succession of movements of various muscles may for instance be modified by other signals indicating that it is to take place fast and with the avoidance of noise or that other types of modification of the basic pattern are required. Any one particular movement will thus be determined by the higher centres signalling the different 'qualities' required from the action, and these different 'qualities' of behaviour will be closely interwoven (4.46) with the qualities ascribed to events in the external world.
+<br>
+
+<details>
+<summary></summary>
+这样一种新的行为方式是环境作用的效果，这已经谈到过（见4.25～4.49），即：较高级中枢传出的单个运动脉冲，并不是一些特定动作的信号，而是某些类别或种类动作的信号，而且特定动作的发生，将取决于许多这样的一般“指令”的联合效果。例如，表征各种肌肉运动所组成的某一特定系列的信号，可被其他信号所修正，这些其他信号可能是指示尽快完成并避免发出噪音，或者指示对基本模式进行其他类型的修饰的要求。因此，任何一个特定运动是由较高级中枢决定的，这些较高级中枢发出该动作所需要的不同的“质”的信号，并且，这些行动的不同的“质”，将会同外部世界中事件的“质”密切地交织起来，由此决定一个特定的动作（见4.46）。
+</details>
+<br><br>
+
+5.68. The adaptive and purposive behaviour of the organism is accounted for by the existence of the 'model' of the environment formed by the pattern of impulses in the nervous system. In so far as this model represents situations which might come about as the result of the existing external situation, this means that behaviour will be guided by representations of the consequences to be expected from different kinds of behaviour. If the model can preform or predict the effects of different courses of action, and pre-select among the effects of alternative courses those which in the existing state of the organism are 'desirable', there is no reason why it should not also be capable of directing the organism towards the particular course of action which has thus been 'mapped out' for it.<sup>[11]</sup>
+<br>
+
+[11] On this and the following see K. J. W. Craik, 1934, pp. 51 ff.
+<br>
+
+<details>
+<summary></summary>
+有机体适应性和目的性的行为，可以用脉冲模式在神经系统中构建起来的关于环境的“模型”来解释。只要这个模型代表了现有外部情境所产生的结果，这就意味着，那个行为将被来自不同种类行为的期望结果的表征所指导。如果模型可以实现或预测不同行动路线的效果，并且能在不同行动路线的效果之间，预选（pre-select）出那些在有机体现有状态下是“合意的（desirable）”，则没有理由认为，为什么该模型不能够也指导有机体达到已经为它制定的特定的行动路线上。<sup>[11]</sup>
+<br><br>
+[11] 关于此问题及详述，参K. J. W. Craik，1934年，第51页。
+</details>
+<br><br>
+
+5.69. In order that the 'desired result' should operate as a cause determining behaviour, it must be evoked by, or form part of the following of, the reproduction of the actual environment and of the governing state of drive or urge. It must be a representation of the innumerable combinations of possible outcomes of the existing situation which the convergent associations tend to evoke associations which are attached to the elements of the representation of that environment, and which give these representations their significance or meaning. The 'desired' result will be singled out from the many possible outcomes of the existing situation because it will form part of the following not only of the environment but also of the 'urge' or 'drive' for a certain class of results. That representation of the results which seem both possible in the existing external situation and 'desirable' in view of the state of the organism will thus be strengthened by the summation of two different streams of nervous impulses. This result will be represented with greater strength and distinctness and will thereby come to exercise the determining influence on further behaviour.
+<br>
+
+<details>
+<summary></summary>
+为了使一个“合意的结果（desirable result）”可以作为决定行为的原因，它必须由实际环境的表征和内驱力或冲动的调控状态的表征所激发，或者作为两者表征的跟随脉冲的一部分。它必须是现存情景的可能结果的无数组合的一个表征。该表征可被汇聚的（附着在那个环境的表征元素之后，并给予那些表征元素以意义的）联合所激发。一个“合意的”结果将被从现有情境下诸多可能结果中挑选出来，因为它不仅要形成环境的跟随脉冲的一部分，还是某类结果的“欲望”或者“驱动力”的跟随的一部分。因此，某些结果似乎从现存外部情形看是可能的，而从有机体的状态看又是“合意的”，这种结果的表征就会因此得到两股神经脉冲流的汇聚加强。此结果使得表征具有更大的强度和明确性，从而将对进一步行为产生决定性的影响。
+</details>
+<br><br>
+
+5.70. Such a representation of certain possible outcomes of the existing situation, which are strengthened because they appear desirable, constitute, however, only a first step towards purposive behaviour. In most situations there will exist many possible courses of action which, in the sense that they have in the past become associated with the achievement of that goal, will appear to be 'directed' towards a desirable goal; but only some of these courses of action will be appropriate in the particular situation. There will, in general, also exist more than one possible goal of the desired kind, and more than one way of achieving any one goal. The determination of purposive action involves, therefore, a further process of selection among the various different courses of action which might satisfy the initiating urge.
+<br>
+
+<details>
+<summary></summary>
+对于当下情境某种可能结果的这样一个表征，由于看上去是合意的而得到了加强，但这仅仅构成了目的性行为的第一步。多数情况下，将会存在许多可能的行动路线，这些路线在过去已经跟目标的实现关联在一起，从而在这个意义上，将会“导向”一个合意的目标：但是，其中只有部分行动路线在特定的情境是合适的。一般来说，存在不只一个可能的期望目标，并且对任何一个目标来说总有多个途径可以实现。所以，目的性的行为的决定，涉及一个从各种能够满足初始欲望的不同的行动路线中进一步选择的过程。
+</details>
+<br><br>
+
+5.71. The interpretation of the pattern of moving impulses as a model of the environment, which can try out possible developments in that environment, suggests answers to both these problems. We shall first consider the mechanism by which will be eliminated inappropriate moves which, though they would produce the desired result if those features of the environment which evoke that response were alone present, yet cannot in fact produce that result because other elements in the environment constitute an obstacle to the completion of this course of action.
+<br>
+
+<details>
+<summary></summary>
+把行进脉冲的模式解释为环境的模型，以尝试那个环境中可能的发展，这为这两个问题提供了答案。（译注：根据上下文，这两个问题是指环境中相互冲突的要素如何表征有秩序的环境图像，以及各种“合意”的行动方案中挑选“最小阻力”的路线。）我们将首先考虑不合适的行动的剔出机制，如果引起反应的环境特征单独存在的话，这些行动会产生欲要的结果，然而，由于环境中的其他元素对完成该行动过程构成了阻碍，这个行动实际无法产生欲要的结果。
+</details>
+<br><br>
+
+5.72. Such a situation would have its neural counterpart in the impulses representing different parts of the environment tending to set up contradictory or incompatible chains of associations which will mutually blot each other out. Because representations of possible developments in the environment will have significance or meaning only as parts of an ordered picture of that environment, the various chains of associations set up by the elements of the representation of a complex situation will produce meaningful results only if they fit into the general order of such representations. The general spatial and temporal order of that representation will, e.g., require that either one thing or another must be in a given place, or that a thing must be either at rest or in motion, etc., etc. In so far as the chains of associations, set up by different parts of the representation of the environment, lead in this sense to conflicting results, e.g., to the representation of two different things as being in the same place at the same moment, or of two incompatible attributes being attached to a particular thing, these tendencies will neutralize each other: no distinct representation will result which could become the starting point for further associations.<sup>[12]</sup>
+<br>
+
+[12] Cf., K. J. W. Craik, 1943, p. 57: 'as a result of such interactive or associative processes we might have, for example, A=B, B=C, A=C, where A, B, and C are neural patterns claiming to represent external things or processes. These patterns clearly cannot remain simultaneously excited; inconsistency means a clash in the interaction patterns'.
+<br>
+
+<details>
+<summary></summary>
+以上这种情形，在神经系统中对应的是，表征着环境不同部分的脉冲倾向于激发起相互矛盾的、不相容的联合链条，它们彼此消解。因为对于环境中可能发生的变化的表征，只有作为有秩序的环境图像的一部分，才具有意义，同时，一个复杂情境的表征的一些元素所激发起各种联合的链条，只有符合这样一些表征的秩序，才产生有意义的结果。比如，那个表征的普遍时空秩序要求这件或者那件事必须在给定的空间中，或者一件事要么静止要么运动，等等。只要这些环境表征的不同部分所激发的联结链条，导致冲突的结果，比如说，把两件不同的事情表征在同一个时刻同一个地方，或者把两个不相容的属性赋予某一个事物，这些趋势将互相抵消：不能产生可作为进一步联合（association）的起点的明显表征。<sup>[12]</sup>
+<br><br>
+[12] 参阅K. J. W. Craik，1943年，第5页：“由于这样交互的或者关联的过程，当A，B，C是表征外部事物或者过程的中枢神经模式的时候，我们可能认为A=B，B=C，A=C。这些模式很明显不能保持同时兴奋，这种不一致便意味着在交互的模式之间存在着冲突”。
+</details>
+<br><br>
+
+5.73. Of the many sequences of representations which different parts of the representation of the existing environment tend to evoke, only some will thus in fact lead to representations of meaningful results. The mechanism which in this manner eliminates abortive courses of action must also prevent, however, that at any moment more than one of the possible alternative courses of actions should be fully represented, although the model might successively try out different courses of action. How will it be determined which of the various courses promising to produce a desirable result will in fact be selected?
+<br>
+
+<details>
+<summary></summary>
+在当下环境表征的不同部分可能引起的众多表征序列中，只有一些会因此事实上导致有意义的结果的表征。然而，尽管该模型可能相继地尝试不同的行动路线，以此方式消除夭折的行动路线，这种机制也必须防止在任何时刻一个以上的行动路线被充分地表征。那么，在各种有望产生合意结果的行动路线中，模型如何决定实际选择哪一个？
+</details>
+<br><br>
+
+5.74. The first point to be noticed is that the desirability of one particular result will not be the only factor of an affective character which will be operative in such a situation. Most of the different courses of action between which the organism will have to choose, and most of the intermediate stages through which these different courses of action will lead it, will also possess affective qualities—they will themselves be either attractive or repellant in various degrees. In particular, the representation of the effort involved in the different courses of action will normally be charged with the representation of pain, or operate as something to be avoided, unless compensated for by the greater attraction of the result. The interaction of all these forces in the end will bring it about that from the possible courses the 'path of least resistance' will be chosen, while all the unduly painful courses will be avoided which might produce the same result, as well as courses leading to alternative results but requiring greater effort.
+<br>
+
+<details>
+<summary></summary>
+首先要注意的是，一个特定结果的合意性（desirability），将不是在这种情况下起作用的唯一的情感因素。备选的不同的行动路线中的大多数，以及这些不同行动路线经由的不同的中间阶段中的大部分，也有情感的“质”——它们在不同程度上要么是有吸引力的要么是受排斥的。尤其是，不同行动路线所要付出的努力的表征，往往表现为痛苦，或者是让人想避免的东西，除非被更有吸引力的结果所补偿，一般要与痛苦的表征或者让人讨厌物的表征相关联。最终，所有这些力量互相作用的结果是，在众多可能的路线中具有“最小阻力”的路线将会被选择，而所有那些可以产生同样结果却过度痛苦的路线将被避免，还有那些可以导向不同结果但是需要更大努力的，也被剔除了。
+</details>
+<br><br>
+
+5.75. That such guidance by a model which reproduces, and experimentally tries out, the possibilities offered by a given situation, can produce action which is purposive to any desired degree, is shown by the fact that machines could be produced on this principle (and that some, such as the predictor for antiaircraft guns, or the automatic pilots for aircraft, have actually been produced) which show all the characteristics of purposive behaviour.<sup>[13]</sup> Such machines, however are still comparatively primitive and restricted in the range of their operations compared with the central nervous system. They would be able to take account of only a minute fraction of the number of different facts of which the central nervous system takes account, and they would lack the capacity of learning from experience. But although for this reason such machines cannot yet be described as brains,<sup>[14]</sup> with regard to purposiveness they differ from a brain merely in degree and not in kind.<sup>[15]</sup>
+<br>
+
+[13] See also W. G. Walter, 1950.
+<br>
+
+[14] C. Sherrington, 1949.
+<br>
+
+[15] K. J. W. Craik, 1943, p.51. See also N. Wiener, 1948a and 1948b and W. S. McCulloch, 1948.
+<br>
+
+<details>
+<summary></summary>
+由可以重现并尝试一个给定情境所呈现的各种可能性的模型提供的这样一种指导，能产生任何程度的目的性的行为，这一点可以用这样的事实阐明，即，按照这个原理可以制造出具有目的性行为所有特征的机器（有些机器实际已经被制造出来了，比如高射炮的预报器，或者飞机的自动导航控制器）。然而，这样的机器，同中枢神经系统相比，还是相对较原始，并且，其操作行范围是有限的。<sup>[13]</sup> 与中枢神经系统所考虑的不同事实的数量相比，这些机器只能考虑其中极少一部分，而且缺乏从经验中学习的能力。尽管出于这些原因这些机器不能称为脑<sup>[14]</sup>，但是，从目的性上来看，它们同大脑的差别不是类别上的而只是程度上的不同而已。<sup>[15]</sup>
+<br><br>
+[13] 见W. G. Walter，1950年。
+<br><br>
+[14] C. Sherrington. 1949年。
+<br><br>
+[15] K. J. W. Craik，1943年，第51页。也见N. Wiener，1948a和1948b以及W. S. McCulloch，1948年。
+</details>
+<br><br>
+
+5.76. It is notoriously difficult to discuss purposive behaviour without employing terms which suggest the presence of conscious mental states. The phenomenon of purposive action, however does not presuppose the existence of an elaborate mental order like the one which we know from conscious experience, and still less the presence of consciousness itself. Some degree of purposiveness can be attained by structures infinitely more simple than those which constitute the mental order, and once we have reached the degree of complexity in the ordering of stimuli and responses characteristic of the latter, it does not present a new or separate problem.
+<br>
+
+<details>
+<summary></summary>
+讨论目的性行为而不采用表示有意识的心理状态的术语，这种困难是众所周知的。然而，目的性行为现象并没有预设存在一个精细的心理秩序——如同我们从意识到的经验中所知的那样，更不用说预设意识本身的存在了。某种程度的目的性，可以由某种远比建构心理秩序的结构（大脑）简单的结构来实现，但是，一旦我们在对刺激与反应组织化中达到一定的复杂程度时，它就会显示出大脑的特点，但这并没有提出一个新的或不同的问题。
+</details>
+<br><br>

@@ -42,5 +42,5 @@ It is not possible to comment in detail on the skill and knowledge with which Dr
 A great historian once expressed the view that 'no man, and no product of all a man's labour either, is like a perfectly thought-out book, and merely to point out lacunae in some pages and deficiences<sup>[?]</sup> in others must seem much more an envious job of rival contemporaries than a historian's true duty …'. When viewing the complex structure of a psychological theory, envious 'rival contemporaries' undoubtedly will always try, no matter how difficult the job may be, to establish that certain *petits faits signicatifs* or even merely 'little facts' have not been built into the edifice. About twenty years ago, Lashley, in commenting on an experimental investigation concerned with analysing the interdependence of relations and relata and establishing forms of invariance in behaviour, spoke of 'the tracing of relations through the intricate web of dependent processes which is "mind"'. Dr Hayek has done more than his share in tracing relations through the intricate web of 'mind'. His is one of the most interesting and significant books on theoretical psychology that has appeared in this country during the last decades.
 <br>
 
-[?] deficiences -> deficiences
+[?] deficiences -> deficiencies
 <br><br>
