@@ -86,3 +86,88 @@
 第三，可能很容易地同意，所有的有意识事件最高程度地拥有所有心理过程的特征属性：有意识反应在一种特别高程度上具有可修饰性和目的性，不同的有意识事件之同非常紧密相互联系在一起，同时完全相互区分，而且，和其他心理现象之间的区分相比，意识事件之间的这种区分，更多的是“一般性的”，而非“特定的”，这里的“一般的”、“特定的”是在我们已经使用这些术语的意义上说的（见5.36和5.49），它们比无意识心理过程更可能产生完全新颖的复杂行为。
 </details>
 <br><br>
+
+## 2. Criteria of Consciousness
+
+<details>
+<summary></summary>
+意识的标准
+</details>
+<br><br>
+
+6.8. What, then, are those special attributes of conscious behaviour by which we distinguish it from behaviour which also appears to be co-ordinated and purposive but of which the acting person is not 'aware'? Such unconscious behaviour may occur either because the person's attention is at the particular moment otherwise engaged, or because he is altogether unconscious as is the case in some somnambulic states and hypnotic trances. There appear to exist three *prima facie* differences between such unconscious and conscious behaviour which we may provisionally describe by saying that in conscious behaviour a person will, (*a*) be able to 'give an account' of what he is or has been doing, (*b*) be able 'to take account' in his actions of other simultaneous experiences of which he is also conscious, and, (*c*) be guided to a large extent not only by his current perceptions but also by images and reproduction of circumstances which might be evoked by the existing situation.
+<br>
+
+<details>
+<summary></summary>
+那么，什么是意识行为的特殊属性？我们利用这些特属性，可以把意识行为，同那些也看上去是协调的和有目的的、但行动者又没有“意识到的”行为，区分开来。这样的无意识行为（译注：即前一句中的看似有意识的目的行为）的发生，要么是因为此人的注意力在该特定时刻被其他事件占据着，要么是因为他完全处于一个无意识状态，就像在梦游状态和催眠性迷睡状态。在有意识行为和无意识行为之间，看起来存在三种显而易见的差异。对于这三种差异，我们可能的暂时性描述方法是说，在有意识行为中一个人将：①能够对他正在做或已经做的事情给出“解释”；②能够将他当下所意识到的、其他同时发生的经验“考虑”到他的行动中来；③在很大程度上，他不仅受当前感知的指导，而且受到可能是由当下情形所引发的、环境的图像（images）与再现的指导。
+</details>
+<br><br>
+
+6.9. When we say that a person is able to 'give an account' of his mental processes we mean by this that he is able to communicate them to other people by means of 'symbols', that is by actions which, when perceived by other people, will occupy in their mental order a position analogous to that which they occupy in his own; and which, in consequence, will have for those other persons a meaning similar to that which it possesses for him.
+<br>
+
+<details>
+<summary></summary>
+当我们说一个人能够对他的心理过程提供“解释”，我们是说他由此能够通过“符号（symbols）”的方式和其他人进行交流，也就是通过一些行动来交流。这些行动，当被其他人理解时，将在他人的心理秩序中占据了一个位置，类似于这些行动在此人的心理秩序里的位置，结果是，这些行动对这个人以及其他人就具有了一种相似的意义。
+</details>
+<br><br>
+
+6.10. The possibility of such communication between different persons is not only indicative of the presence of consciousness but the symbolisms employed for that purpose may also be an important factor which helps to raise the discrimination to that higher degree of clarity and precision which distinguishes conscious experience. The connexions between sensory impulses and the highly developed apparatus of expression which man possesses undoubtedly greatly extend the means of classification available to him, and they are probably of the greatest importance in making abstract thought possible. They are also especially important because, in learning the system of symbols developed by his race, the individual can utilize, in ordering his current experience, not only his own experience but in some measure also the experience of his race.
+<br>
+
+<details>
+<summary></summary>
+在不同人之间这种交流的可能性，不仅指示意识的存在，而且为交流所采用的符号体系可能也是一个帮助提高对有意识经验区分的清晰度和准确度的重要的因素。感觉脉冲与人类所具有的高度发达的表达器官之间的联结，无疑在很大程度上扩展了其可用的分类的手段，并且，这些联结在使得人类的抽象思维成为可能，可能是最重要。它们尤其重要，也是因为，在学习人类发展出来的符号系统中，个体不仅可以利用他自己的经验，而且多少也可以利用种族的经验，来对他当前经验进行分类。
+</details>
+<br><br>
+
+6.11. But although communication (or at least communication by language proper, as distinguished from communication by gestures, facial expression, etc,) will as a rule be the result of conscious processes and 'give an account' of such processes, this means no more than that communication, being normally itself conscious action, is connected with (or can be influenced by) all other conscious processes. As a criterion of consciousness the possibility of 'giving an account' of conscious processes is therefore no more than a special instance of the second of the three criteria mentioned before, namely, of the fact that in conscious action we can 'take account' of all other processes which are also conscious.
+<br>
+
+<details>
+<summary></summary>
+但是，尽管交流（或至少是通过适当的语言交流，有别于用手势、表情等其他交流方式）将通常是一些意识过程和对这样一些过程“给出解释”的结果，但这只是意味着，沟通自身一般作为有意识的行动，同所有其他意识过程联系在一起（或受其影响）。因此，作为意识的标准，对意识过程“给出解释”的可能性，不过是前面所说过的三个标准中的第二个的特例，即在意识行为中我们能够“考虑”所有其他的意识过程。
+</details>
+<br><br>
+
+6.12. The same applies to another supposed criterium of consciousness which is often mentioned but to which we have not yet referred, namely, to the fact that conscious experience can be remembered and will be recognized as already experienced before when they occur again. 'Memory' or 'recognition' means here no more than the reappearance in consciousness, in combination with circumstances with which it has become associated, of what has been consciously experienced before. This is not a helpful criterium, if for no other reason so because it seems to be the case that we can sometimes in this manner 'remember' sense experiences of which we were not aware at the time when they first occurred. Moreover, memory in the general sense of learning clearly occurs also on pre-conscious levels.<sup>[3]</sup> With regard to conscious events the possibility of remembering or recognizing them thus means no more than that events which have occurred within the sphere of consciousness may do so again, but it tells us nothing about how conscious phenomena differ from non-conscious ones. All that it suggests is that in some sense all conscious phenomena belong to a common sphere, so that any conscious experience may appear in the company of any other.
+<br>
+
+[3] See above (5.10-5.12) and J. G. Miller, 1940.
+<br>
+
+<details>
+<summary></summary>
+同样的道理，适用于另一个假定的意识的标准，该标准经常被提到但是我们还没有涉及，即意识到的经验能被记忆，并且在它们再次发生之前，并可以被识别为曾经的经验。“记忆”或“再认”（recognition）在这里只不过意味着，以前已经有意识地经历过的意识经验，连同该意识经验相关联的情境一起，在意识中重新出现。如果没有其他的理由支持的话，这不是一个有用的标准，因为似乎有这样的情形——我们有时能够以这种方式“记起”在初次发生时并没有意识到的感觉经验。而且，在学习的一般意义上，记忆明显也可存在于前意识层次。<sup>[3]</sup> 关于意识事件，记起或再次认出它们的可能性，因而只是意味着在那些在意识领域发生的事件，可以再次这样发生，但是并没有告诉我们有意识现象如何区别于无意识的现象。它说的只是，在某种意义上，所有意识现象都属于同一个领域，因而，任何有意识经验可以在其他有意识经验的伴随下出现。
+<br><br>
+[3] 参考上面的（5.10~5.12）和J. G. Miller，1940年。
+</details>
+<br><br>
+
+6.13. The possibility of 'giving an account of' and of 'remembering' conscious events therefore merely leads us to that specially close connexion between all events which are at the same time conscious which before we have described by saying that in conscious processes a person will be able to 'take account' of other events which are conscious at the same time.
+<br>
+
+<details>
+<summary></summary>
+因此，“给出解释”和“记忆”意识到的事件的可能性，仅仅把我们导向在所有同时意识到的事件之间存在特别紧密的联系。我们以前说过，在意识过程中，一个人将能够“考虑”在同一时刻意识到的一些其他事件，以此来形容事件之间的这种紧密联系。
+</details>
+<br><br>
+
+6.14. This close connexion between all conscious events, often described as the 'unity of the consciousness', can be regarded as a distinguishing attribute of conscious events, since the same does not seem to apply to unconscious mental events. While such unconscious mental processes which occur at the same time may also affect each other, this is not necessarily always the case. Even when they take place at the same time, they may proceed largely independently of each other (possibly in different subcentres) and without affecting each other's course. In other words, there is more than one 'unconsciousness' (or coherent system of unconscious mental events) while there exists (normally) in any individual only one consciousness.
+<br>
+
+<details>
+<summary></summary>
+在所有有意识事件之间的这种紧密联系，经常被描述为“意识的统一”，可以认为是意识事件的一个显著特征，因为这种特征似乎不适合于无意识心理事件。尽管同时发生的这样一些无意识过程也彼此影响，但是并不总是如此。即使它们同时发生，它们大都彼此独立（也许在不同的次级中枢）而并不影响彼此的进程。换言之，有不止一个“无意识”（或无意识事件的统一体），而在任何个体中，只有一个意识。
+</details>
+<br><br>
+
+6.15. Another familiar fact which is connected with this 'unity of the consciousness' may be mentioned here. This is the so-called 'narrowness of the consciousness', or the fact that, at anyone time, only a limited range of experience can be fully conscious. Though the focus of consciousness may rapidly shift from one object to another, this often seems to mean that processes which have been fully conscious may temporarily recede into a semiconscious or subconscious condition and persist there, ready to spring again into full consciousness at any moment.
+<br>
+
+<details>
+<summary></summary>
+这里要提到另一个同这种“意识的统一”有关的常见事实。这就是所谓的“意识的狭隘”，或者说在任一时间，仅有非常有限范围的经验可以被充分意识到。尽管意识的焦点可能从一个对象飞快地转移到另一个对象，这通常意味着已被充分意识到的过程，可能暂时地退居半意识或者下意识状态，并保持在那里，随时准备重新进入有意识状态。
+</details>
+<br><br>
