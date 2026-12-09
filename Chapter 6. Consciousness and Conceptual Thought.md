@@ -134,7 +134,7 @@
 6.12. The same applies to another supposed criterium of consciousness which is often mentioned but to which we have not yet referred, namely, to the fact that conscious experience can be remembered and will be recognized as already experienced before when they occur again. 'Memory' or 'recognition' means here no more than the reappearance in consciousness, in combination with circumstances with which it has become associated, of what has been consciously experienced before. This is not a helpful criterium, if for no other reason so because it seems to be the case that we can sometimes in this manner 'remember' sense experiences of which we were not aware at the time when they first occurred. Moreover, memory in the general sense of learning clearly occurs also on pre-conscious levels.<sup>[3]</sup> With regard to conscious events the possibility of remembering or recognizing them thus means no more than that events which have occurred within the sphere of consciousness may do so again, but it tells us nothing about how conscious phenomena differ from non-conscious ones. All that it suggests is that in some sense all conscious phenomena belong to a common sphere, so that any conscious experience may appear in the company of any other.
 <br>
 
-[3] See above (5.10-5.12) and J. G. Miller, 1940.
+[3] See above (5.10–5.12) and J. G. Miller, 1940.
 <br>
 
 <details>
@@ -245,14 +245,14 @@
 6.22. Before we can attempt a more definite characterization of the peculiar attributes of conscious experience, it will be necessary to consider another phenomenon which is so closely related to consciousness that it must be regarded as little more than a specially high degree of awareness. This is 'attention'.<sup>[4]</sup> Our awareness of events to which we 'give our attention' certainly differs from that of other events of which we are merely co-conscious very much in the same manner in which the latter differ from conscious experiences.
 <br>
 
-[4] Cf., E. G. Boring, 1933, pp. 231-2: 'Consciousness is attentive, attention is selective; consciousness is selective. Attention and consciousness are almost synonymous, and selection is the fundamental principle of both.
+[4] Cf., E. G. Boring, 1933, pp. 231–2: 'Consciousness is attentive, attention is selective; consciousness is selective. Attention and consciousness are almost synonymous, and selection is the fundamental principle of both.
 <br>
 
 <details>
 <summary></summary>
 我们在能够讨论意识经验的特定属性的更明确特色之前，有必要考虑另一个现象，这个现象是如此紧密地与意识相关，以至于必须被认为简直是一种特别高程度的觉察（awareness），这就是“注意力（attention）”。<sup>[4]</sup> 我们察觉到一些事件，也就是说，我们向这些事件“投射了注意力”，我们对这些事件的意识（程度）肯定不同于其他仅仅是同时意识（co-conscious）到的事件的意识（程度），两者不同的方式，非常类似于后者（同时意识到的事件）不同于意识经验的方式（译注：这里有三种意识的比较，觉察awareness、同时意识到co-consciousness、意识consciousness，此段的含义是，觉察与意识非常类似）。
 <br><br>
-[4] 参阅E. G. Boring，1933年，第231页-第232页：“意识是注意的，注意是选择的，意识是选择的。注意和意识几乎是同义的，选择是两者的基本原则。”
+[4] 参阅E. G. Boring，1933年，第231页–第232页：“意识是注意的，注意是选择的，意识是选择的。注意和意识几乎是同义的，选择是两者的基本原则。”
 </details>
 <br><br>
 
@@ -297,7 +297,7 @@
 </details>
 <br><br>
 
-6.27. This kind of anticipatory excitation of parts of the following of certain kinds of sensory impulses will mean that we shall not only be more ready to perceive the corresponding stimulus, but also that we shall perceive them from a certain angle or a certain 'point of view'; we shall discriminate them more fully with respect to certain types of responses towards which the whole organism is disposed at the moment. The conception of 'disposition' or 'set' which we have discussed before in connexion with 'purposiveness' (4.60-4.63), is indeed the most general manifestation of the process of which attention is a special instance.<sup>[6]</sup>
+6.27. This kind of anticipatory excitation of parts of the following of certain kinds of sensory impulses will mean that we shall not only be more ready to perceive the corresponding stimulus, but also that we shall perceive them from a certain angle or a certain 'point of view'; we shall discriminate them more fully with respect to certain types of responses towards which the whole organism is disposed at the moment. The conception of 'disposition' or 'set' which we have discussed before in connexion with 'purposiveness' (4.60–4.63), is indeed the most general manifestation of the process of which attention is a special instance.<sup>[6]</sup>
 <br>
 
 [6] Cf., J. G. Miller, 1942, p. 159: 'Closely related to attention, perhaps its outward manifestation, is the phenomenon of set'.
@@ -491,5 +491,84 @@
 <details>
 <summary></summary>
 因此，尽管没有什么正当的理由，在感官知觉（sense perception）提供的“具体”图像和高级心理过程从具体图像抽取出来的“抽象物”之间作出任何清晰的差别，或者在由“感官”从固定的元素建构起来的一个独特情境的完整图像，和由“智力”从这幅被认为是未经任何抽象的图像中挑选出来的抽象特征之间，作出清晰的区分（比照5.19），但仍然存在一个真实的感觉，使我们在任何时刻都能够区分意识的直接材料，和这些直接材料在意识层次上所服从的、进一步再整理和再分类的过程。
+</details>
+<br><br>
+
+## 7. Conceptual Thought
+
+<details>
+<summary></summary>
+概念化思维
+</details>
+<br><br>
+
+6.44. We have seen that the classification of the stimuli performed by our senses will be based on a system of acquired connexions which reproduce, in a partial and imperfect manner, relations existing between the corresponding physical stimuli. The 'model' of the physical world which is thus formed will give only a very distorted reproduction of the relationships existing in that world (5.20–5.24); and the classification of these events by our senses will often prove to be false that is, give rise to expectations which will not be borne out by events.
+<br>
+
+<details>
+<summary></summary>
+我们已经看到感官所进行的对于刺激的分类，是基于一个获得的联结系统，该系统部分地和不完美地再现或者复制了相应的物理刺激之间所存在的关系。这样所形成的物理世界的“模式”，只能给出一个对于外部世界关系的非常扭曲的再现（见5.20~5.24）；我们的感官对这些事件的分类经常被证明是错误的，即，产生某些并不能为事件所证明的预期。
+</details>
+<br><br>
+
+6.45. But, although the conscious mind can know of the external world only in terms of the classes which earlier experience has created, and although all its conscious experience must always refer to elements of such given classes rather than to individual objects, the experience of these data of consciousness will provide the foundation for a revision of the classification from which it starts. Further experience will show that parts of different situations which our senses represent as being alike will, according to the different accompanying circumstances, have to be treated as different. The mind will perform on the initial sensory experiences a process of reclassification, the object of which are no longer the original stimuli but the elements of the classes formed by the preconscious sensory mechanism.
+<br>
+
+<details>
+<summary></summary>
+然而，尽管有意识的大脑（mind）仅仅只能按照早前的经验创建出不同的类，来认识外部的世界，并且，尽管所有大脑的意识到的经验，必须总是指这些给定类的元素，而不是指单个的对象（objects），但是，这些意识材料的体验，将会提供修改分类的基础。进一步的经验将表明，我们感官表征为相似的、不同情境的一些部分，将根据所伴随的情形不同，被当作是不同的。大脑将在最初的感觉经验上进行再分类的过程，该分类过程的对象不再是原始的刺激，而是由前意识感觉机制（preconscious sensory mechanism）所形成的某些类的某些元素。
+</details>
+<br><br>
+
+6.46. The experience that objects which individually appear as alike to our sense will not always behave in the same manner in relation to other classes of apparently similar objects, and that objects which to our senses appear to be different may in all other respects prove to behave in the same manner, will thus lead to the formation of new classes which will be determined by explicitly (consciously) known relations between their respective elements. These new classes formed by a rearrangement of the objects of the sensory world are what are usually described as abstract concepts.
+<br>
+
+<details>
+<summary></summary>
+有一些对象，对我们的感官而言，单个地感觉好像是相似的，但这些对象与明显相似的对象所形成的其他一些类之间，并不总是以相同的方式而行动。而还有一些对象，我们感觉好像是不同的，可是在其他所有方面，被证明是以相同的方式来行动。两方面的经验，将会导致一些新类型的形成，新类型将由明确（有意识）地知晓的它们（译注：这些新类型）各个元素之间的关系所决定。这些由感觉世界的对象的重新安排所形成的新类型，通常被描述为抽象概念。
+</details>
+<br><br>
+
+6.47. The formation of abstract concepts thus constitutes a repetition on a higher level of the same kind of process of classification by which the differences between the sensory qualities are determined.<sup>[12]</sup> This continuous process of reclassification is forced on us because we find that the classification of objects and events which our senses effect is only a rough and imperfect approximation to a reproduction of the differences between the physical objects which would enable us correctly to predict their behaviour<sup>[13]</sup>—an approximation determined by the accidents of evolution, the physiological capacities and the pragmatic needs of the individual and the species.
+<br>
+
+[12] Cf., H. Margenau, 1950, pp. 54–56, and H. Werner, 1948, p. 222, 224.
+<br>
+
+[13] Cf., F. A. Hayek, 1942, p. 271 *et seg*.
+<br>
+
+<details>
+<summary></summary>
+因此，抽象概念的形成，实际上是决定感觉质之间的差异的分类过程在较高层次上的重复。<sup>[12]</sup> 我们要被迫进行这种连续的分类过程，因为我们发现，我们的感官对对象和事件进行的分类，只是对物理对象之间差异的粗糙的和不完善的近似再现，而不是那种能让我们正确预测其行为的精确再现。再现是近似的，是由于进化过程中的偶然性、生理能力的限制以及个体和物种的实际需求。
+<br><br>
+[12] 参阅，H. Margenau，1950年，第54–56页，以及H. Werner，1948年，第222页，第224页。
+</details>
+<br><br>
+
+6.48. Perhaps we may go still further and regard conceptual thought and the processes of inference as a further repetition of the process of classification on a still higher level. It is probably no accident that the formation of classes and the relation between classes were first studied in the attempt to analyse the principles of conceptual reasoning. It should be clear now that the same kind of relationship which in logic has been developed as the theory of classes and relations, is immediately applicable to that physiological process of multiple grouping or classification which we have been examining. And it should not be difficult to conceive of the conscious mental process which logic analyses as a repetition on a higher level of similar processes which, on a preconscious level, have produced the material on which the conscious processes operate.
+<br>
+
+<details>
+<summary></summary>
+也许我们可以更进一步，把概念思维和推断过程也当作分类过程在更高层次上的重复。对类的形成和类间关系的最初研究，是为了分析概念推理的原理，这可能并不是巧合。现在应该清楚，在逻辑上已经作为类和关系的原理而发展出来的同样关系，可以直接应用到我们已经并还在研究的、多重分组或分类的生理过程中。不难构想有意识的心理过程：在前意识水平上产生了有意识过程加工的材料，逻辑分析是这一类似过程在更高层次上的重复。
+</details>
+<br><br>
+
+6.49. We cannot attempt here further to distinguish the different levels on which this kind of process of constantly repeated classifications proceeds, and we must be content with the suggestion that all the 'higher' mental processes may be interpreted as being determined by the operation of the same general principle which we have employed to explain the formation of the system of basic sensory qualities. We have throughout to deal with an ever-repeated process of classification of the kind described earlier.
+<br>
+
+<details>
+<summary></summary>
+在这里，我们不试图进一步区分这种一再重复的分类过程所在的不同层次，我们必须满足于这样的结论，即，所有“更高级”的心理过程，可以解释为某种相同一般原理的运用所决定，而这个一般原理也可以用来解释基本感觉质的系统的形成。我们通篇都是在处理前面描述过的不断重复的分类过程的问题。
+</details>
+<br><br>
+
+6.50. With this suggestion of the essential unity of the character of the physiological mechanism underlying all kinds of mental processes we have concluded the exposition of the theory which is the main object of this study. There remain yet, however, two complementary tasks to which the two concluding chapters will be devoted. We shall first consider what kind of empirical confirmation or refutation we may hope to find for our theory. The final chapter will examine certain philosophical consequences which would follow from this theory and which are closely connected with certain topics merely touched upon in this and the preceding chapters.
+<br>
+
+<details>
+<summary></summary>
+所有种类心理过程的基础，都是本质上统一的生理机制性质。带着这个结论我们可以结束作为此项研究的主要目的的理论阐释。然而，还遗留下来两个补充性的任务，是下面总结性的两章所要做的。我们首先要考虑，对于我们的理论，我们希望发现什么样的经验上可确证或者反驳的含义。最后一章考察这个理论所导致的某些哲学推论，这些推论跟本章及前面各章的某些话题密切相关，但都只是略有触及。
 </details>
 <br><br>
