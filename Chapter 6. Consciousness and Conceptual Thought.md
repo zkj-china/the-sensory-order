@@ -171,3 +171,65 @@
 这里要提到另一个同这种“意识的统一”有关的常见事实。这就是所谓的“意识的狭隘”，或者说在任一时间，仅有非常有限范围的经验可以被充分意识到。尽管意识的焦点可能从一个对象飞快地转移到另一个对象，这通常意味着已被充分意识到的过程，可能暂时地退居半意识或者下意识状态，并保持在那里，随时准备重新进入有意识状态。
 </details>
 <br><br>
+
+## 3. The Common Space-Time Framework
+
+<details>
+<summary></summary>
+共同的时空框架
+</details>
+<br><br>
+
+6.16. The 'unity of consciousness' means, above all, that conscious events occupy a definite position in the same spatial and temporal order, that they are 'dated' and 'placed' in relation to other conscious events, and that all sensory and affective events which 'enter consciousness', together with the reproductions or images of such experiences, belong to the same order or universe. This means that within the range of conscious events the 'generality' (as distinguished from the 'specificity', see 5.34 and 5.49) of their classification or evaluation has reached the highest degree: they are discriminated not only with respect to particular responses but with respect to all responses guided by conscious processes. This comprehensiveness of the system of relationships which connect and order all conscious events with respect to each other is probably the most characteristic attribute of these events.
+<br>
+
+<details>
+<summary></summary>
+首先，这种“意识的统一”意味着，意识事件在相同的时间和空间秩序中占据了一个明确的位置，相对其他有意识事件，它们加上了“时间”和“地点”的标记，并且，所有“进入意识”的感觉和情感事件，连同这种经验的再现和影像一起，属于相同的秩序或体系。这意味着，在意识事件的范围内，它们的分类或评估的“一般性”（有别于“特异性”，见5.34和5.49）已经达到最高程度：这些意识事件不仅就一些特定反应上的差异进行区分，而且还要对意识过程所指导的所有反应进行区分。这个联结和组排所有有意识事件的关系系统的综合性（comprehensiveness），可能是这些事件最典型的属性。
+</details>
+<br><br>
+
+6.17. This highest degree of comprehensiveness of the order of the system of relations prevailing on the conscious level does not necessarily mean that all the stimuli recorded by impulses proceeding at a lower level must also be capable of obtaining a distinct position at that higher level (4.53) or even that the number of different impulses which may be connected at that highest level must necessarily be larger than that of those which can possess connexions at some lower level. The comprehensiveness of which we speak is rather that of the top level of a hierarchic order at which all the elements belonging to that level are interconnected, while many elements belonging to lower levels may be connected with many other elements of the same level only *via* that higher level. It may be because all *classes* of impulses at this highest level form a common order, rather than because symbolic representations of all individual stimuli can reach this highest level, that it possesses this specially comprehensive character which distinguishes the system of relations on this level.
+<br>
+
+<details>
+<summary></summary>
+在意识层次上普遍存在的关系系统的秩序所具有的最高程度的综合性，并不必然意味着，所有运行于低层次上的脉冲所记录的刺激，也能够在较高层次上获得明确的位置（见4.53），或者甚至也不意味着，在最高层次上可以联结的不同脉冲的数量一定大于较低层次上联结的脉冲的数量。我们所说的综合性，更确切地说是等级秩序的最高层次的综合性，所有属于最高层次的元素都是相互联结的，而属于较低层次的许多元素，只有通过较高层次，才可以跟同一低层次上的许多其他元素相连。这可能是因为最高层次上脉冲的所有类组成了一个共同的秩序（而不是因为所有单个刺激的符号表征都能够到达最高层次），才使得它（译注：最高的层次）拥有这个特殊的综合性，而使得这个层次上的关系系统（同其他层次的）区分开来。
+</details>
+<br><br>
+
+6.18. The existence of a common spatio-temporal framework, in which all the events which occur at that level are given a definite place, means that all reproductions or images of past or possible events will there be related to the experiences which are 'here' and 'now', and that this universal relatedness of all events to this common point of reference constitutes them into a continuum, the 'I'. The ever-presence of this common framework so long as consciousness is awake presupposes the continuous existence of certain representations of a most abstract kind: of a skeleton outline of the (spatial and temporal) surroundings within which we place the picture of the particular objects of which we are consciously aware or which we consciously imagine.
+<br>
+
+<details>
+<summary></summary>
+在共同的时空框架内，那个层次上发生的所有事件都被给予一个确定的位置。这个框架的存在意味着，过去的或者可能的事件的所有表征或者图像，在那里都被联系到“这里”和“此时”的经验，并且，所有事件相对于这个共同参考点形成的这种普遍联系，将这些事件构建成一个连续统一体——“我”。只要意识是清醒的，这个共同框架就永远存在，预设了某一个最抽象东西的某些表征的持续存在：也就是一种（空间与时间）环境的骨架轮廓的存在，在其中，我们放置了有意识地觉察到（consciously aware）或有意识地想象到（consciously imagine）的特定物体的图片。
+</details>
+<br><br>
+
+6.19. The continuous presence, while consciousness lasts, of these mental contents of a most abstract character, representing the spatial and temporal structure of the environment, is not always recognized. This is probably due to the preconception that concrete perceptions always precede the more abstract mental contents. There can be little doubt, however, that the distinct conscious picture of particular phenomena is always embedded in, or surrounded by, a semiconscious and more shadowy outline of the rest of the surroundings, which is co-present with, although much less distinct and detailed than, the conscious picture itself.
+<br>
+
+<details>
+<summary></summary>
+当意识持续时，一个具有最抽象特点的、表征着环境的时空结构的心理内容的连续存在，并不总能被认识到。这可能是因为一种偏见：具体的知觉总是在更抽象心理内容之前。然而，几乎没有疑问的是，特定现象的清晰而有意识的图像，总是嵌入在或者被包围于一个半意识的或者更模糊的周遭环境的轮廓之中，这个环境和有意识图像同时存在，但远不如意识图像那样清晰突出和详细。
+</details>
+<br><br>
+
+6.20. Of this co-presence of subconscious representations of the environment with the conscious representations of those parts of which we are clearly aware, we can easily convince ourselves if we remember the common experience of suddenly feeling to 'have the ground withdrawn under our feet' if something presupposed by the conscious picture proves to be missing. If, e.g., after our conscious sensations were interpreted on the assumption that we were in an enclosed room, we discover that the walls behind us are missing, or when, walking on what seemed to be level ground, we suddenly come to a precipice, this alters our view even of those things of which we were fully aware before. In all such instances the subconsciously presupposed background of our experience is discovered to be missing, and the firm 'placing' of the consciously experienced events in a subconsciously presupposed framework is upset. The result is usually a characteristic feeling of dizziness and of disturbed orientation.
+<br>
+
+<details>
+<summary></summary>
+关于环境的下意识表征和我们清晰觉察到的那些部分的意识表征的这种共存，如果我们记得一种普遍的经验即“踏空”的感觉——某些意识图像预设为存在的东西事实上不存在，那么，我们就能够很容易接受。如果，例如说，在我们的有意识感觉的解释是基于这样的假定——我们在一个封闭的房间里——之后，现在我们发现我们后面的墙不见了，或者，当我们走在看起来是平坦的地上，我们突然下坠，这甚至改变了我们对先前完全意识到的那些事情的看法。在所有这些例子中，我们经验的下意识地预设的背景，被发现不见了，有意识地体验到的事件在潜意识地假定的框架中的确切“定位（placing）”被打乱了。结果通常是头晕眼花和方向错乱的典型感觉。
+</details>
+<br><br>
+
+6.21. Conscious experience thus rests on a much more extensive basis of less fully conscious or subconscious images of the rest of the surroundings, which nevertheless (like the following of a sensory impulse which determines its quality) give to the conscious representations their place and value. Conscious experiences have in this respect justly been compared to mountain tops rising above the clouds which, while alone visible, yet presuppose an invisible substructure determining their position relative to each other.
+<br>
+
+<details>
+<summary></summary>
+因此，意识经验是依靠一种广泛得多的基础，这个基础就是较不充分意识到的或潜意识的、环境其他部分的图像，但是，正是这个环境其他部分的图像，给予了有意识表征以地位和确切涵义（value）（就像一种感觉脉冲的跟随脉冲决定这个脉冲的质一样）。在这个方面，意识经验完全可以同云层之上的一些山峰相类比，尽管山峰是可以见到的，但是云层预设了一个不可见的子结构的存在，这个子结构决定了山峰之间相对位置。
+</details>
+<br><br>
