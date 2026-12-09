@@ -319,3 +319,52 @@
 在此情形下，值得注意的是，某些类似于注意力的东西也可以在半意识或者下意识层次上被观察到。一个可能对找到某个物体或者注意一个特定事件有兴趣的人，并且，尽管他没有思考它，他也会在它呈现给他的感官时，立即观察到，这仅仅是因为他的心智已经对它作了准备。同样的理由可能也适用于催眠状态下的某些提示（suggestions），当时机出现时，这些提示会被执行。这些对某些行动的准备状态，就像特定的注意，或者对应于特定欲望（urge）或者内驱力的预备或者倾向，可能必须被设想为，由它们所指向的某些对象所引起的一些脉冲类的跟随脉冲的兴奋准备状态所决定。
 </details>
 <br><br>
+
+## 5. The Functions of Consciousness
+
+<details>
+<summary></summary>
+意识的功能
+</details>
+<br><br>
+
+6.29. The phenomenon of attention is of special significance for the understanding of consciousness because in the case of attention as well as in that of consciousness, it is not merely the character of the particular stimulus, or the place of the impulse in the network of connexions, which will determine whether it will or will not become conscious or receive our attention but it will be the preexisting excitatory state of the higher centres which will decide whether the evaluation of the new impulses will be of the kind characteristic of attention or consciousness. It will depend on the predisposition (or set) how fully the newly arriving impulses will be evaluated or whether they will be consciously perceived, and what the responses to them will be.
+<br>
+
+<details>
+<summary></summary>
+注意力现象对于理解意识特别重要，因为在“注意”这种情形下，就像在“意识”的情形下一样，并不仅仅是一个特定刺激的性质，或者一个脉冲在联结网络中的位置，来决定它（译注：一个特定刺激的性质）是否将成为有意识的或受到注意，而是在较高级中枢的先前存在的兴奋状态，来决定这些新脉冲的评估是否属于注意或者意识的那种特征。它将依赖于预定的倾向（predisposition）（或预感），来决定新到达的脉冲会多么充分地得到评估，或者这些新脉冲是否得到有意识的感知，以及对这些新脉冲的反应是什么。
+</details>
+<br><br>
+
+6.30. It is probable that the processes in the highest centres which become conscious require the continuous support from nervous impulses originating at some source within the nervous system itself, such as the 'wakefulness centre' for whose existence a considerable amount of physiological evidence has been found.<sup>[7]</sup> If this is so, it would seem probable also that it is these reinforcing impulses which, guided by the expectations evoked by pre-existing conditions, prepare the ground and decide on which of the new impulses the searchlight beam of full consciousness and attention will be focused. The stream of impulses which is thus strengthened becomes capable of dominating the processes in the highest centre, and of overruling and shutting out from full consciousness all the sensory signals which do not belong to the object on which attention is fixed, and which are not themselves strong enough (or perhaps not sufficiently in conflict with the underlying outline picture of the environment) to attract attention.
+<br>
+
+[7] Cf., C .T. Morgan, 1942, p. 283 *et seq*.
+<br>
+
+<details>
+<summary></summary>
+很可能的是，最高中枢中变得有意识的过程，需要源自神经系统自身内部某处的神经脉冲的连续支持，比如已经有很多生理学证据<sup>[7]</sup> 表明存在一种“唤醒中心（wakefulness centre）”。如果这是事实，那么，似乎也有可能，正是这些强化脉冲，在先前（pre-existing）环境所引发的预期的指导之下，准备了一种背景，决定充分的意识和注意的“搜寻光束”，聚焦到哪些新脉冲上。因此得到加强的脉冲流，能够支配最高中枢过程，并能够从完全意识中取消和关闭所有那些不属于所关注对象的感觉信号，以及那些自身不够强烈（或可能是跟潜在的环境的概要“图像”的对比不够充分）以吸引注意的感觉信号。
+<br><br>
+[7] 参阅C. T. Morgan，1942年，第283页。
+</details>
+<br><br>
+
+6.31. There would thus appear to exist within the central nervous system a highest and most comprehensive centre at which at any one time only a limited group of coherent processes can be fully evaluated; where all these processes are related to the same spatial and temporal framework; where the 'abstract' or generic relations form a closely knit order in which individual objects are placed; and where, in addition, a close connexion with the instruments of communication has not only contributed a further and very powerful means of classification, but has also made it possible for the individual to participate in a social or conventional representation of the world which he shares with his fellows.
+<br>
+
+<details>
+<summary></summary>
+因此，在中枢神经系统中看似存在一个最高的和最综合的中心，在这个中心里，任一时刻只有一组有限的有序过程能够得到充分的评估，所有这些过程都与某个共同的时空框架发生联系，并且，“抽象的”或者类别的关系构成了一个密切编织起来的秩序，各个对象被安置在这个秩序中，另外，同沟通手段的紧密联结，不仅提供了进一步和更加强有力的分类手段，而且使得个体参与到他和他的同伴所共享世界的社会性或传统的表达中，成为可能。
+</details>
+<br><br>
+
+6.32. Of these various characteristics of consciousness the predominance of 'abstract' features requires further discussion. This will be combined in the next two sections with some further examination of the nature of abstract thought.
+<br>
+
+<details>
+<summary></summary>
+在意识的这些不同特征中，“抽象”特征的优势地位值得进一步讨论。这将在接下来的两节，与对抽象思维本质的进一步考察结合起来。
+</details>
+<br><br>
