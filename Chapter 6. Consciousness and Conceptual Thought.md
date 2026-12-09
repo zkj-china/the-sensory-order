@@ -1,0 +1,88 @@
+# Chapter 6. Consciousness and Conceptual Thought
+
+<details>
+<summary></summary>
+意识与概念思维
+</details>
+<br>
+
+## 1. Conscious and Unconscious Mental Processes
+
+<details>
+<summary></summary>
+有意识与无意识的心理过程
+</details>
+<br><br>
+
+6.1. We have used the term 'mental' to describe all processes which involve a classification of events in terms of a qualitative order, similar to that which we know from our subjective sensory experience, and differing from the physical order of these events. The sphere of 'mental phenomena' in this sense is far more extensive than that of conscious phenomena and includes many events which are undoubtedly not conscious. This definition of the mental raises the problem of the determination of this mental order in a form in which it would also arise from a consistently pursued behaviourist approach. We know that an order which is at least similar to that which we know from our conscious experience manifests itself not only in the behaviour of lower animals with regard to whom we have no ground for assuming that the events so ordered are accompanied by anything which could be described as conscious experience, but also in many responses of our own body where we know that the initiating stimuli do not give rise to any conscious experience.
+<br>
+
+<details>
+<summary></summary>
+我们已经用“心理”这个术语，描述了所涉及的、按照质的秩序对事件进行分类的所有过程，就像我们从主观感觉经验中能体会到的那样，但不同于这些事件的物理秩序。从这种意义上，“心理现象”的范围要比意识现象广泛得多，它还包括许多无疑不是有意识的事件。这种关于心理现象的定义，以一种彻底应用行为主义方法论时相同的形式，提出了心理秩序的决定问题。我们知道，一个至少类似于我们从有意识经验中所得知的秩序，不仅显现于低等动物的行为中（对于动物我们没有理由假设这样组织的事件总伴随着任何我们可以描述为有意识经验的东西），而且也表现在（大家知道的当初始刺激没有引起任何有意识经验时）我们自身的身体许多反应中。（译注：conscious，意识的或有意识的，后面译文中，有意识事件或者意识事件、有意识经验与意识经验，有意识的经验与意识到了的经验，实际是相同的。有时只是为了强调有意识的意思，而加上了“有”字）
+</details>
+<br><br>
+
+6.2. Up to this point we have only incidentally referred to the conscious character which distinguishes some of those mental events, and have concentrated on the general character of the qualitative order of all mental events, whether they are conscious or not. What has already been said on this point should justify such a use of the term 'mental' as including both unconscious and conscious events, even though in the past such a use of the term has been often explicitly condemned by psychologists (1.73). We must now, however, attempt at least some indication of the additional characteristics or attributes which distinguish conscious from unconscious mental events.
+<br>
+
+<details>
+<summary></summary>
+至此，我们只是偶然提到能将那些心理事件中的一部分区分开来的意识的特点，并集中关注所有心理事件的质的秩序上的一般特性，不管它们是有意识事件还是无意识事件。关于这一点，我们已经叙述过的内容已经证明，把这个“心理”术语既用作包括无意识事件又包括有意识事件，这样的用法，是正当的，尽管在过去这样的用法经常明确地受到心理学家的批评（见1.73）。然而，现在我们必须尝试讨论，至少某些区分有意识和无意识心理事件的额外的一些特点或属性的标志。
+</details>
+<br><br>
+
+6.3. While all qualitative discriminations thus imply the presence of a mental order in the sense in which we have used this term, it does not necessarily involve that the individual is 'conscious' or 'aware’ of these processes. Consciousness, in the sense in which this term is synonymous with awareness,<sup>[1]</sup> is an attribute which attaches only to some but not to all mental events. But although we all know what we mean when we say that we are 'conscious' or 'aware' of certain experiences, it is exceedingly difficult to state precisely of what the peculiar attribute of such conscious mental events consists.
+<br>
+
+[1] J. G. Miller, 1942, p. 43, treats 'awareness of discrimination' as a definition of consciousness (or rather, unawareness of discrimination as a definition of unconsciousness). It is the last of sixteen definitions of consciousness which he lists, and he describes it as 'the golden meaning of the word for those who admit the validity of introspective testimony,' and later (p. 294) as 'the fundamental meaning of conscious' to most behaviourists. But while this distinguishes this meaning from others, it hardly defines the concept, since 'aware' seems merely a synonym for 'conscious' in this sense.
+<br>
+
+<details>
+<summary></summary>
+尽管所有的质的区分，都因此暗含了一个心理秩序——在我们使用这个术语的意义上——的存在，但这不必然涉及个人对这些过程是“有意识的”（conscious）还是“觉察的”（aware）。意识（consciousness），按照这种术语和“觉知”（awareness）作为同义词的意义上<sup>[1]</sup>，仅是属于部分而不是所有心理事件的一种属性。但是，尽管当我们说我们“意识到”或“知道”某些经验时，我们都知道我们意味着什么，但要准确地阐述这种有意识的心理事件的特定属性的组成是什么，还是十分困难的。
+<br><br>
+[1] J. G. Miller，1942年，第43页，把“辨别的意识”（awareness of discrimination）作为意识的定义（或者，更确切地，没有意识到辨别unawareness of discrimination，作为无意识的定义），该定义是弥勒在所列的关于意识的十六个定义中的最后一个。他把该定义描述为“对那些接受内省证词的有效性的人，该词的绝佳意义”，后来（P294）把它描述为对许多行为主义者的“意识的基本含义”。但是，尽管这种意义上的区分，由于“觉察"（aware）在这种意义上似乎仅仅是“意识到”（conscious）的同义反复，从而很难对意识进行定义。
+</details>
+<br><br>
+
+6.4. It may be that it is impossible to give a satisfactory definition of what consciousness 'is', or rather that this is a phantom-problem of the same kind as the 'problem' of the 'absolute' character of the sensory qualities. We shall endeavour to avoid this difficulty by not asking what consciousness 'is' but by merely inquiring what consciousness does. In other words, we shall be concerned solely with the differences which exist between behaviour which we know to result from conscious mental processes and behaviour produced by unconscious mental processes. Before examining this question in any detail, three propositions may be stated which will probably command fairly general assent.
+<br>
+
+<details>
+<summary></summary>
+也许不可能对意识“是”什么给出一个令人满意的定义，或者更准确地说，它是一个虚幻的问题，就像感觉质的“绝对”特征的“问题”一样。为了努力避免这种困境，我们将不问意识“是”什么而仅仅调查意识做了什么。换句话说，我们将仅仅关心意识和无意识之间行为的差异性，即哪些行为是我们知道的意识心理过程产生的，哪些行为是由无意识心理过程产生的。在详细考察这个问题之前，以下三个命题可能需要得到相当全面的认同。
+</details>
+<br><br>
+
+6.5. It seems clear, in the first instance, that, although the distinction between conscious and non-conscious processes refers originally to different kinds of processes occurring in ourselves, we also employ it to describe the differences which we observe in the behaviour of other people. We know from our subjective experience that there are differences between those actions of our body which we 'deliberately' control and those which take place without our control, and we use this knowledge to distinguish similarly between correspondingly different actions of other people. Although we possess no certain criterion on which we can base this distinction, we are sufficiently familiar with the two kinds of actions to be able to attribute consciousness with fair assurance to persons whom we observe acting in certain ways.
+<br>
+
+<details>
+<summary></summary>
+第一，似乎很清楚，尽管有意识和无意识过程的差异性原本就是指发生在我们自身的不同种类的过程，我们也能够用它来描述我们观察到的其他人行为的差异性。从我们的主观经验中，我们能够知道我们身体的那些行为——我们能够“有意地”控制和我们无法控制的——之间存在着差异，我们利用这个知识来类似地鉴别其他人相应的不同行为。尽管我们还没有确定的标准来作为这些差异的基础，但我们十分熟悉这两种行为，当我们观察到以特定方式行动着的一些人，我们有相当把握判断他们处于有意识状态。
+</details>
+<br><br>
+
+6.6. There can, secondly, be little question, although in extreme instances the difference between conscious and unconscious mental events appears to be so complete as to make the difference appear to be one of kind, that there exist many forms intermediate between fully conscious and fully unconscious mental events which make this difference one of degree. Consciousness is evidently capable of many different degrees of intensity, and between the clearly conscious and the clearly unconscious states there exist many forms of semiconscious events with regard to which it is difficult to decide whether they ought to be described as conscious or not.<sup>[2]</sup>
+<br>
+
+[2] J. G. Miller, 1942, p. 166.
+<br>
+
+<details>
+<summary></summary>
+第二，几乎没有问题，尽管在一些极端情况，有意识和无意识心理事件的差异表现得十分清楚，以至于很容易区分它的类型，但是，在完全有意识和完全无意识心理事件之间存在着许多中间形式（的心理事件），使得这种差异，表现出不同的程度。显然，意识能够具有不同程度的强度，在清晰的有意识和清晰的无意识状态之间，存在着许多半意识事件的形式，很难决定它们应当是有意识形式还是无意识形式的。<sup>[2]</sup>
+<br><br>
+[2] J. G. Miller，1942年，第166页。
+</details>
+<br><br>
+
+6.7. Thirdly, it will probably be readily conceded that all conscious events possess in the highest degree the attributes characteristic of all mental processes: conscious responses are to an especially high degree modifiable and purposive, different conscious events are very closely related to each other and very fully discriminated from each other; furthermore, this discrimination is even less 'specific' and more 'general', in the sense in which we have used these terms (5.36, 5.49) than is true of other mental phenomena; and they are even more likely to produce completely new complexes of behaviour than is true of unconscious mental processes.
+<br>
+
+<details>
+<summary></summary>
+第三，可能很容易地同意，所有的有意识事件最高程度地拥有所有心理过程的特征属性：有意识反应在一种特别高程度上具有可修饰性和目的性，不同的有意识事件之同非常紧密相互联系在一起，同时完全相互区分，而且，和其他心理现象之间的区分相比，意识事件之间的这种区分，更多的是“一般性的”，而非“特定的”，这里的“一般的”、“特定的”是在我们已经使用这些术语的意义上说的（见5.36和5.49），它们比无意识心理过程更可能产生完全新颖的复杂行为。
+</details>
+<br><br>
