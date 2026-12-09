@@ -546,7 +546,7 @@
 </details>
 <br><br>
 
-5.53. The mental qualities which succeed each other in the course of associative processes do therefore not correspond to the units between which physiological connexions exist. The sequence of individual mental images (or reproductions) is rather the resultant of the interaction of a multiplicity of streams of impulses, and every new mental quality which is thus evoked will be the effect of not only of those physiological impulses preceding it which have themselves been fully **evaluated**, but also of those which have merely contributed to the evaluation of the former, and of others which have not received sufficient support to obtain a distinct following. Even the simplest succession of mental qualities which appear directly to evoke each other must probably be conceived as the resultant of a complex process of convergence of many impulses.
+5.53. The mental qualities which succeed each other in the course of associative processes do therefore not correspond to the units between which physiological connexions exist. The sequence of individual mental images (or reproductions) is rather the resultant of the interaction of a multiplicity of streams of impulses, and every new mental quality which is thus evoked will be the effect of not only of those physiological impulses preceding it which have themselves been fully evaluated, but also of those which have merely contributed to the evaluation of the former, and of others which have not received sufficient support to obtain a distinct following. Even the simplest succession of mental qualities which appear directly to evoke each other must probably be conceived as the resultant of a complex process of convergence of many impulses.
 <br>
 
 <details>
@@ -591,7 +591,7 @@
 </details>
 <br><br>
 
-5.58. The representation or model of the environment will thus constantly tend to run ahead of the actual situation. This representation of the possible results following from the existing position will, of course, be constantly checked and corrected by the newly arriving sensory signals which record the actual developments in the environment. The newly arriving impulses, on the other hand, in turn will always be **evaluated** against the background of the expectations set up by the previously existing pattern of impulses.
+5.58. The representation or model of the environment will thus constantly tend to run ahead of the actual situation. This representation of the possible results following from the existing position will, of course, be constantly checked and corrected by the newly arriving sensory signals which record the actual developments in the environment. The newly arriving impulses, on the other hand, in turn will always be evaluated against the background of the expectations set up by the previously existing pattern of impulses.
 <br>
 
 <details>
@@ -646,7 +646,7 @@
 </details>
 <br><br>
 
-## **5**. Mechanical and Purposive Behaviour
+## 5. Mechanical and Purposive Behaviour
 
 <details>
 <summary></summary>
@@ -805,7 +805,7 @@
 </details>
 <br><br>
 
-## **6**. The Model-Object Relationship
+## 6. The Model-Object Relationship
 
 <details>
 <summary></summary>
