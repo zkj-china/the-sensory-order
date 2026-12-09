@@ -233,3 +233,89 @@
 因此，意识经验是依靠一种广泛得多的基础，这个基础就是较不充分意识到的或潜意识的、环境其他部分的图像，但是，正是这个环境其他部分的图像，给予了有意识表征以地位和确切涵义（value）（就像一种感觉脉冲的跟随脉冲决定这个脉冲的质一样）。在这个方面，意识经验完全可以同云层之上的一些山峰相类比，尽管山峰是可以见到的，但是云层预设了一个不可见的子结构的存在，这个子结构决定了山峰之间相对位置。
 </details>
 <br><br>
+
+## 4. Attention
+
+<details>
+<summary></summary>
+注意力
+</details>
+<br><br>
+
+6.22. Before we can attempt a more definite characterization of the peculiar attributes of conscious experience, it will be necessary to consider another phenomenon which is so closely related to consciousness that it must be regarded as little more than a specially high degree of awareness. This is 'attention'.<sup>[4]</sup> Our awareness of events to which we 'give our attention' certainly differs from that of other events of which we are merely co-conscious very much in the same manner in which the latter differ from conscious experiences.
+<br>
+
+[4] Cf., E. G. Boring, 1933, pp. 231-2: 'Consciousness is attentive, attention is selective; consciousness is selective. Attention and consciousness are almost synonymous, and selection is the fundamental principle of both.
+<br>
+
+<details>
+<summary></summary>
+我们在能够讨论意识经验的特定属性的更明确特色之前，有必要考虑另一个现象，这个现象是如此紧密地与意识相关，以至于必须被认为简直是一种特别高程度的觉察（awareness），这就是“注意力（attention）”。<sup>[4]</sup> 我们察觉到一些事件，也就是说，我们向这些事件“投射了注意力”，我们对这些事件的意识（程度）肯定不同于其他仅仅是同时意识（co-conscious）到的事件的意识（程度），两者不同的方式，非常类似于后者（同时意识到的事件）不同于意识经验的方式（译注：这里有三种意识的比较，觉察awareness、同时意识到co-consciousness、意识consciousness，此段的含义是，觉察与意识非常类似）。
+<br><br>
+[4] 参阅E. G. Boring，1933年，第231页-第232页：“意识是注意的，注意是选择的，意识是选择的。注意和意识几乎是同义的，选择是两者的基本原则。”
+</details>
+<br><br>
+
+6.23. The experiences to which our attention is directed are more fully discriminated and perceived in greater detail than others of which we are also aware. They stand out altogether more clearly than those which occupy merely the fringe of consciousness. We notice more in them and are more fully prepared to respond adequately to their occurrence.
+<br>
+
+<details>
+<summary></summary>
+我们注意力指向的经验，相对于其他我们也觉察（aware）到的经验来说，能被更加充分地辨别和感知。这些经验比那些仅仅占据着意识边缘的经验而言，更加清晰地凸现出来。我们对这些经验关注越多，我们越能更充分地准备，以便对这些经验的出现作出恰当的反应。(更正：我们对这些经验关注更多，也更能更充分地准备，以便对这些经验的出现作出恰当的反应。)
+</details>
+<br><br>
+
+6.24. At the same time, it is characteristic of attention that it has these effects only with regard to events which are in some sense expected or anticipated, and that, however attentive we may endeavour to be, an altogether unexpected event will take us as much by surprise and escape as much our detailed notice as if we had not been attentive at all. Attention is thus always directed,<sup>[5]</sup> or confined to a particular class of events for which we are on the look-out and which, in consequence, we perceive with greater distinctness when one of them occurs.
+<br>
+
+[5] Cf., W. Stern, 1938, p. 474.
+<br>
+
+<details>
+<summary></summary>
+同时，注意力的特征是，注意力只对那些在某种程度上被期待的事件才有这些效果，并且，无论我们如何努力去关注，一件完全出乎意料的事带给我们如此多的惊讶，并如此多地避开了我们的仔细关注，就像我们之前完全没留心注意一样。因而，注意力总是被导向，<sup>[5]</sup> 或者是被局限在一个特定类型的事件，对这些事件我们留神着，因此，当它们当中某一个发生的时候，我们能更清晰地感知。
+<br><br>
+[5] 参阅W. Stern，1938年，第474页。
+</details>
+<br><br>
+
+6.25. These characteristic attributes of attention fit readily into our account of the process of perception. Events or objects whose probable occurrence is suggested by the perceptions or images of which we are aware will form part of the following of these experiences. The corresponding physiological following will therefore be in a state of excitatory preparedness, and this will facilitate the evaluation of any of the corresponding stimuli should they actually occur. The excitation produced by any such stimulus will as a result penetrate further, the network of relations determining its position will be more extensively activated, and the sensory impulse will therefore be more completely discriminated.
+<br>
+
+<details>
+<summary></summary>
+注意力的这些特征属性非常符合我们对于知觉（perception）过程的解释。我们觉察（aware）到的知觉（perception）或图像将预示可能出现的事件或对象，这些事件或对象将构成这些经验（译注：经验即觉察到的知觉或图像）的跟随脉冲的一部分。对应的生理上的跟随脉冲因此将会处在一个兴奋准备状态，这将有利于对相应的任何一个刺激的评估，如果这些刺激真的发生了的话。由任何一个这样的刺激引起的兴奋，因此将会进一步扩散，决定它（译注：这个刺激）的位置的关系网络将会被更加广泛地激活，感觉脉冲因此将得到更加完全的区分。
+</details>
+<br><br>
+
+6.26. The fact that the following of certain impulses or groups of impulses, or certain parts of this following, will be more completely activated because the new impulses will be supported by an anticipatory stream of impulses tending in the same direction, will bring it about that these impulses will be evaluated more fully than others which may also be present; and the corresponding sensations will be lifted above others in intensity and distinctness.
+<br>
+
+<details>
+<summary></summary>
+某些脉冲或脉冲组的跟随脉冲，或者跟随脉冲的某些部分，将会被更加完全地激活，因为某些新脉冲将获得一个趋于同一方向的、提前发生的脉冲流的支持。因此导致这些脉冲将会比同时存在的其他脉冲，得到更加充分的评估，而且，相应的感觉比其他感觉更加强烈和清晰。
+</details>
+<br><br>
+
+6.27. This kind of anticipatory excitation of parts of the following of certain kinds of sensory impulses will mean that we shall not only be more ready to perceive the corresponding stimulus, but also that we shall perceive them from a certain angle or a certain 'point of view'; we shall discriminate them more fully with respect to certain types of responses towards which the whole organism is disposed at the moment. The conception of 'disposition' or 'set' which we have discussed before in connexion with 'purposiveness' (4.60-4.63), is indeed the most general manifestation of the process of which attention is a special instance.<sup>[6]</sup>
+<br>
+
+[6] Cf., J. G. Miller, 1942, p. 159: 'Closely related to attention, perhaps its outward manifestation, is the phenomenon of set'.
+<br>
+
+<details>
+<summary></summary>
+某些种类的感觉脉冲的部分跟随脉冲所具有的这种预先的兴奋，将意味着，我们不仅会更有准备地感知对应的刺激，而且意味着我们会从一个特定的角度或者“观点”去感知它们。对于整个有机体在此刻有倾向的某些反应类型，我们将更加充分地对它们进行区分。我们之前联系到“目的性”讨论过“倾向”或“预感”的概念（见4.60~4.63），的确是对此过程最一般的表现形式，而“注意力”是其中的一个特例。<sup>[6]</sup>
+<br><br>
+[6] 参阅J. G. Miller，1942年，第159页：“跟注意力紧密相关的，或许是注意力的一个外在的展示，就是预感（set）的现象”。
+</details>
+<br><br>
+
+6.28. It is worth noting in this connexion that something similar to attention can be observed also on a semiconscious or subconscious level. A person may be interested in finding some object or in noticing a particular event, and, although not thinking about it, will at once observe it when it presents itself to his senses, merely because his mind has been prepared for it. The same is probably true of certain suggestions in a hypnotic state which are carried out when the occasion arises. These states of preparedness for certain actions, like attention proper, or the set or disposition corresponding to a particular urge or drive, must probably be conceived as determined by a state of excitatory preparedness of the following of the classes of impulses corresponding to the objects to which they are directed.
+<br>
+
+<details>
+<summary></summary>
+在此情形下，值得注意的是，某些类似于注意力的东西也可以在半意识或者下意识层次上被观察到。一个可能对找到某个物体或者注意一个特定事件有兴趣的人，并且，尽管他没有思考它，他也会在它呈现给他的感官时，立即观察到，这仅仅是因为他的心智已经对它作了准备。同样的理由可能也适用于催眠状态下的某些提示（suggestions），当时机出现时，这些提示会被执行。这些对某些行动的准备状态，就像特定的注意，或者对应于特定欲望（urge）或者内驱力的预备或者倾向，可能必须被设想为，由它们所指向的某些对象所引起的一些脉冲类的跟随脉冲的兴奋准备状态所决定。
+</details>
+<br><br>
