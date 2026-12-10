@@ -140,3 +140,66 @@
 [2] H. Von Helmholtz，1910年（1925年），卷III，第14页：“当看上去似乎，经验除了教给我们真实的事情外，不能教会我们任何东西，这里我们仍然必须解释经验怎样抵消经验，以及幻觉可以被来源于经验的一些因素产生。在这一问题中，我们必须记住，正如我们上面暗示的，正当这些感觉以正常的方式受到刺激，以及感官被正常使用时，感觉出现时，那些感觉就被解释了。”
 </details>
 <br><br>
+
+8.14. While there can thus be nothing in our mind which is not the result of past linkages (even though, perhaps, acquired not by the individual but by the species), the experience that the classification based on the past linkages does not always work, i.e., does not always lead to valid predictions, forces us to revise that classification (6.45–6.48). In the course of this process of reclassification we not only establish new relations between the data given within a fixed framework of reference, i.e., between the elements of given classes: but since the framework consists of the relations determining the classes, we are led to adjust that framework itself.
+<br>
+
+<details>
+<summary></summary>
+尽管，在我们的心智中，没有东西不是过去的连接的结果（尽管，或许连接不是由个体，而是由物种获得的），基于过去连接所进行的分类也不会一直起作用，比如，不会总是导致有效的预测，这种经验迫使我们修改那个分类（见6.45～6.48）。在这种再分类的过程中，我们不仅在固定参考框架内建立给定材料之间的新分类，如，在一些给定类的元素之间，而且，由于那个框架是由决定类别的一些关系所组成，于是我们只好修改框架本身。
+</details>
+<br><br>
+
+8.15. The reclassification, or breaking up of the classes formed by the implicit relations which manifest themselves in our discrimination of sensory qualities, and the replacement of these classes by new classes defined by explicit relations, will occur whenever the expectations resulting from the existing classification are disappointed, or when beliefs so far held are disproved by new experiences. The immediate effects of such conflicting experiences will be to introduce inconsistent elements into the model of the external world: and such inconsistencies can be eliminated only if what formerly were treated as elements of the same class are now treated as elements of different classes (5.72).
+<br>
+
+<details>
+<summary></summary>
+只要由现存的分类所产生的预期落空，或者至今所持有的信念被新的经验所否定，将会发生再分类，或者说，要打破那些决定我们区分感觉质的隐含关系所形成的类，并用基于一种明确的关系定义的一些新类，取代那些旧的分类。这种相冲突的经验的直接效应，将是向外部世界的模型（model）引入不一致的元素，只有当那些曾经被当作同一种类的一些元素，现在被当作不同的类的元素，这样的不协调性才能被消除（见5.72）。
+</details>
+<br><br>
+
+8.16. The reclassification which is thus performed by the mind is a process similar to that through which we pass in learning to read aloud a language which is not spelled phonetically. We learn to give identical symbols different values according as they appear in combination with different other symbols, and to recognize different groups of symbols as being equivalent without even noticing the individual symbols.
+<br>
+
+<details>
+<summary></summary>
+于是，心智所进行的再分类过程，类似于我们学会大声朗读一门并非按照发音进行拼写的语言（译注：非拼音语言）所经历的过程。我们学会根据与其他不同符号的组合，赋予相同的符号以不同的含义（values），并学会把不同的符号组视为等价，而甚至不用注意单个的符号。
+</details>
+<br><br>
+
+8.17. While the process of reclassification involves a change of the frame of reference, or of what is *a priori* true of all statements which can be made about the objects defined with respect to that frame of reference, it alters merely the particular presuppositions of all statements, but does not change the fact that such presuppositions must be implied in all statements that can be made. In fact, far from being diminished, the *a priori* element will tend to increase as in the course of this process the various objects are increasingly defined by explicit relations existing between them.
+<br>
+
+<details>
+<summary></summary>
+尽管再分类的过程涉及参考框架的改变，或者是涉及（参照那个参考框架而定义的对象的）先验（a priori）为真的所有论述的改变，但是，再分类过只是改变了所有论述的特定前提，而没有改变这样的事实，即这样的前提必须隐含在所能作出的所有的论述里。事实上，先验的（a priori）的要素远远没有被减少，由于再分类过程中不同对象越来越多地通过存在于它们之间的明确关系而被定义，先验的要素将倾向于增加。
+</details>
+<br><br>
+
+8.18. The new experiences which are the occasion of, and which enter into, the new classifications or definitions of objects, is necessarily presupposed by anything which we can learn about these objects and cannot be contradicted by anything which we can say about the objects thus defined. There is, therefore, on every level, or in every universe of discourse, a part of our knowledge which, although it is the result of experience, cannot be controlled by experience, because it constitutes the ordering principle of that universe by which we distinguish the different kinds of objects of which it consists and to which our statements refer.
+<br>
+
+<details>
+<summary></summary>
+新的经验，作为对对象进行新分类或定义的机会，并进入这些对象的新分类或定义之中，这样的新经验必需预先假设，我们能够学习关于这些对象的知识，并且新经验不能与我们关于（重新定义了的）那些对象的定义相矛盾（译注：这种可以导致重新分类的新经验必需假设，我们能够学会那些事件，必须符合新的定义，这是重新分类的基本原则或前提）。因此，在每一个水平或者在每一个讨论的领域，都存在一部分我们的知识，虽然它是经验的结果，但是它不能被经验所控制，因为它组成了那一领域组序的原则，通过这一原则，我们区别我们的陈述所指的、组成的该领域不同种类的对象。
+</details>
+<br><br>
+
+8.19. The more this process leads us away from the immediately given sensory qualities, and the more the elements described in terms of these qualities are replaced by new elements defined in terms of consciously experienced relations, the greater becomes the part of our knowledge which is embodied in the definitions of the elements, and which therefore is necessarily true. At the same time the part of our knowledge which is subject to control by experiences becomes correspondingly smaller.
+<br>
+
+<details>
+<summary></summary>
+这一过程导致我们离直接给定的感觉质越远，并且，按照这些直接给定的感觉所描述的元素，越来越多地被按照意识经验到的关系来定义的新元素所替代，那么，我们体现在元素定义中并因此必然是正确的那部分知识将越来越多。而与此同时，我们知识中服从于经验控制的那部分知识，相应地变得更少。
+</details>
+<br><br>
+
+8.20. This progressive growth of the tautological character of our knowledge is a necessary consequence of our endeavour so to readjust our classification of the elements as to make statements about them true. We have no choice but either to accept the classification effected by our senses, and in consequence to be unable correctly to predict the behaviour of the objects thus defined; or to redefine the objects on the basis of the observed differences in their behaviour with respect to each other, with the result that not only the differences which are the basis of our classification become necessarily true of the objects thus classified, but also that it becomes less and less possible to say of any particular sensory object with any degree of certainty to which of our theoretical classes it belongs.
+<br>
+
+<details>
+<summary></summary>
+我们知识中套套逻辑（tautological）的特点的逐步增加，是我们努力重新调整对元素的分类，从而使关于这些元素的陈述为真的必然结果。我们别无选择，只能要么接受我们感官完成的分类，并因此而不能正确地预测如此定义的对象的行为，要么基于它们相互之间行为观察到的差异，重新定义它们，其结果是，不仅作为我们分类基础的差异，必然符合以此分类的对象的差别，而且，越来越不可能去谈及任一特定感觉对象以任何程度的确定性归属于我们的理论类别。
+</details>
+<br><br>
