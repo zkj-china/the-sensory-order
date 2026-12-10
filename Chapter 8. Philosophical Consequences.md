@@ -266,3 +266,144 @@
 在总结这一节时，或许应当强调，只要我们被引到了传统上与经验主义相关联的某些论点的对立面，那么，我们就走向不是由一个相反的观点来驳倒它们，而是相反，通过更连贯、更激进地运用它的基本思想来驳倒它。正是因为我们所有的知识，包括我们关于世界的不同感觉经验的最初秩序，都是来源于经验，所以我们所有的知识包括的要素，必然是不能与经验相冲突。我们的知识必须总是指涉元素所组成的一些类，这些类是通过与其他元素的某些关系来界定的，并且，只有在假设这些关系确实存在的情况下，知识才是有效的。基于经验的归纳（generalization），必须涉及对象或事件的类，只有这些类被认为是给定的，而与这个陈述本身无关的，这种归纳才是与世界相关的。因此，感觉的经验（sensory experience）预设有一个经验过的对象（experienced object）的秩序，这一秩序先于那个经验，并且不能与该经验相抵触，尽管经验过的对象的秩序本身又是来源于其他更早的经验。
 </details>
 <br><br>
+
+## 2. Phenomenalism and the Inconstancy of Sensory Qualities
+
+<details>
+<summary></summary>
+现象论和感觉质的不稳定
+</details>
+<br><br>
+
+8.28. If the classification of events in the external world effected by our senses proves not to be a 'true' classification, i.e. not one which enables us adequately to describe the regularities in this world, and if the properties which our senses attribute to these events are not objective properties of these individual events, but merely attributes defining the classes to which our senses assign them, this means that we cannot regard the phenomenal world in any sense as more 'real' than the constructions of science: we must assume the existence of an objective world (or better, of an objective order of the events which we experience in their phenomenal order) towards the recognition of which the phenomenal order is merely a first approximation. The task of science is thus to try and approach ever more closely towards a reproduction of this objective order—a task which it can perform only by replacing the sensory order of events by a new and different classification.<sup>[3]</sup>
+<br>
+
+[3] Cf., M. Planck, 1942 (1949), p. 108.
+<br>
+
+<details>
+<summary></summary>
+如果我们的感觉对于外部世界事件进行的分类，被证明不是“真实”的，即，不能使我们充分描述这个世界的规律性，并且，如果我们的感觉赋予这些事件的属性，不是这些单个事件的客观属性，而仅仅只是被我们的感觉指派去定义一些类的属性，那么，这就意味着，我们不能认为现象世界在任何意义上比科学建构（construction）的更“真实”：我们必须假设一个客观世界的存在（或更好地说，存在一个事件所构成的客观秩序，而我们则在它的现象世界体验它的存在），为了认识这种客观秩序，现象秩序只是第一次逼近（approximation）。那么，科学的任务因此就是尝试并不断逼近于这种客观秩序的再现（reproduction）——这一任务，科学只能通过用新的和不同的分类替代事件的感觉秩序来实现<sup>[3]</sup>。
+<br><br>
+[3] 参阅M. Planck，1942年（1949年），第108页。
+</details>
+<br><br>
+
+8.29. By saying that there 'exists' an 'objective' world different from the phenomenal world weare merely stating that it is possible to construct an order or classification of events which is different from that which our senses show us and which enables us to give a more consistent account of the behaviour of the different events in that world. Or, in other words, it means that our knowledge of the phenomenal world raises problems which can be answered only by altering the picture which our senses give us of that world, i.e. by altering our classification of the elements of which it consists. That this is possible and necessary is, in fact, a postulate which underlies all our efforts to arrive at a scientific explanation of the world.
+<br>
+
+<details>
+<summary></summary>
+通过说明“存在”一个不同于现象世界的“客观”世界，我们仅仅在陈述，有可能构建一个这样的事件秩序或分类，这种秩序或分类不同于我们感觉呈现给我们的，并使我们能够对那个世界中不同事件行为给出一个更加一致性的解释。或者，换句话说，它意味着，我们关于现象世界的知识提出的一些问题，只能通过改变我们的感觉提供给我们的关于那个世界的图像，如，通过改变我们对那个世界所包括的元素的分类，来得到回答。实际上，这可能是，也必须是，我们追求一个关于世界的科学解释的努力背后的一个基本假设。
+</details>
+<br><br>
+
+8.30. Any purely phenomenalistic interpretation of the task of science, or any attempt to reduce this task to merely a complete description of the phenomenal world, thus must break down because our senses do not effect such a classification of the different events that what appears to us as alike will also always behave in the same manner. The basic thesis of phenomenalism (and positivism) that 'all *phenomena* are subject to invariable laws' is simply not true if the term phenomenon is taken in its strict meaning of things as they appear to us.
+<br>
+
+<details>
+<summary></summary>
+因此，对科学任务的任何纯粹现象论的解释，或者任何试图把这一任务还原为仅仅是现象世界的完全描述，都必将失败，因为我们的感觉不会产生这样一种对不同事件的分类，以至于那些在我们面前呈现相似的事件，将总是以同样的方式活动。如果现象这一术语就它严格意义来说，是指作为事物所呈现给我们的，那么现象论（及逻辑实证主义论）的基本观点“所有的现象都是服从于不变规律的”明显是不正确的。
+</details>
+<br><br>
+
+8.31. The ideal of science as merely a complete description of phenomena, which is the positivist conclusion derived from the phenomenalistic approach, therefore proves to be impossible. Science consists rather in a constant search for new classes, for 'constructs' which are so defined that general propositions about the behaviour of their elements are universally and necessarily true. For this purpose these classes cannot be defined in terms of sensory properties of the particular individual events perceived by the individual person; they must be defined in terms of their relations to other individual events.
+<br>
+
+<details>
+<summary></summary>
+从而，科学理想仅仅是对现象的完全描述，这种实证主义者源于现象主义方法的结论，被证明是不可能达到的。科学应该是在于不断地寻找新分类，寻找被如此定义的“概念（constructs）”，以至关于这些新概念（译注：或者类）的元素的行为的一般命题，都普遍地、必然地为真。出于这种目的，这些分类不能按照个人感知的特定个体事件的感觉特性来界定，而必须按照这些事件与其他个体事件的关系来界定。
+</details>
+<br><br>
+
+8.32. Such a definition of any class of events, in terms of their relations to other classes of events instead of in terms of any sensory properties which they individually possess, cannot be confined to the former, or even to all the events which together constitute the complete situation existing at a particular moment. The events referred to in the definition of those with which we have actually to deal have to be defined in a similar purely 'relational' manner. The ultimate aim of this procedure must be to define all classes of events exclusively in terms of their relations to each other and without any reference to their sensory properties. It has been well said that for science an object expresses itself in the totality of relations possible between it and other objects.<sup>[4]</sup> We have already seen (8.24–8.25) that such a complete system of explanation would necessarily be tautological, because all that could be predicted by it would necessarily follow from the definitions of the objects to which it referred.
+<br>
+
+[4] *Fundamental Mathematics*, 1948, I, p. 92.
+<br>
+
+<details>
+<summary></summary>
+一个事件的类型不能由它自带的任何感觉属性来定义，而应由它与其他类型事件的关系来定义。这种做法不仅限于这个事件，甚至也不仅限于当时情境下的所有事件。在定义中所参照的那些事件，也要通过相似的纯“关系的”方式来界定。这一过程的最终目标，将是全部且仅仅以所有事件之间相互关系的形式，而不参照它们的感觉属性，来定义事件的所有类别。这个观点被很好地表述为：“对于科学，一个对象在它与其他对象间可能的关系总和中表达自己。”<sup>[4]</sup> 我们已经看到（见8.24~8.25），这样一个完全的解释系统必然是同义反复的，因为所有能被它预测的，必然来自它所参照的一些特定对象的定义。
+<br><br>
+[4]《基础数学》，1948年，卷I，第92页。
+</details>
+<br><br>
+
+8.33. If the theory outlined here is correct, there exists an even more fundamental objection to any consistently phenomenalist interpretation of science. It would appear that not only are the events of the world, if defined in terms of their sensory attributes, not subject to invariable laws, so that situations presenting the same appearance to our senses may produce different results; but also that the phenomenal world (or the order of the sensory qualities from which it is built up) is itself not constant but variable, and that it will in some measure change its appearance as a result of that very process of reclassification which we must perform in order to explain it.
+<br>
+
+<details>
+<summary></summary>
+如果这里概述的理论是正确的，那么就存在一个对任何彻底的现象论者的科学观的更加根本的反驳。如果按照外部世界事件的感觉的属性来定义它们，不仅外部世界事件不遵循固定的定律，以至于对我们的感觉呈现相同面貌的情形，也会产生不同的结果，而且现象世界（或用以建构现象世界的感觉质的秩序）本身不是稳定的，而是可变的，正是由于那个为了解释现象世界而必须进行的再分类过程，这个现象世界将在一定程度上改变它的外貌。
+</details>
+<br><br>
+
+8.34. If it is true, as we have argued, that the 'higher' mental activities are merely a repetition at successive levels of processes of classification of essentially the same character as those by which the different sensory qualities have come to be distinguished in the first instance, it would seem almost inevitable that this process of reclassification will in some measure also affect the distinctions between the different sensory qualities from which it starts. The nature of the process by which the difference between sensory qualities are determined makes it probable that they will remain variable and that the distinctions between them will be modified by new experiences. This would mean that the phenomenal world itself would not be constant but would be incessantly changing in a direction to a closer reproduction of the relations existing in the physical world. If in the course of this process the sensory data themselves alter their character, the ideal of a purely descriptive science becomes altogether impossible.
+<br>
+
+<details>
+<summary></summary>
+正如我们已经论证过的，“更高级”的心理活动，仅仅是与那些首次区分不同感觉质具有实质上相同特点的分类过程，在后续层次上的重复。如果我们的这些观点是正确的，那么，几乎不可避免的是，这一再分类过程将也多少影响不同感觉质之间的区分，而对感觉质的区分又是这种再分类的起点。决定不同感觉质之间差异的过程的本质，使这些感觉质将有可能保持变化，并且感觉质之间的差异有可能将被新经验所修改。这将意味着，现象世界自身不是固定的，而是朝着更精确再现物理世界中的关系的方向，不断改变。如果在这一过程中，感觉材料自身改变了它们的特征，一个纯的描述性科学的理想，就完全地变得不可能。
+</details>
+<br><br>
+
+8.35. That the sensory qualities which attach to particular physical events are thus in principle themselves variable<sup>[5]</sup> is no less important even though we must probably regard them as relatively stable compared with the continuous changes of the scheme of classification in terms of which abstract thought proceeds, almost certainly in so far as the course of the life of the individual is concerned. But we should still have to consider more seriously than we are wont to do, what is amply confirmed by ordinary experience, namely that as a result of the advance of our explanation of the world we also come to 'see' this world differently, i.e. that we not merely recognize new laws which connect the given phenomena, but that these events are themselves likely to change their appearance to us.
+<br>
+
+[5] This changeability of the sensory qualities apparently was already recognized by Protagoras, who according to Sextus Empiricus taught that the sensations 'are transformed and altered according to the times of life and to all the other conditions of the body.' *Outlines of Pyrrhonianism*, translation R. G. Bury, *Loeb Classical Library*, l, Book I, 218.
+<br>
+
+<details>
+<summary></summary>
+因此，附属于特定物理事件的感觉质本身在原则上是可变化的<sup>[5]</sup>，这一点非常重要，尽管在一个个体的生命历程中，相对于抽象思维据以进行的、不断变化的分类方案，感觉质几乎可以肯定地必须被认为是相对稳定的。但是，我们将仍然不得不比我们惯常更认真地思考，被通常经验所充分地证实的是什么，即，由于我们在解释世界上的进步，我们也将以不同方式“看”这个世界，即，我们不仅要认识某些给定现象之间联系的新定律，还发现这些事件本身有可能改变它们呈现给我们的样子的新规律。
+<br><br>
+[5] 感觉质的这种易变性明显已经被Protagoras所承认。根据Sextus Empiricus，Protagoras提倡感觉是“根据生命的时间和身体的所有其他条件而被转化和改变”。皮洛怀疑主义概要，R. G. Bury翻译，罗卜（Loeb）经典丛书，I，第一册，第218页。
+</details>
+<br><br>
+
+8.36. Such variations of the sensory qualities attributed to given events could, of course, never be ascertained by direct comparisons of past and present sensations, since the memory images of past sensations would be subject to the same changes as the current sensations. The only possibility of testing this conclusion would be provided by experiments with discrimination such as have been suggested in the preceding chapter (7.38–7.51).
+<br>
+
+<details>
+<summary></summary>
+当然，归属于给定事件的感觉质的这样一些变化，永远不能通过对过去和现在的感觉的直接比较来确定，因为关于过去的感觉的记忆图像，会从属于与当下感觉同样的变化。如在前一章（见7.38~7.51）建议的那些区分试验，提供了检验该结论的唯一可能。
+</details>
+<br><br>
+
+8.37. It deserves, perhaps, to be mentioned that, although the theory developed here was suggested in the first instance by the psychological views which Ernst Mach has outlined in his Analysis of Sensations and elsewhere, its systematic development leads to a refutation of his and similar phenomenalist philosophies: by destroying the conception of elementary and constant sensations as ultimate constituents of the world, it restores the necessity of a belief in an objective physical world which is different from that presented to us by our senses.<sup>[6]</sup>
+<br>
+
+[6] Cf., K. Koftka, 1935, p. 63: 'Mach was an excellent psychologist, who saw many of the most fundamental problems of psychology which, a whole generation later, many psychologists failed even to understand; at the same time he had a philosophy which made it impossible to give fruitful solutions to these problems.'
+<br>
+
+<details>
+<summary></summary>
+可能值得一提的是，虽然这里发展的理论最初是由心理学的观点所建议过，这些心理学观点Ernst Mach已经在他的《感知的分析》及其他地方概述过了，但是该理论的系统发展导致了对Ernst Mach的以及类似的现象论主义者哲学的反驳：通过消灭把基本、稳定的感觉当作为世界的终极成分的构想，它恢复了对不同于我们感觉呈现给我们的、客观物理世界的信念的必要性<sup>[6]</sup>。
+<br><br>
+[6] 参阅K. Koffka，1935年，第63页：马赫是一个优秀的心理学家，他看到了许多最基础的心理学问题，这些问题，在整整一代人后，许多心理学家仍然不能理解那些问题，与此同时，他的哲学观、使得他不可能对这些问题提供富有成效的答案。
+</details>
+<br><br>
+
+8.38. Similar considerations apply to the views expounded on these matters by William James, John Dewey and the American realists and developed by Bertrand Russell. The latter's view according to which 'the stuff of the world' consists of 'innumerable transient particulars' such as a patch of colour which is 'both physical and psychical' in fact is explicitly based on the assumption that 'sensations are what is common to the mental and the physical world', and that their essence is 'their independence from past experience'. The whole of this 'neutral monism' seems to be based on entirely untenable psychological conceptions.<sup>[7]</sup>
+<br>
+
+[7] B. Russell, 1921, p.144.
+<br>
+
+<details>
+<summary></summary>
+类似的考虑也适用于由William James和John Dewey及美国实在主义者在这些问题上详细解释的、并由Bertrand Russell发展了的一些观点。根据Bertrand Russell的观点，“世界的基本物质”是由“无数瞬时小点”——如同一个“既属于物理的又属于心理的”色斑（a patch of colour）——所组成。这个观点实际上明确地基于这样一个假设：“感觉是那种心理和物理世界所共有的东西”，并且，感觉的本质是“独立于过去的经验”。这种“中性一元论”的全部，好像是基于完全站不住脚的心理学概念<sup>[7]</sup>。
+<br><br>
+[7] B. Russel，1921年，第144页。
+</details>
+<br><br>
+
+8.39. Another interesting consequence following from our theory is that a stimulus whose occurrence in conjunction with other stimuli showed no regularities whatever could never be perceived by our senses (6.36). This would seem to mean that we can know only such kinds of events as show a certain degree of regularity in their occurrence in relations with others, and that we could not know anything about events which occurred in a completely irregular manner. The fact that the world which we know seems wholly an orderly world may thus be merely a result of the method by which we perceive it. Everything which we can perceive we perceive necessarily as an element of a class of events which obey certain regularities. There could be in this sense no class of events showing no regularities, because there would be nothing which could constitute them for us into a distinct class.
+<br>
+
+<details>
+<summary></summary>
+我们理论的另一个有趣的推论是，我们的感官永远都不能感知一个与其他刺激一起发生而呈现任何非规律性的刺激（见6.36）。这将意味着，我们只能认识那些与其他事件在发生或出现的相互关系上表现出一定程度规律的事件，并且，我们无法认识以一种完全无规律方式出现的事件的任何性质。因此，我们认识的世界好像是完全有秩序的世界，这一事实似乎仅仅是我们感知现象世界的方法的一个结果。我们能感知的每一件事，都必然被感知为一些遵循某些规律的一些事件所形成的一类中的一员。就这种意义而言，没有事件类不呈现出规律性，因为如果没有规律性，那样就不存在任何东西，能够为我们将这些事件构建成为一个独特类。
+</details>
+<br><br>
