@@ -168,10 +168,10 @@
 7.13. In the case at least of von Helmholtz the emphasis on the effect of experience in determining sensory qualities goes far beyond ascribing to experience the creation of their spatial order, and it probably is due mainly to his influence that it is to-day widely recognized that 'the manner in which we see things of the external world is sometimes affected by experience to an overwhelming extent' and that 'it is often difficult to decide which of our visual experiences are determined immediately by sensation and which, on the contrary, are determined by experience and practice.'<sup>[8]</sup> His conception of the 'unconscious inference'<sup>[9]</sup> by which stimuli which do not lead to conscious experience are yet utilized in the perception of a complex position, comes very close to the theory developed here. Yet von Helmholtz, like all later writers following on these lines, instead of drawing the conclusion that the factors to which he attributed 'overwhelming importance' in determining the sensory qualities might be the sole factors which determine them, in fact insisted that nothing could be recognized as sensation which is demonstrably due to experience<sup>[10]</sup>, thus giving, in fact, support to the conception of a pure core of sensation.
 <br>
 
-[8] I cannot now trace the source of this quotation, but similar statements can be found in many passages of Helmholtz, e.g, 1866 (1925) Ill. p. 12. W. Wundt's theory of 'assimilation,' which ought also to be mentioned in this connexion, is essentially a development of these ideas.
+[8] I cannot now trace the source of this quotation, but similar statements can be found in many passages of Helmholtz, e.g, 1866 (1925) III. p. 12. W. Wundt's theory of 'assimilation,' which ought also to be mentioned in this connexion, is essentially a development of these ideas.
 <br>
 
-[9] H. von Helmholtz 1866 (1925) Ill, p. 4, where '*unbewusster Schluss*' is, however, inadequately translated as 'unconscious conclusions', The correct translation 'unconscious inference' is suggested by E. G. Boring.
+[9] H. von Helmholtz 1866 (1925) III, p. 4, where '*unbewusster Schluss*' is, however, inadequately translated as 'unconscious conclusions', The correct translation 'unconscious inference' is suggested by E. G. Boring.
 <br>
 
 [10] H. von Helmholtz 1866 (1925) III, p. 13.
@@ -192,7 +192,7 @@
 7.14. The same applies to the group of theories which have furthest developed this line of thought, the *Reproduktionspsychologie* of B. Erdmann, R. Dodge, H. Henning and F. Schumann, which, with its stress on the 'residua' which determine sensory qualities, came very close to the position taken here, yet never ceased to distinguish between a 'stimulus component' and a 'residual component', the former of which still corresponds to the 'pure core' of sensation.<sup>[11]</sup>
 <br>
 
-[11] B. Erdmann, 1886, 1907 and especially 1920, pp. 7, 16, 18, 63–64, 74–75, and 127; R. Dodge, 1931, p. 126; H. Henning, 1917, p.198, 1924, pp. 303–304; F Schumann, 1908, Il, p. 19, 1922, pp.207, 216. It may be worth mentioning that the fullest exposition of this view, Erdmann's *Reproduktionspsychologie*, appeared in the same year, 1920, when the first draft of the present theory was completed.
+[11] B. Erdmann, 1886, 1907 and especially 1920, pp. 7, 16, 18, 63–64, 74–75, and 127; R. Dodge, 1931, p. 126; H. Henning, 1917, p.198, 1924, pp. 303–304; F Schumann, 1908, II, p. 19, 1922, pp.207, 216. It may be worth mentioning that the fullest exposition of this view, Erdmann's *Reproduktionspsychologie*, appeared in the same year, 1920, when the first draft of the present theory was completed.
 <br>
 
 <details>
@@ -229,7 +229,7 @@
 7.17. This is a step which James Mill very nearly made when he briefly suggested that similarity ('resemblance') might be dispensed with as a 'principle of association' and be reduced to a 'particular case' of the 'law of frequency' of co-occurrence.<sup>[13]</sup> This promising beginning was however, cut short by the somewhat uncomprehending comment added to this passage by his son, who described the brief hint as 'perhaps the least successful attempt at simplification and generalization of the laws of mental phenomena, to be found in the work.' The only further development of this idea is to be found in the writings of the last of the old association psychologists, G. H. Lewes, which never seem to have received the attention which they deserve.<sup>[14]</sup>
 <br>
 
-[13] J. Mill, 1829 (1869), 1, p. in.
+[13] J. Mill, 1829 (1869), I, p. 111.
 <br>
 
 [14] G. H. Lewes, 1879.
