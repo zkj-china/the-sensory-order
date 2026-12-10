@@ -311,7 +311,7 @@
 <br><br>
 [20] F. L. Diminick，1946年，第19页。
 <br><br>
-[21] E. G. Boring，1942年，第339-340页。
+[21] E. G. Boring，1942年，第339–340页。
 </details>
 <br><br>
 
@@ -461,5 +461,100 @@
 <details>
 <summary></summary>
 要理解为什么任何特定系列动作的重复，可以让我们后来做得更快、更稳定、更流畅，或者用另一种方式说，更有效，这并没有什么困难。但是好像没有类似的明显理由认为，为什么之前我们无法区分的两种刺激，通过数次尝试过后，我们能学会对它们进行区分。对于该问题的整个思路，似乎还是被那种相当无意义的观念所决定，即在某种隐匿的意义上，这些不同的感觉总是“在那儿”，并且，问题只不过是学会注意这些“过去没注意到”的感觉，而这些感觉被假定是必须且总是同感觉脉冲相伴随的。
+</details>
+<br><br>
+
+7.31. With regard to any kind of movements, practice clearly means some effect of memory and as we have seen (5.10–5.12), it is difficult to see what other meaning 'memory' can have but the retention of connexions or relations. But while this conception applies directly to the acquisition of new series of movements which can become coupled with each other, and makes it easy to see why, e.g., such a series of movements which at first could be performed only by conscious effort comes later to be performed automatically, at least the traditional view of the character of sensations does not fit into this pattern.
+<br>
+
+<details>
+<summary></summary>
+对任何一种动作（movement），练习清楚地意味着某种记忆效果，并且，就像我们已经看到的（见5.10~5.12），除了联结或关系的留存之外，很难说“记忆”还有什么其他意义。但是，尽管此观念可直接用于解释彼此相伴的、新的系列动作的获得，并且使我们很容易理解为什么开始时这样的一系列动作只能通过有意识努力来进行，后来就变成自动执行这样的例子，但，至少那种关于感觉的特性的传统观点，不适于此种模式。
+</details>
+<br><br>
+
+7.32. To acquire the capacity for new sensory discrimination is not merely to learn to do better what we have done before, it means doing something altogether new. It means not merely to discriminate better or more efficiently between two stimuli or groups of stimuli: it means discriminating between stimuli which before were not discriminated at all. If qualities are, as we have maintained, subjective, then, if new discriminations appear for the first time, this means the appearance of a new quality. There is no sense in saying that, if a chemist learns to distinguish between two smells which nobody has ever distinguished before, he has learnt to distinguish between given qualities: these qualities just did not exist before he learnt to distinguish between them.
+<br>
+
+<details>
+<summary></summary>
+要获得新感觉的区分能力，并不仅仅是通过学习把以前能做到的事情做得更好，它意味者做某种全新的事情。它不仅意味着对两个刺激或成组的刺激区分得更好或更快：它意味着区分原来根本不能区分的刺激。如果感觉质，就像我们主张的，是主观的话，那么，如果新的辨别首次出现，这意味着一种新质的出现。这么说是毫无意义的：如果药剂师辨别出了两种从来没人能加以辨别的气味，他只不过学会了辨别两种早已有之的感质。因为，这些感质在药剂师学会辨别它们之前压根不存在。
+</details>
+<br><br>
+
+7.33. Of course, such a 'new' quality can never be unlike any quality ever experienced before: to be recognizable as a distinct quality it must, in certain ways, be related to already familiar qualities, be in various respects similar to, or different from them. It will be a quality only by occupying a certain position in the order of all qualities, an order which can only be gradually extended and more finely subdivided. But although thus most 'new' qualities will constitute merely a new step in a pre-existing gradation or scale, and share their various attributes with different other qualities, they will nevertheless be new qualities which did not exist before.
+<br>
+
+<details>
+<summary></summary>
+当然，这样一种“新”质，就像任何一种从前体验过的质一样：要被识别为一个明确的质，它必须以某种方式联系到已经熟悉的质上，在不同方面相似于或不同于这些熟悉的质。只有通过在所有的质组成的秩序中占据一个特定位置，它才会成为一个质，而所有的质所组成的秩序，只能被逐渐延伸和更加精细地再分。但是，尽管大多数的“新”质因此只是构成先存的梯度或等级（gradation or scale）上新的台阶，并跟其他不同的质共有各种属性，但是，它们还是属于以前未曾存在过的新质。
+</details>
+<br><br>
+
+7.34. The prevalent uncritical attitude towards the whole problem probably has been much assisted by the fact that the very term 'discrimination' suggests something like a 'recognition' of objective differences between the stimuli (2.32) and belongs thus to an earlier stage of theoretical development.<sup>[34]</sup> To this idea probably is also due the still widely held view that what is affected by practice is merely the 'interpretation' of a 'given' sensory quality or datum. The whole problem is still largely approached as if the differences between sensory qualities could be accounted for by a different physiological sensitivity of the sense organs—a physiological 'capacity' which needs merely to be 'developed' and which at the same time sets a 'physiological limit' to the extent to which discrimination can be improved. These concepts of the 'capacity' and the 'physiological limit' are as obscure and need as much clearing up as the concept of practice itself.
+<br>
+
+[34] It is interesting to note that E. G. Boring, who at one stage had defined consciousness as *discrimination* (1933, p. 187), later came to the conclusion that it is 'probably best to abandon the word discrimination, which implies a freely acting, conscious observer, and to limit ourselves to the descriptive terms of successive differentiation and relations between them'. (1937, p. 451.)
+<br>
+
+<details>
+<summary></summary>
+对整个问题的流行的、非批判性态度，可能受助于以下事实：正是“区分”（discrimination） 这个术语，暗示了某种类似于刺激之间的客观差异的“辨认（recognition）”的东西（见2.32），因此这个态度属于理论发展的一个较早阶段。<sup>[34]</sup> 这个想法或许是由于一种仍然广泛持有的观点，即练习所影响的只是对“给定的”感觉质或材料的“解释”。目前对整个问题的大多数处理方式，就像不同感觉质的差异，可以被解释为感觉器官生理敏感性的不同——某种只需要等待“开发”的生理“能力”，同时也设定了区分能力能够改进的“生理极限”。但是，这里“能力”和“生理极限”的概念就像练习概念本身一样模糊并有待澄清。
+<br><br>
+[34] 非常有意思地注意到E. G. Boring，他曾经一个阶段把意识定义为辨别（1933年，第187页），后来得出结论是：可能最好是放弃辨别这个词，辨别暗示着一个自由地行为和有意识的观察者。并且可能最好把我们限制在连续性区分的描述性术语和这些术语之间关系（1937年，第451页）。
+</details>
+<br><br>
+
+7.35. Discrimination in the relevant sense (better described as classification) involves not only the learning to respond differently to different physical stimuli, but also the learning to respond similarly to stimuli which physically may be different or similar, and to respond differently to the same stimulus in different contexts. In order that a problem of discrimination should arise, it is necessary, of course, that the different stimuli should cause impulses in different sensory fibres (or, though this does not seem to be the case, different kinds of impulses in the same fibre). But this condition would appear to be the only 'physiological limit': different impulses which affect the same receptor organs in the same manner must under the same conditions produce undistinguishable effects.
+<br>
+
+<details>
+<summary></summary>
+在相关的意义上，区分（更好地说是分类）不仅涉及学习对不同物理刺激作出不同反应，而且涉及学习对物理上不同的或相似的刺激作出类似的反应，以及学会在不同情境下对同样的刺激作出不同的反应。为了提出一个区分的问题，当然有必要，不同的刺激激发不同感觉纤维中的脉冲（或者，同一根纤维中不同类型的脉冲，尽管这看似不是事实）。然而，这个条件（译注：不同的刺激引起不同的反应）看来成为唯一的“生理极限”：以同一方式影响同一接受器官的不同脉冲，必然在同样条件下产生不可区分的相同效果。
+</details>
+<br><br>
+
+7.36. Unless we assume the theory of the specific energy of the nerves to be true in its illegitimate interpretation (1.33), there is indeed no reason why it should not be possible to learn to attach different qualities to impulses caused by stimuli which are physically identical, and proceeding in fibres which belong to the same sense modality. Cases are, of course, known where identical physical stimuli, acting on receptors belonging to different modalities ('paradoxical cold', vibration and sound, and the different sensory qualities produced by the same physical stimulus acting on the mucous membranes ofthe eye and the mouth—1.40) produce different sensations but the same should in principle also be possible where otherwise identical receptors at different points of the body are involved.
+<br>
+
+<details>
+<summary></summary>
+除非我们假设神经特殊能量理论的那种阐释是不合理的（见1.33），确实没有理由来解释，为什么不可能去学会将不同的质连接到那些由相同的物理刺激所引起的、并在同一感觉模块的纤维中行进的脉冲上。当然，已知的例子有，相同的物理刺激作用于不同感觉模块的感受器“诡冷觉”（paradoxical cold）、振动和声音，以及相同的物理刺激作用于眼部和口腔的黏膜所产生的不同感觉质——1.40）产生不同的感觉，但是，原则上也同样可能的是，位于身体的不同点的相同感受器被涉及时，也会产生不同的感觉。
+</details>
+<br><br>
+
+7.37. From the whole approach followed in the present inquiry it would follow that learning to distinguish between different individual stimuli can only mean that we come to attach to these stimuli different effects irrespective of the manner in which these stimuli differ objectively. Learning to discriminate does not necessarily produce a better reproduction of the physical order of the stimuli; it merely means the creation of a new distinction in the phenomenal order which, if it were the result of a non-recurring, accidental or artificial combination of stimuli during a particular period, might indeed prove later not a help but an obstacle to orientation and appropriate behaviour.
+<br>
+
+<details>
+<summary></summary>
+从当前探讨所遵循的整个方法，可接着得出结论：学会区分不同的单个刺激，只能意味着我们把不同的效果联系到这些刺激上，而不管这些刺激在客观上是如何不同的。学会区分，并不必然意味着对刺激的物理秩序产生更好的再现，它仅仅意味着在现象秩序中新的差异的建立，如果这种新的差异的建立是由于在某个特殊时期非重复发生的、偶然的或人为的刺激组合的结果，那么，的确可能在以后被证明，（译注：这种新的差异的建立）对适应和恰当行为不是一种帮助，而是一种阻碍。
+</details>
+<br><br>
+
+7.38. The only sense in which the improvement of sense discrimination by practice can be said to be a 'development' of preexisting capacities is that, in order that such discrimination at the higher levels should become possible, the occurrence of distinct processes at some lower level (at least the receptor level) must be presupposed. That is, the organism must initially respond in some way differently to the different stimuli (even if it only be that impulses are set up in the first instance in different fibres) if it is to be possible that these stimuli should acquire different significance for the higher nervous centres. It is at least likely that in most instances different responses to the impulses in the different fibres will already have taken place on a reflex or spinal level before the higher centres learn to discriminate between those impulses, since the development of distinct receptors for different physical stimuli probably goes hand in hand with the development of different responses to those stimuli.
+<br>
+
+<details>
+<summary></summary>
+只有在下面的意义上，才能够把通过练习提升感官区分能力，说成为先存能力的一种“发展”：为使这样的区分在较高层次上成为可能，必须预先假定有区别的过程的发生在某个低层次上（至少在感受器层次上）。也就是说，如果这些刺激有可能为较高级中枢获得不同意义的话，有机体必须在最初以某种方式对不同的刺激作出某种不同的反应（即使只是一些脉冲在不同纤维上的首次被激发）。至少有可能，在多数情况下，在较高级中枢学会区分那些脉冲之前，对不同神经纤维中那些脉冲的不同反应，已经在一个本能反射性的或者脊髓的层次上发生了，因为接受不同物理刺激的独特感受器的发育过程，可能是与对那些刺激的不同反应的发展相伴随。
+</details>
+<br><br>
+
+7.39. There appear to exist three principal ways in which the attaching of new connexions to sensory impulses which arrive at the higher centres might lead to the appearance of new sensory qualities: 1. impulses which before did not produce a distinct sensation might come to do so; 2. different impulses produced by different physical stimuli which formerly produced the same sensory quality might be made to be perceived as different sensory qualities; and 3. impulses produced by the action of physically identical stimuli on similar receptor organs at different points of the body might also acquire different sensory qualities.
+<br>
+
+<details>
+<summary></summary>
+看起来存在三种主要的方式，将新的联结附着到抵达了较高级中枢的感觉脉冲上，而可能导致新的感觉质的出现：①以前不产生明显感觉的脉冲，现在可能可以了；②不同物理刺激产生的不同脉冲，这些脉冲以前产生同样的感觉质，而现在可能被感知为不同的感觉质；③物理上相同的刺激，作用在身体不同点的相似的感受器上，所产生的脉冲也可能获得不同的感觉质。
+</details>
+<br><br>
+
+7.40. The task of experimentation in all these instances would be to ascertain whether we could either become aware of particular sensory impulses of which we were before not conscious, or whether sensory impulses could be given distinct qualitative significance different from that of other such impulses from which they were formerly indistinguishable; this might be done by attaching to them a distinct set of connexions which are different from those attached to other such impulses which before were perceived as identical.
+<br>
+
+<details>
+<summary></summary>
+在所有这些例子中，实验的任务将是弄清楚，我们是否能觉察到以前没有意识到的一些特定感觉脉冲，或者是否一些感觉脉冲能被给予不同于别的同样脉冲的独特的质的意义（而以前这些脉冲同别的同样脉冲是不可区分的），这可能可以通过将截然不同一套联结（不同于别的同样脉冲上附着的联结）附着到这些脉冲上来实现。
 </details>
 <br><br>
