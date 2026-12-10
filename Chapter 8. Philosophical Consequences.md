@@ -203,3 +203,66 @@
 我们知识中套套逻辑（tautological）的特点的逐步增加，是我们努力重新调整对元素的分类，从而使关于这些元素的陈述为真的必然结果。我们别无选择，只能要么接受我们感官完成的分类，并因此而不能正确地预测如此定义的对象的行为，要么基于它们相互之间行为观察到的差异，重新定义它们，其结果是，不仅作为我们分类基础的差异，必然符合以此分类的对象的差别，而且，越来越不可能去谈及任一特定感觉对象以任何程度的确定性归属于我们的理论类别。
 </details>
 <br><br>
+
+8.21. This difficulty does not become too serious so long as we merely redefine a particular object in relational terms. But as we continue this process of reclassification, those other objects must in turn also be redefined in a similar manner. In the course of this process we are soon forced to take into account not only relations existing between a given object and other objects which are actually observed in conjunction with the former, but also relations which have existed in the past between that and other objects, and even relations which can be described only in hypothetical terms: relations which might have been observed between this and other objects in circumstances which did not in fact exist and which, if they had existed, would not have left the identity of the object unchanged.
+<br>
+
+<details>
+<summary></summary>
+只要我们仅仅按照关系的条件来重新界定特定对象，那么这一困难不会变得过于严重。但是，当我们继续这种再分类的过程，那些其他的对象，必将转而也以相似的方式被重新界定。在这一过程期间，我们很快被迫要不仅考虑存在于一个给定的对象和实际观察到的与之相连的其他对象之间的关系，而且还要考虑这个给定对象与其他对象之间过去已经存在的关系，甚至要考虑只有在假设性的条件下才能描述的关系：该对象与其他对象之间的这种关系，可能在某些环境下可被观察到，但是这个环境实际上不曾存在，或者即使这种环境存在过，环境也不会留下不变的对象特征。
+</details>
+<br><br>
+
+8.22. Several chemical substances may, e.g., be completely indistinguishable to the senses so long as they remain in their given state. The reason why chemistry classifies them as different substances is that in certain circumstances and in combination with certain other substances they will 'react' differently. But most of these chemical reactions involve a change in the character of the substance, so that the identical quantity of a given substance, which has been tested for the reaction which is the basis of its classification, cannot be available after it has been established to which class it belongs. Only by such unverifiable assumptions as that the quantity of the substance from which we have drawn the sample is completely homogeneous, so that what we have found out about various samples applies also to the rest, can we arrive at the conclusion that the particular sensory object belongs to a definite theoretical class.
+<br>
+
+<details>
+<summary></summary>
+例如，几种化学物质只要它们保持在它们的给定状态，感觉可能是完全不可区分的。化学把它们区分为不同的物质的原因是，在某种环境下，以及与某些其他的物质的组合中，它们将有不同的“反应（react）”。但是，大部分的这些化学反应涉及了物质中特性的改变，因此，一个完全相同数量的给定物质的，被用于测试其反应，而这一反应是产生分类的基础，在它确立其所归属的类之后，那些物质的特征就改变了。因此，只有通过如下一种不能被证实的假设：我们从中抽取样本的一定数量的物质，是完全同质的，从而我们关于各种样本的发现，才能应用于剩下的物质。只有通过这样的假设，我们才能获得以下的结论：某一特定的感觉对象，属于某一个确定的理论类别。
+</details>
+<br><br>
+
+8.23. The sense data, or the sensory qualities of the objects about which we make statements, thus are pushed steadily further back; and when we complete the process of defining all objects by explicit relations instead of by the implicit relations inherent in our sensory distinctions, those sense data disappear completely from the system. In the end the system of explicit definitions becomes both all-comprehensive and self-contained or circular; all the elements in the universe are defined by their relations to each other, and all we know about that universe becomes contained in those definitions. We should obtain a self-contained model capable of reproducing all the combinations of events which we can observe in the external world, but should have no way of ascertaining whether any particular event in the external world corresponded to a particular part of our model.
+<br>
+
+<details>
+<summary></summary>
+因此，与我们所作陈述有关的感觉材料或者对象的感觉质，被进一步稳定地向后推，并且，在我们通过显性的关系而非通过我们感知差别中固有的隐性关系，完成了对所有对象的定义过程之后，那些感觉材料就完全从系统（译注：基于显性关系的分类系统）中消失了。最后，明确的定义所组成的系统，变成了既综合（all-comprehensive）而又自我包含或循环的系统。在这一领域中的所有元素是通过它们相互之间的关系来定义，同时，我们所知道的关于这一领域的一切，都包含在那些定义中。我们可以获得一种能够再现我们在外部世界观察的所有事件组合的自我包含的模型，但无法弄清楚外部世界的任何特定事件，是否对应于我们模型的某一特定部分。
+</details>
+<br><br>
+
+8.24. Science thus tends necessarily towards an ultimate state in which all knowledge is embodied in the definitions of the objects with which it is concerned; and in which all true statements about these objects therefore are analytical or tautological and could not be disproved by any experience. The observation that any object did not behave as it should could then only mean that it was not an object of the kind it was thought to be. With the disappearance of all sensory data from the system, laws (or theories) would no longer exist in it apart from the definitions of the objects to which they applied, and for that reason could never be disproved.
+<br>
+
+<details>
+<summary></summary>
+那么，科学有必然趋向一个终极状态，在这一状态，所有的知识都体现在它所涉及对象的定义中，所有的关于这些对象的真实的论述，因而都是分析性的或者同义反复的，不能被任何经验证伪。那么，观察到的任一对象没有表现出它本应该表现的，只意味着它不是那种曾经以为的那一种对象。伴随这一系统所有感觉材料的消逝，定律（或理论）将不再存在于系统中，只留下应用那些定律或理论所给出的对象的定义，而正是由于那个原因，这些定律或理论永远也不会被证伪（译注：因为没有人们的感官参与的可能性，因此，永远无法证明或证伪）。
+</details>
+<br><br>
+
+8.25. Such a completely tautological or self-contained system of knowledge about the world would not be useless. It would constitute a model of the world from which we could read of what kind of events are possible in that world and what kind are not. It would often allow us, on the basis of a fairly complete history of a particular sensory object, to state with a high degree of probability that it fits into one and only one possible place in our model, and that in consequence it is likely to behave in a certain manner in circumstances which would have to be similarly described. But it would never enable us to identify with certainty a particular sensory object with a particular part of our model, or with certainty to predict how the former will behave in given circumstances.
+<br>
+
+<details>
+<summary></summary>
+这样一个关于世界的、完全地同义反复或自我包含的知识系统不是无用的。这个知识系统，将构成一个关于世界的模型，通过这一模型我们能读出，在那个世界中什么事件是可能的以及什么是不可能的。它将经常允许我们，基于一个特定感觉对象的相当完整的历史，可以以相当高的可能性断言，这个特定的感觉对象，在我们的模式中，适合一个，且仅仅适合一个可能的位置，并且因此，很可能以某一方式行动于以类似方式描述的环境中。但该模型将从来不会使我们相当肯定把一个特定感觉对象等同于我们模式中对应的特定部分，或者肯定地预测该特定感觉对象在给定环境中将怎样行动（译注：“我们的模式”是感觉的秩序，关于世界的模型是物理秩序）。
+</details>
+<br><br>
+
+8.26. A strict identification of any point of our theoretical model of the world with a particular occurrence in the sensory world would be possible only if we were in a position to complete our model of the physical world by including in it a complete model of the working of our brain (cf. 5.77–5.91)—that is, if we were able to explain in detail the manner in which our senses classify the stimuli. This, however, as will be shown in section 6 of this chapter, is a task which that same brain can never accomplish.
+<br>
+
+<details>
+<summary></summary>
+只有到了通过把我们大脑工作的完整模型包括进物理世界的模型中，以完成整个物理世界的模型的时候（见5.77~5.91），也就是说，如果我们能详尽地解释我们的感觉对刺激进行分类的方式，只有在这时，我们关于世界的理论模型中任一点，与感觉世界的一个特定的事件的严格对应，才是可能的。然而，正如本章第六节将要表明的，这是一个用同一个大脑（译注：包括在物理世界模型中的大脑）永远不可能完成的任务。
+</details>
+<br><br>
+
+8.27. In conclusion of this section it should, perhaps, be emphasized that, in so far as we have been led into opposition to some of the theses traditionally associated with empiricism, we have been led to their rejection not from an opposite point of view, but on the contrary, by a more consistent and radical application of its basic idea. Precisely because all our knowledge, including the initial order of our different sensory experiences of the world, is due to experience, it must contain elements which cannot be contradicted by experience. It must always refer to classes of elements which are defined by certain relations to other elements, and it is valid only on the assumption that these relations actually exist. Generalization based on experience must refer to classes of objects or events and can have relevance to the world only in so far as these classes are regarded as given irrespective of the statement itself. Sensory experience presupposes, therefore, an order of experienced objects which precedes that experience and which cannot be contradicted by it, though it is itself due to other, earlier experience.
+<br>
+
+<details>
+<summary></summary>
+在总结这一节时，或许应当强调，只要我们被引到了传统上与经验主义相关联的某些论点的对立面，那么，我们就走向不是由一个相反的观点来驳倒它们，而是相反，通过更连贯、更激进地运用它的基本思想来驳倒它。正是因为我们所有的知识，包括我们关于世界的不同感觉经验的最初秩序，都是来源于经验，所以我们所有的知识包括的要素，必然是不能与经验相冲突。我们的知识必须总是指涉元素所组成的一些类，这些类是通过与其他元素的某些关系来界定的，并且，只有在假设这些关系确实存在的情况下，知识才是有效的。基于经验的归纳（generalization），必须涉及对象或事件的类，只有这些类被认为是给定的，而与这个陈述本身无关的，这种归纳才是与世界相关的。因此，感觉的经验（sensory experience）预设有一个经验过的对象（experienced object）的秩序，这一秩序先于那个经验，并且不能与该经验相抵触，尽管经验过的对象的秩序本身又是来源于其他更早的经验。
+</details>
+<br><br>
