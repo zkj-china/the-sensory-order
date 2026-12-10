@@ -289,7 +289,7 @@
 </details>
 <br><br>
 
-8.29. By saying that there 'exists' an 'objective' world different from the phenomenal world weare merely stating that it is possible to construct an order or classification of events which is different from that which our senses show us and which enables us to give a more consistent account of the behaviour of the different events in that world. Or, in other words, it means that our knowledge of the phenomenal world raises problems which can be answered only by altering the picture which our senses give us of that world, i.e. by altering our classification of the elements of which it consists. That this is possible and necessary is, in fact, a postulate which underlies all our efforts to arrive at a scientific explanation of the world.
+8.29. By saying that there 'exists' an 'objective' world different from the phenomenal world we are merely stating that it is possible to construct an order or classification of events which is different from that which our senses show us and which enables us to give a more consistent account of the behaviour of the different events in that world. Or, in other words, it means that our knowledge of the phenomenal world raises problems which can be answered only by altering the picture which our senses give us of that world, i.e. by altering our classification of the elements of which it consists. That this is possible and necessary is, in fact, a postulate which underlies all our efforts to arrive at a scientific explanation of the world.
 <br>
 
 <details>
@@ -371,7 +371,7 @@
 </details>
 <br><br>
 
-8.37. It deserves, perhaps, to be mentioned that, although the theory developed here was suggested in the first instance by the psychological views which Ernst Mach has outlined in his Analysis of Sensations and elsewhere, its systematic development leads to a refutation of his and similar phenomenalist philosophies: by destroying the conception of elementary and constant sensations as ultimate constituents of the world, it restores the necessity of a belief in an objective physical world which is different from that presented to us by our senses.<sup>[6]</sup>
+8.37. It deserves, perhaps, to be mentioned that, although the theory developed here was suggested in the first instance by the psychological views which Ernst Mach has outlined in his *Analysis of Sensations* and elsewhere, its systematic development leads to a refutation of his and similar phenomenalist philosophies: by destroying the conception of elementary and constant sensations as ultimate constituents of the world, it restores the necessity of a belief in an objective physical world which is different from that presented to us by our senses.<sup>[6]</sup>
 <br>
 
 [6] Cf., K. Koftka, 1935, p. 63: 'Mach was an excellent psychologist, who saw many of the most fundamental problems of psychology which, a whole generation later, many psychologists failed even to understand; at the same time he had a philosophy which made it impossible to give fruitful solutions to these problems.'
@@ -405,5 +405,95 @@
 <details>
 <summary></summary>
 我们理论的另一个有趣的推论是，我们的感官永远都不能感知一个与其他刺激一起发生而呈现任何非规律性的刺激（见6.36）。这将意味着，我们只能认识那些与其他事件在发生或出现的相互关系上表现出一定程度规律的事件，并且，我们无法认识以一种完全无规律方式出现的事件的任何性质。因此，我们认识的世界好像是完全有秩序的世界，这一事实似乎仅仅是我们感知现象世界的方法的一个结果。我们能感知的每一件事，都必然被感知为一些遵循某些规律的一些事件所形成的一类中的一员。就这种意义而言，没有事件类不呈现出规律性，因为如果没有规律性，那样就不存在任何东西，能够为我们将这些事件构建成为一个独特类。
+</details>
+<br><br>
+
+## 3. Dualism and Materialism
+
+<details>
+<summary></summary>
+二元论和唯物主义
+</details>
+<br><br>
+
+8.40. Because the account of the determination of mental qualities which has been given here explains them by the operation of processes of the same kind as those which we observe in the material world, it is likely to be described as a 'materialistic' theory. Such a description in itself would matter very little if it were not for certain erroneous ideas associated with the term materialism which not only would prejudice some people against a theory thus described but, what is more important, would also suggest that it implies certain conclusions which are almost the opposite of those which in fact follow from it. In the true sense of the word 'materialistic' it might even be argued that our theory is less materialistic than the dualistic theories which postulate a distinct mind 'substance'.
+<br>
+
+<details>
+<summary></summary>
+因为这里我们利用了与我们在物质世界观察到的同样的操作过程，来解释心理质是如何被决定的，所以这一心理质的决定理论，有可能被描述为“唯物主义”的理论。这样一种“唯物主义”的理论本身倒没有什么要紧，如果它不是涉及和唯物主义这个术语相关的某些错误的观念。这些错误的观念，不仅使一些人对这样描述的一个理论产生偏见，而且更重要的是，这些错误观念也指出，这样描述的一个理论暗含的某些结论，几乎和这个理论实际上推出的结论相反。就“唯物主义”这一词真实的意义而言，甚至可以认为，我们的理论比那些假设有一个独特心智“物质”存在的二元理论更不唯物主义。
+</details>
+<br><br>
+
+8.41. The dualistic theories are a product of the habit, which man has acquired in his early study of nature, of assuming that in every instance where he observed a peculiar and distinct process it must be due to the presence of a corresponding peculiar and distinct substance. The recognition of such a peculiar material substance came to be regarded as an adequate explanation of the process produced.
+<br>
+
+<details>
+<summary></summary>
+那些二元理论是某种习惯的产物。人类在他对自然的早期研究中，变得习惯于假设，每当他观察到某一特殊和独特的过程，必定是由于相对应的一个特殊的和独特的物质的存在。对这样一种特殊物理物质的识别，曾被当作对产生的那个过程的一个充分解释。
+</details>
+<br><br>
+
+8.42. It is a curious fact that, although in the realm of nature in general we no longer accept as an adequate explanation the postulate of a peculiar substance possessing the capacity of producing the phenomena we wish to explain, we still resort to this old habit where mental events are concerned. The mind 'stuff' or 'substance' is a conception formed in analogy to the different kinds of matter supposedly responsible for the different kinds of material phenomena. It is, to use an old term in its literal sense, the result of a 'hylomorphic' manner of thinking. Yet in whatever manner we define substance, to think of mind as a substance is to ascribe to mental events some attributes for whose existence we have no evidence and which we postulate solely on the analogy of what we know of material phenomena.<sup>[8]</sup>
+<br>
+
+[8] This seems to me to be true in spite of the efforts of C. D. Broad, 1925, to give 'substance' a meaning independent of its material connotations. On the mind substance theory see now G. Ryle, 1949.
+<br>
+
+<details>
+<summary></summary>
+一个好奇的事实是，虽然通常在自然领域，我们不再把识别出一种具有产生我们希望解释的某些现象的能力的特殊物质，作为一种充分的解释，但是，当涉及心理事件的时候，我们将仍然借助于这个老的习惯。所形成的心智“材料”或“物质”概念，类似于假设的导致不同种类的物理现象的不同种类的物质。这是“身心二元论（hylomorphic）”的思考方式的结果（这里是按照“身心二元论”的字面意思或本义来使用这个老的术语）。然而不管我们以何种方式界定物质，把心智当作一种物质，就是给予心理事件某些属性，而对于这些属性的存在，我们并没有证据，我们只是按照类似于我们了解到的关于物质现象的属性而假定这些属性<sup>[8]</sup>。
+<br><br>
+[8] 尽管C. D. Broad（1925年）努力给“物质”一个独立于它的物质内涵的意义，这对我来说，好像是真实的。关于心灵物质的理论，现在见G. Ryle，1949年。
+</details>
+<br><br>
+
+8.43. In the strict sense of the terms employed an account of mental phenomena which avoids the conception of a distinct mental substance is therefore the opposite of materialistic, because it does not attribute to mind any property which we derive from our acquaintance with matter. In being content to regard mind as a peculiar order of events, different from the order of events which we encounter in the physical world, but determined by the same kind of forces as those that rule in that world, it is indeed the only theory which is not materialistic.<sup>[9]</sup>
+<br>
+
+[9] Cf, N. Metzger, 1941, p. 23: 'Diese, im eigentlich Sinn "materialistische" Auffassung... lebt in der Psychologie bis an die Schwelle unserer Zeit fort: in der Alltagspsychologie in der kaum ausrottbaren Ansicht von der Seele als zweitem, stoflichen Etwas, das mit dem Körper während des Lebens "verbunden sei", in ihm wohne...'
+<br>
+
+<details>
+<summary></summary>
+因此，就所采用术语的严格意义而言，避免使用独特心理物质的观念来解释心理现象，是反唯物主义的，因为它不把我们从所熟知的事物那里得到的任何属性归于心智。主张把心智看作一个事件的特定秩序，这个秩序不同于我们在物质世界所遇到的事件的秩序，但决定它的力量，又和统治物质世界的力量相同，这样一个解释的确是唯一非唯物主义的理论<sup>[9]</sup>。
+<br><br>
+[9] 参阅N. Metzger，1941 年，第23页：“事实上，从‘唯物主义者’观点上看来，这……在心理学上仍然是当前时代的一个障碍：在大众心理学当中，这几乎是一个根深蒂固的观点，即，物质是第一位的，心灵第二位，它存在于人体内，并与个体生命紧紧‘相连’……”
+</details>
+<br><br>
+
+8.44. Superficially there may seem to exist a closer connexion between the theory presented here and the so-called 'double aspect theories' of the relations between mind and body. To scribe our theory as such, however, would be misleading. What could be regarded as the 'physical aspect' of this double-faced entity would not be the individual neural processes but only the complete order of all these processes; but this order, if we knew it in full, would then not be another aspect of what we know as mind but would be mind itself. We cannot directly observe how this order is formed by its physical elements, but can only infer it. But if we could complete the theoretical reconstruction of this order from its elements and then disregard all the properties of the elements which are not relevant to the existence of this order as a whole, we should have a complete description of the order we call mind—just as in describing a machine we can disregard many properties of its parts, such as their colour, and consider only those which are essential to the functioning of the machine as a whole. (Cf. 2.28–2.30.)
+<br>
+
+<details>
+<summary></summary>
+表面上，这里陈述的理论和所谓的大脑和身体关系的“两面论（double aspect theories）”之间，似乎存在着一个比较紧密的联结。然而，如此标记我们的理论是令人误解的。那些被认为是这一双面体的“物理面”的东西不是一些单个的神经过程，而仅是所有这些过程的完整的秩序，但是，这种秩序，如果我们完全了解过它，将不会是我们所知的心智的另一方面，而是心智本身。我们不能直接观察这一秩序怎样由它的物理元素形成，而是只能推测它。但是，如果我们能通过它的元素完成这一秩序的理论重构，然后忽视所有与这个秩序作为一个整体存在无关的元素的特性，我们应该拥有一个我们称作心智的秩序的完整描述——就像在描述一个机器，我们能忽视它组成部件的许多特性，比如它们的颜色，只考虑机器作为一个整体运行的必要的部件属性（见2.28～2.30）。
+</details>
+<br><br>
+
+8.45. This order which we call mind is thus the order prevailing in a particular part of the physical universe—that part of it which is ourselves. It is an order which we 'know' in a way which is different from the manner in which we know the order of the physical universe around us. What we have tried to do here is to show that the same kind of regularities which we have learnt to discover in the world around us are in principle also capable of building up an order like that constituting our mind. That such a kind of sub-order can be formed within that order which we have discovered in the external universe does not yet mean, however, that we must be able to explain how the particular order which constitutes our mind is placed in that more comprehensive order. In order to achieve this it would be necessary to construct, with special reference to the human mind, a detailed reproduction of the model-object relation which it involves such as we have sketched schematically before in order to illustrate the general principle (5.77–5.91).
+<br>
+
+<details>
+<summary></summary>
+于是，我们称为心智的这种秩序，是一种在物质宇宙的一个特定部分中占优势的秩序——那个特定的部分就是我们自己。这种秩序，需要通过某种不同于我们认识我们周围物理宇宙秩序的方式来“认识”。这里我们试图做的是说明，那些我们在周围世界中己经学会发现的同样种类的规律性，在原则上，也能够建立起一个像组成我们心智秩序那样的秩序。这种亚秩序（sub-order）能够形成于我们在外部世界中发现的秩序中，这仍不意味着我们必然能够解释，构成我们心智的特定秩序是如何被放置在那个更全面秩序中的。为了取得这一点，有必要特别参照人类的心智，构建一个关于模型-对象（model-object）关系的详细的复制品，这涉及我们曾经为了阐述一般性的原理而已经概要地描述过的内容 见5.77〜5.91）。
+</details>
+<br><br>
+
+8.46. While our theory leads us to deny any ultimate dualism of the forces governing the realms of mind and that of the physical world respectively, it forces us at the same time to recognize that for practical purposes we shall always have to adopt a dualistic view. It does this by showing that any explanation of mental phenomena which we can hope ever to attain cannot be sufficient to 'unify' all our knowledge, in the sense that we should become able to substitute statements about particular physical events (or classes of physical events) for statements about mental events without thereby changing the meaning of the statement.
+<br>
+
+<details>
+<summary></summary>
+尽管我们的理论使我们否定任何分别统治心智和物理世界的力量的根本的二元主义，然而，它同时促使我们认识到，出于实用目的，我们将不得不一直采用二元论者的观点。我们的理论所采用的二元论观点表现为，我们不断希望得到的、任何关于心理现象的解释，还不足以“统一”我们所有的知识，因为，我们不能够做到用关于一些特定物理事件（或物理事件类）的陈述，替换关于心理事件的陈述，而且不改变陈述的意思（译注：根据一元论的观点，所有的知识是统一的，关于物理事件的陈述与关于心理事件的陈述是可以互换的）。
+</details>
+<br><br>
+
+8.47. In this specific sense we shall never be able to bridge the gap between physical and mental phenomena; and for practical purposes, including in this the procedure appropriate to the different sciences, we shall permanently have to be content with a dualistic view of the world. This, however, raises a further problem which must be more systematically considered in the remaining sections of this chapter.
+<br>
+
+<details>
+<summary></summary>
+在这种特定的意义下，我们将不能连接起物理和心理现象的口，并且，出于一些实用目的，在这其中（译注：在这两者之间的缺口）采纳适合于不同科学的步骤，我们将不得不永远满足于一个二元论的世界观。然而，这又引起了一个更进一步的问题，这一问题必须在这一章剩余的章节更系统地加以考虑。
 </details>
 <br><br>
