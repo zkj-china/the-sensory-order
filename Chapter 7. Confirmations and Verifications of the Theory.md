@@ -197,7 +197,7 @@
 
 <details>
 <summary></summary>
-同样的情形发生在沿着这条思路发展起来的关于思维的一组理论上，Erdmann、Dodge、Henning和Schumann等人的表征心理学（reproduktionspsychologie），这些理论强调“残余（residua）”决定感觉质，这跟我们的立场很接近，但是仍然从来没有停止过在“刺激的成分”“残余的成分”之间的区分，而前者仍然是对应于感觉的“纯核”。[11]
+同样的情形发生在沿着这条思路发展起来的关于思维的一组理论上，Erdmann、Dodge、Henning和Schumann等人的表征心理学（reproduktionspsychologie），这些理论强调“残余（residua）”决定感觉质，这跟我们的立场很接近，但是仍然从来没有停止过在“刺激的成分”“残余的成分”之间的区分，而前者仍然是对应于感觉的“纯核”。<sup>[11]</sup>
 <br><br>
 [11] B. Erdmann，1886年，1907年，特别是1920的第7页、第16页、第18页、第63页至第64页、第74页至第75页和第127页；R. Dodge，1931年的第126页；H. Henning，1917年的第198页，1924年的第303页至第304 页；F. Schumann，1908年的第二部分的第19页，1922年的第207页至第216页。或许值得提到的是，这个观点的最充分的阐释，Erdmann’s Reproduktions-psychologie，在同年出现，1920年，当时本理论的初稿已经完成。
 </details>
