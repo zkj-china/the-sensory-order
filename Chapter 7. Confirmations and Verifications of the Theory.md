@@ -253,3 +253,213 @@
 最后，我们或许要再一次提到，在这个理论框架内，那些是心理的而非有意识事件的概念，就我们所知，首次获得了一个明确的意义。结果，它为那些各种的无意识理论所证明为一些永久性知识贡献的任何东西，提供了一个系统性的地位。
 </details>
 <br><br>
+
+## 3. New Experiments Suggested
+
+<details>
+<summary></summary>
+建议进行的新实验
+</details>
+<br><br>
+
+7.19. The theory developed here is not the kind which one could hope to confirm or refute by a single crucial experiment. Its value ought to show itself rather in suggesting new directions in which experimental work should produce interesting results. The main thesis for which one may hope to find experimental confirmation is that the sensory qualities can be changed by the acquisition of new connexions between sensory impulses. If this central contention is correct it should in principle be possible both, to attach conscious sensory qualities to sensory impulses which before carried no conscious values, and to create discriminations between such impulses which before caused undistinguishable sensations. It should even be possible to create altogether new sensory qualities which have never been experienced before.
+<br>
+
+<details>
+<summary></summary>
+这里所发展的理论，不是那种可以通过一个判决性实验来确证或证伪的理论。它的价值在于，为产生有趣结果的实验提供新的方向。一个可能通过实验证实的主要论点是：感觉质可以通过在感觉脉冲之间新联结的获得来改变。如果这个中心论点是正确的，那么在原则上有可能的，将有意识的感觉质，连接到从前不带有任何有意识含义（conscious value）的感觉脉冲上，并且，在从前感觉不到差异的、这样一些脉冲之间建立区分（译注：由于有意识感觉质被连接到了这些从前不具有意识含义的感觉脉冲上，这些脉冲之间可以通过意识脉冲来区分）。甚至创造之前从来没有经验过的全新的感觉质也是可能的。
+</details>
+<br><br>
+
+7.20. There exists a great deal of evidence that the capacities for sensory discrimination can be greatly developed by practice. The greatly heightened capacities for tactual, auditory and olfactory discrimination often acquired by the blind,<sup>[15]</sup> the development of taste, smell, vision and touch by the professional tasters and samplers of wine,<sup>[16]</sup> spirits, tobacco, chocolate, perfumes, wool,<sup>[17]</sup> cheese,<sup>[18]</sup> and the like, the development of the sense of smell by some doctors and chemists,<sup>[19]</sup> of the auditory sense of musicians<sup>[20]</sup>, and of the colour sense of artists and dyers<sup>[21]</sup> are familiar, although quite inadequately studied, examples.
+<br>
+
+[15] In addition to such older studies as the classic investigation of J. N. Czermak, 1855, and the more recent works of J. T. Williams, 1922, and M. von Senden, 1932, see the recent summary by E. von Skramlik, 1937, p. 173, which seems to show that the predominant evidence is against the contrary results obtained by some investigators.
+<br>
+
+[16] H. Henning, 1924, p. 55.
+<br>
+
+[17] H. Binns, 1926.
+<br>
+
+[18] G. W. S. Blair and F. M. V. Coppen, 1939.
+<br>
+
+[19] R. W. Moncrieff, 1942, pp. 9, 76.
+<br>
+
+[20] F. L. Dimmick, 1946, p. 19.
+<br>
+
+[21] E. G. Boring, 1942, pp. 339–340.
+<br>
+
+<details>
+<summary></summary>
+大量的证据表明，区分感觉能力可以通过实践得到极大发展。盲人经常在触觉、听觉和嗅觉方面有显著的增强<sup>[15]</sup> 味觉、嗅觉、视觉及触觉在一些职业的品尝师和样品检查员那里得到很大发展，如葡萄酒<sup>[16]</sup>、白酒、烟草、巧克力、香水、羊毛<sup>[17]</sup>、奶酪<sup>[18]</sup> 等行业的品尝师和检查员，医生和药剂师发达的嗅觉<sup>[19]</sup>，音乐家发达的听觉<sup>[20]</sup>、画家和染色工的色感<sup>[21]</sup>，这些都是熟悉的例子，尽管还没有得到充分的研究。
+<br><br>
+[15] 除去这类早期由J. N. Czermark（1855年）进行的经典调查研究，以及许多近期的作品，如J.  T.  Willianms，1922年和M. von Senden，1932年，可以看近期由E. von Skramilk于1937年在第173页写的总结，这似乎表明：主要的证据反对一些调查获取的相反的结果。
+<br><br>
+[16] H. Henning，1924年，第55页。
+<br><br>
+[17] H. Binns，1926年。
+<br><br>
+[18] G. W. S. Blair和F. M. V. Coppen，1939年。
+<br><br>
+[19] R. W. Moncrieff，1942年，第9页，第76页。
+<br><br>
+[20] F. L. Diminick，1946年，第19页。
+<br><br>
+[21] E. G. Boring，1942年，第339-340页。
+</details>
+<br><br>
+
+7.21. In more recent times, largely under the influence of the gestalt school, the effect of experience and practice on what has come to be known as 'perceptual organization' has received a good deal of attention. It appears to have been established beyond doubt that the perception of the various configurations and complexes can be profoundly altered by experience.<sup>[22]</sup> But although this fact is closely connected with our problem, and (if the belief, held both by the gestalt school and ourselves, is correct, that there is no real difference between sensation and perception) goes far to make the variability of even the most elementary sensory qualities probable, it does not directly confirm that the latter is the case.
+<br>
+
+[22] K. W. Braly, 1933; R. W. Leeper, 1935; K. Duncker, 1939.
+<br>
+
+<details>
+<summary></summary>
+在更近的时期，很大程度上由于格式塔学派的影响，经验和实践对于所谓的“知觉组织（perceptual organization）”的效应得到了很多重视。看来已经无疑问的是，对多种完形（configuration）和复合体（complexes）的感知可以被经验深刻地改变。<sup>[22]</sup> 尽管这个事实同我们的问题密切联系着，并且（如果格式塔学派和我们的理论所持有的信念是正确的话，在感觉（sensation）和知觉（perception）之间其实没有真正的区别）扩展到甚至连最基本的感觉质的可变性都是有可能实现的，但是它（译注：上述完形或复合体的感知可以为经验所改变的事实）并不能直接证明后一种情况（译注：最基本的感觉质受到经验的改变）是可行的。
+<br><br>
+[22] K. W. Braly，1933年，R. W. Leeper，1935年，K. Duncker，1939年。
+</details>
+<br><br>
+
+7.22. Most of this discussion of sensory organization—not excluding much of the work of the gestalt school, in spite of its fight against the 'constancy assumption'—however, still suffers from an underlying belief that this problem is one of how given sensations become 'organized', as if there could be unorganized sensory data, something like W. James's 'blooming buzzing confusion' in the mind of the newly born, and that it is these initial fixed sense data which perception organizes in a pattern.<sup>[23]</sup> These remnants of the old 'mosaic theory' which still pervade the discussion cannot be finally eliminated until it is realized that sensory organization and the determination of the individual qualities are one and the same problem.
+<br>
+
+[23] As R. S. Woodworth rightly points out with regard to form perception (1938, p. 624), 'the empiricist theory aims to get along with a minimum number of concepts: it uses only the concept of a pure mosaic of elementary sensation and the concept of associations established by experience. To the associations are assigned the functions (*a*) of combining the elements into forms and (*b*) of giving objective meaning to these forms.
+<br>
+
+<details>
+<summary></summary>
+然而，多数关于感觉的组织（sensory organization）的讨论——不排除格式塔学派的很多工作，尽管它们是反对“恒定假设”（constancy assumption）的——仍然受到这样一个根本信念的损害，那就是：感觉的组织问题是一个关于给定的感觉（sensation）怎样“被组织起来”的问题，就好像存在着没有得到组织的感觉材料（sensory data），某种如James的“密集嘈杂的混乱”（blooming buzzing confusion）那样的东西存在于新生儿的心智中，正是这些初始的固定的感官材料，被知觉（perception）组织为某种模式。<sup>[23]</sup> 这种在讨论中仍然盛行的老的“马赛克理论”的残余，在认识到感觉的组织和单个感觉质的决定都是一件事并且是一个同样的问题之前，不能最终得到消除。
+<br><br>
+[23] 由于R.S. Woodwortn正确地指出了关于形式的概念（1938年，第624 页），“经验主义理论的目标，就是需要最小数量的概念：它仅仅使用了基本感觉的一种纯马賽克概念和通过经验建立的联合概念。联合是具备以下功能：（a）能把要素结合成形式；（b）给予这些形式以客观意义”。
+</details>
+<br><br>
+
+7.23. Connected with the studies of the effect of experience on sensory organization are the known facts about the manner in which congenitally blind who by an operation have become able to see (and animals reared in darkness)<sup>[24]</sup>, learn to perceive visual objects. The ample material collected on this problem by Senden<sup>[25]</sup> shows clearly that at least the ordering of the individual sensations has to be gradually learnt, but also that apparently such persons are able from the first moment to distinguish colours. But as it appears that no completely blind person has ever gained vision in this manner<sup>[26]</sup> and that all those operated persons whose vision had been obstructed by cataract were, before the operation, able to distinguish shades of light and probably also colours, this information is of little direct use for our purpose.
+
+[24] A. H. Riesen, 1947.
+<br>
+
+[25] M. von Senden, 1932.
+<br>
+
+[26] J. B. Miner, 1905, p. 103.
+<br>
+
+<details>
+<summary></summary>
+同经验对感觉的组织的影响的研究相关的是，一些关于经过手术获得视觉的先天盲人（及在黑暗中饲养的动物）<sup>[24]</sup> 学会感知视觉对象的方式的已知事实。Senden<sup>[25]</sup> 在这个问题上收集的丰富材料清楚地表明，至少一些单个感觉的排序，必须是逐渐学会的，但同时也表明，似乎这样一些人从第一时刻就能分辦颜色。然而，因为，看来好像没有一个完全的盲人是通过这种方式<sup>[26]</sup> 获得视觉的，以及那些通过白内障手术复明的人，术前就能够辨别光线的明暗甚至颜色，因而，这些信息对于我们的目的来说直接用处不大。
+<br><br>
+[24] A. H. Riesen，1947年。
+<br><br>
+[25] M. von Senden，1932年。
+<br><br>
+[26] J. B. Miner，1905年第103页。
+</details>
+<br><br>
+
+7.24. Perhaps the most significant experimental findings in this field are the extensive investigations of Stratton, Ewert and, more recently, Erismann on the effect of the prolonged wearing of various kinds of spectacles which either invert or distort vision,<sup>[27]</sup> and the corresponding experiments by P. T. Young with the 'pseudo-phone', an apparatus which effects an acoustical transposition of sound between the two ears.<sup>[28]</sup> All these experiments show that the significance or position of different stimuli of one modality relative to stimuli of another modality can be altered if they are regularly made to occur in a new combination.
+<br>
+
+[27] G. M. Stratton, 1897; P. H. Ewert, 1930 and 1936; T. Erismann, 1948.
+<br>
+
+[28] P. T. Young, 1928.
+<br>
+
+<details>
+<summary></summary>
+或许在这个领域最重要的实验发现是Stratton、Ewert和更近期的Erismann等人在延长佩戴不同种类的眼镜的效果方面的广泛研究（这些眼镜要么引起视觉的颠倒，要么扭曲视觉<sup>[27]</sup>），以及 Young所做的对应的实验“伪耳机”（psedu-phone）（一种影响两耳之间进行声音的听觉调换的装置<sup>[28]</sup>）。所有这些实验表明，一个模块的不同刺激的意义或者位置，与另一个模块的刺激的关系，可以被改变，如果它们（译注：两个模块的刺激）被有规律地安排以新的组合方式发生的话。
+<br><br>
+[27] G. M. Stratton，1897年；P. H. Ewert，1930年和1936年，T. Erismann，1948年。
+<br><br>
+[28] P. T. Young，1928年。
+</details>
+<br><br>
+
+7.25. The older treatises on psychology contain a good deal of discussion on the effect of practice on sensory discrimination. William James, e.g. in a section headed 'the improvement of discrimination by practice' even explicitly mentions as the first cause 'which we can see at work whenever experience improves discrimination' the fact that 'the terms whose difference comes to be felt contract disparate associates and these help to draw them apart'.<sup>[29]</sup>
+<br>
+
+[29] W. James, 1890, I, pp. 508, 510. For other similar earlier references *see* O. Külpe 1895, pp.42,302, 340; L. J. Martin and G. E. Müller, 1899, pp. 128ff; E. B. Titchener, 1905 I, ii, p. 57; E. L. Thorndike, 1913, p. 152; F. Krueger, 1915, pp. 95–96; J. von Kries, 1923, p. 144. The explicit and categorical denial of any improvement of the capacity of sensing, or sensory acuity, by H. L. Kingsley, 1946, p. 265, is rather exceptional and apparently based on as little precise information as the prevalent contrary view.
+<br>
+
+<details>
+<summary></summary>
+心理学较早期的论文，包含了关于练习对于感觉区分的效应的大量讨论。例如，William James在一段题为“通过练习改进了辨别”的部分里，甚至明确地将如下事实当作“任何时候经验改进了辨别，我们都将看到其发挥作用的”的第一原因：“将要被感知其差异的术语（概念）（terms）与全然不同的伴随物结对，这有助于把这些术语（概念）区分开。”<sup>[29]</sup>
+<br><br>
+[29] W. James，1895年，第一部分的第508页和第510页。对于其他相似的早期参考查看 O. Kulpe 1895年，第42页、第302页和第340页：L. J. Martin and G. E. Muller，1899年，第128页：E. B. Titchener，1905年，第一章第二部分的第57页；E. L. Thorndike，1913年，第152页；F. Krueger，1915年、第95页和第96页；J. von Kries，1923年，第144页。H. L. Kingsley（1946年，第265页）对感觉能力或者感觉的敏锐所作的、明确地和直截了当地否定，是相当例外的，并且显然和普遍的反对观点一样，基于几乎不准确的信息。
+</details>
+<br><br>
+
+7.26. Little systematic work, however, has been done on this problem and even the meaning of the concept of practice as applied to sensory discrimination, and of the conception of new or improved discriminations, has been left somewhat obscure. Indeed the older psychologists who paid at least some attention to the effect of practice in this connexion, were inclined to regard it mainly as a nuisance, an effect which had to be eliminated before serious experimental work could start, rather than as a phenomenon which deserved investigation for its own sake.
+<br>
+
+<details>
+<summary></summary>
+然而，在这个问题上却几乎没有做什么系统性的工作，甚至当应用于感觉的区分时练习（practice）这个概念的含义，以及新的或改进后的区分（discriminations）这个概念的含义，都还是有些模糊的。的确，对这种背景下练习的效应至少给予一定关注的老心理学家们，倾向于将其认为是一种令人讨厌的效应，当严肃的实验工作可以开始之前必须予以消除，而不认为其本身就是一种值得研究的一种现象。
+</details>
+<br><br>
+
+7.27. The earliest and for a long time the only systematic experiments in these fields were those performed nearly a hundred years ago by A. W. Volkmann<sup>[30]</sup> on the effect of practice on the threshold for discrimination between two neighbouring points on the skin. Later experiments<sup>[31]</sup> have amply confirmed his findings that not only these thresholds could be decreased by short practice by as much as from 50 mm. to 0.5 mm., but also that practice with such tactual stimuli on a part of the skin on one side of the body would similarly decrease the threshold for discrimination between symmetrically corresponding points on the other side of the body.
+<br>
+
+[30] A. W. Volkmann, 1858.
+<br>
+
+[31] See V. Henri, 1898, and the summary of the work of F. B. Dressler, G. A. Tawney, and L. Solomons in C. L. Friedline, 1918.
+<br>
+
+<details>
+<summary></summary>
+这些领域最早并且在很长时间内也是唯一的系统性实验，是那些几乎在一百年前由A. W. Volkmann<sup>[30]</sup> 所做的对于皮肤上两个相邻的点区分阈值的练习效果的实验（译注：皮肤上的区分阈值是指皮肤上仍然感觉为两点之间的最小距离）。后来的实验<sup>[31]</sup> 充分地证实了他的发现，即不仅短期的练习可以把这一阈值从50毫米降低到0.5毫米，而且在身体一侧的一部分皮肤上的触觉刺激的练习，也可以类似地降低身体另一侧对称的对应点之间的区分阈值。
+<br><br>
+[30] A. W. Volkmann，1858年。
+<br><br>
+[31] 查阅V. Henri，1898年，以及在 C. L. Friedline，1918年中关于F. B. Dressler、G. A. Tawney和L. Solomons的著作总结。
+</details>
+<br><br>
+
+7.28. Almost the only systematic work done in this field in more recent times are a number of somewhat inconclusive studies on the effect of practice on pitch discrimination in hearing, conducted by various students interested mainly in musical education.<sup>[32]</sup> These studies are not very helpful for our purpose because they addressed themselves in the main to the question whether practice would improve discrimination, rather than to the problem of the conditions under which it would do so. The one significant point which emerges is that it seems to be generally true that no mere repetition but only knowledge of results of the attempts to discriminate will lead to an improvement of discrimination.
+<br>
+
+[32] H. T. Moore, 1914; J. F. Humes, 1930; A. A. Capurso, 1934; E. Connette, 1941; C. H. Wedell, 1945; R. Wyatt, 1945; B. L. Ricker, 1946.
+<br>
+
+<details>
+<summary></summary>
+在较近的时期，该领域中几乎仅有的系统性工作，是一些主要对于音乐教育有兴趣的各种研究者所做的、关于练习在听觉辨认音调方面的效果的大量的有些非结论性研究。<sup>[32]</sup> 这些研究对我们的目的来说帮助不大，因为它们重点放在解决练习是否能提高区分度的问题上，而不是在什么条件下有这种作用的问题。从中出现的一个重要的观点是，不仅是重复，而且是知晓某些区分试验的结果，将导致了区分的改进，这似乎一般都是成立的。
+<br><br>
+[32] H. T. Moore，1914年；J. F. Humes，1930年；A. A. Capurso，1934年；E. Connette，1941年；C. H. Wedell，1945年；R. Wyatt，1945年；B. L. Ricker，1946年。
+</details>
+<br><br>
+
+7.29. This unsatisfactory state of knowledge of the whole subject is probably in a great measure due to the uncertain meaning of the concept of practice when applied to these problems. Although this meaning is usually taken (and sometimes explicitly said<sup>[33]</sup>) to be obvious, it is by no means clear that the sense of improving an existing 'capacity' by repeated exercise, which is probably roughly what is meant by the effect of practice in other fields, fits the case of sensory discrimination.
+<br>
+
+[33] E.g., B. J. Underwood, 1949, p. 118.
+<br>
+
+<details>
+<summary></summary>
+整个主题上这种令人不满意的知识状态，或许在很大程度上是因为，当练习被应用于这些问题时练习这个概念具有不确定的意义。尽管经常采纳（有时明确地说出<sup>[33]</sup>）的这种练习意义是明显的，但是，决不清楚，通过重复练习来提高一种现有的“能力”的判断力（这可能大致是练习在其他领域的效果所意味着的），是否适合感官区分的情形。
+<br><br>
+[33] 比如B. J. Underwood，1949年，第118页。
+</details>
+<br><br>
+
+7.30. There is little difficulty about understanding why the repetition of any particular series of movements should enable us to perform them afterwards more quickly, surely, smoothly or otherwise more efficiently. But there seems to be no similar obvious reason why any number of attempts to distinguish between two stimuli which we have not been able to distinguish before should teach us to do so. The whole approach to the problem seems still to be determined by the rather meaningless conception that these different sensations are always 'there' in some concealed sense, and that the problem is merely to learn to notice these 'unnoticed' sensations which are assumed to be necessarily and invariably coupled with the sensory impulse.
+<br>
+
+<details>
+<summary></summary>
+要理解为什么任何特定系列动作的重复，可以让我们后来做得更快、更稳定、更流畅，或者用另一种方式说，更有效，这并没有什么困难。但是好像没有类似的明显理由认为，为什么之前我们无法区分的两种刺激，通过数次尝试过后，我们能学会对它们进行区分。对于该问题的整个思路，似乎还是被那种相当无意义的观念所决定，即在某种隐匿的意义上，这些不同的感觉总是“在那儿”，并且，问题只不过是学会注意这些“过去没注意到”的感觉，而这些感觉被假定是必须且总是同感觉脉冲相伴随的。
+</details>
+<br><br>
