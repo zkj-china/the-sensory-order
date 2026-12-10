@@ -558,3 +558,137 @@
 在所有这些例子中，实验的任务将是弄清楚，我们是否能觉察到以前没有意识到的一些特定感觉脉冲，或者是否一些感觉脉冲能被给予不同于别的同样脉冲的独特的质的意义（而以前这些脉冲同别的同样脉冲是不可区分的），这可能可以通过将截然不同一套联结（不同于别的同样脉冲上附着的联结）附着到这些脉冲上来实现。
 </details>
 <br><br>
+
+7.41. It would seem that in any such experiments we must be able to rely on verbal reports of the subject and that therefore animal experiments cannot be used for our purpose. It would be necessary to ascertain before experiments start that the subject is either unaware of the stimulus or unaware of any qualitative difference between the effects of different stimuli. And although we can teach animals to discriminate between stimuli with respect to certain responses, it would be impossible to decide whether an animal has merely learnt to attach a new response to distinct sensations which it perceived before, or whether it has acquired a new capacity for discrimination. Considering the difficulty of merely ascertaining, e.g, whether particular animals possess colour vision or not,<sup>[35]</sup> it would seem that animal experiments must be ruled out in this connexion.
+<br>
+
+[35] G. L. Walls, 1942, p. 472.
+<br>
+
+<details>
+<summary></summary>
+看来在任何这样的试验中，我们必须要能够依赖于被试对象的口头报告，因此动物实验就不能用于我们的目的。在实验开始之前，有必要确定，被试对象没有意识到刺激，或者没有意识到不同刺激的效果之间的任何感觉质的差异。而且，尽管我们可以教动物作出某些反应以区分不同的刺激，还是不可能确定，动物是否仅仅学会在它以前就感知到的不同感觉上面，附加了一种新的反应，或者它是否获得了一种新的辨别能力。考虑到仅仅弄清楚，比如说，特定的动物是否拥有颜色视觉这样的困难<sup>[35]</sup>，动物实验在这种情形下似乎必须被排除在外。
+<br><br>
+[35] G. L. Walls，1942年，第472页。
+</details>
+<br><br>
+
+7.42. With human subjects the chances of successful experiments on these lines probably differ greatly between the different sense modalities. With a sense as highly developed and as fully used in humans as sight, practice in most instances probably has been carried to a point where a definite order has been so deeply engrained that it would at least take very long to obtain any results. It should be noted, however, that as von Kries has pointed out,<sup>[36]</sup> in another sense this most highly developed of human sensory capacities is the most imperfect of the senses: the correspondence between physical differences between the stimuli and the differences between the sensory qualities is probably less close here than it is with other senses. Every colour can be produced by a great variety of mixtures of wave lengths in addition to (in most instances) a monochromatic (homogeneous) light. We do not know whether this equivalence of various combinations of stimuli is determined by a peripheral (i.e. receptor) or by a central mechanism. If the latter were the case, it should not be impossible to learn to see as different colours different mixtures of light waves which initially appear to be indistinguishable.
+<br>
+
+[36] J. von Kries, 1923, p. 80.
+<br>
+
+<details>
+<summary></summary>
+至于人类被试，在这些路线上试验成功的机会，可能在不同的感觉模块之间存在有极大的差别。像视觉这样高度发达的并被人类充分使用的感觉，多数情况下练习可能已经被进行到这样一点，即一种确定的秩序已经根深蒂固，至少需要花费很长时间才能获得任何实验结果。然而应当注意到，正如von Kries曾经指出的那样<sup>[36]</sup>，在另一种意义上，这个最高度发达的人类感觉能力，是最不完善的感觉：在这里（在视觉方面）刺激的物理差异和感觉质的差异之间的对应，可能不如跟在其他感觉那里的对应紧密。包括（在多数情况下）单色光（均匀的同质的）在内，每一种颜色，都可以由不同波长的许多不同种类的混合所产生。我们不知道刺激的不同组合的这种等效性，是由外周机制（比如接收器）还是中枢机制决定的。如果是后者，则学习去把原本看似不可区分的光波的不同组合区分为不同颜色，这并非是不可能的。
+<br><br>
+[36] J. von Keris，1923年，第745页。
+</details>
+<br><br>
+
+7.43. Better chances of experimental results exist probably in the less practised sense modalities, particularly those, such as the human sense of smell, of which in an earlier state of development man made greater use than he does in civilized life, and where the physiological capacities of distinguishing between different stimuli is probably much greater than that which we use. It has been pointed out by a competent observer that in this field 'the influence of practice is so enormous, particularly in the beginning, that some people require on the second day of experimentation only small fractions of the threshold values necessary on the first day, and that they then easily solve qualitative analyses which on the previous day seemed impossible to them.<sup>[37]</sup>
+<br>
+
+[37] H. Henning, 1927, p. 745.
+<br>
+
+<details>
+<summary></summary>
+取得更好的试验结果的机会，可能存在于那些较少得到练习的感觉模块，尤其是，比如说，人类的嗅觉，在人类发展早期状态下使用的，比在文明生活中要更多些，其区分不同刺激的生理能力比我们现在使用的可能多得多的。一位有能力的研究者已经指出，在这个领域“练习的影响是如此之大，特别在开始的时候，以至于一些人在接受试验的第二天的阈值，仅仅是第一天要求的阈值的一小部分，然后他们能轻易地解决在他们头天看来是不可能解决的定性分析问题”<sup>[37]</sup>。
+<br><br>
+[37] H. Henning，1927年，第745页。
+</details>
+<br><br>
+
+7.44. As against this advantage of the relative unpractised state of olfaction in civilized men, and the consequent high degree of educability of this sense, stands our ignorance of the nature of the proximal stimuli<sup>[38]</sup> and of the differential sensitivity of the receptor organs for these stimuli. We shall nevertheless outline the kind of experiments which might be attempted with respect to this sense as the one which seems on the whole to be the most promising one for our purposes.
+<br>
+
+[38] See, however, the reports on recent work by L. H. Beck and W. H. Miles, 1947.
+<br>
+
+<details>
+<summary></summary>
+文明人相对较少得到锻炼的嗅觉，从而使这个感觉具有很高的可训练性，与这种优势相对的是，我们不知晓近端刺激（proximal stimuli）<sup>[38]</sup> 的性质及感受器官对这些刺激的不同敏感性。不过，我们还是要概述一些试验的类型，这种关于这种感官的试验，似乎是在总体上作为对我们的目的来说最有希望的试验。
+<br><br>
+[38] 参阅L. H. Beck 和W. H. Miles最近工作的报告（1947年）。
+</details>
+<br><br>
+
+7.45. The task of the experiment would be to attempt to attach to originally undiscriminated stimuli as many distinct connexions with other sensory stimuli and emotional states as possible. That such intersensory associations can be created has, of course, been demonstrated by the recent work on sensory conditioning.<sup>[39]</sup> The problem is whether by attaching such distinct associations to initially indistinguishable stimuli new discriminations can be created.
+<br>
+
+[39] W. J. Brogden, 1939, etc.
+<br>
+
+<details>
+<summary></summary>
+试验的任务是，试图在原本没有区别的刺激之上，附加尽可能多的、有差别的其他感觉刺激联系和情感状态联系。当然，这样一种跨感官联合可以被创造出来，已经由最近的在感觉调节方面的研究所证明了。<sup>[39]</sup> 问题是，通过将这样有差别的联合，附加到原先不能分辨的刺激上，是否能够产生新的区分。
+<br><br>
+[39] W. J. Brogden，1939年，等。
+</details>
+<br><br>
+
+7.46. Experiments had probably best start with stimuli which highly practised persons are known to distinguish, but which to an unpractised person are undistinguishable. The points to be ascertained would be not only whether by repeated exposure to the stimuli people can be taught to discriminate between them, but whether this process is considerably speeded up if the different stimuli are made to act under completely different accompanying circumstances. This implies of course the necessity of parallel control experiments in which the conditions under which the two stimuli act are the same.
+<br>
+
+<details>
+<summary></summary>
+实验可能最好从“熟练者”知道区分而生手无法区分的一些刺激开始。将要弄清楚的不仅仅是，重复暴露在刺激之下，能否教会人们对这些刺激做区分，而且如果不同的刺激被安排在完全不同的伴随情境下进行作用的话，这个过程是否能够被十分显著地加快。这当然意味着平行控制实验的必要性，在此类实验中两个刺激发挥作用外部条件是一样的。
+</details>
+<br><br>
+
+7.47. For such experiments it would be desirable to alter the whole surroundings and the state of the organism in which the different stimuli were made to act: one of two stimuli might, e.g., be made to act regularly at a particular time of the day (say on awakening in the morning) so that it always coincided with the same phase of the rhythm of the body, in a state of restedness, warmth and inactivity, immediately preceding food and in combinations with a constant combination of colours, tones, etc., while the other stimulus should as regularly be made to act in circumstances which were in all respects different from those just described: say in the late afternoon, out of doors, in a state of considerable activity and exhilaration, nervous excitement, cold and hunger and in combination with an altogether different set of visual and auditory perceptions.
+<br>
+
+<details>
+<summary></summary>
+为了这样的实验，最好能够改变刺激发挥作用所处的整个周遭环境及有机体的状态：两个刺激中的一个，比如说，可能在一天的一个特定时间，规律地发挥作用（比如早晨醒来），因而它总是同身体节律的相同相位相符合，该刺激发生后，立即提供食物，并且刺激总是伴随着一个固定的颜色、音调等因素的组合。而此时身体处于一种休息、温暖和不活跃的状态中。另外一个刺激应当有规律地被安排在所有方面都和刚才描述的不同的情境起作用：比如在晚后晌、室外，以及身体处于相当活跃和愉快的、神经兴奋的、又冷又饿的状态下进行，而且总是伴随着一个完全不同的一套视觉和听觉感知。
+</details>
+<br><br>
+
+7.48. In using sensory associations to assist the discrimination between stimuli, care would have to be taken not to run counter to well-established synesthetic relations between the qualities of the different senses. The existence of such synesthetic relations between two scales or dimensions of different modalities might, however, well be used to transfer to the other the finer distinctions which the scale of the one modality possesses. Our inadequate knowledge of the character of the stimuli at present probably makes it impossible to use the technique of differential thresholds with regard to olfaction. But as between colours and tones, for instance, persons who have the capacity of colour hearing might well be tested on whether, by deliberately making connexions even closer, the greater capacity of discrimination which they possess in one sense can be transferred to the other.
+<br>
+
+<details>
+<summary></summary>
+在使用感觉的联合辅助刺激区分时，应当小心，不要同已经牢牢确立的不同感觉质之间的牵连感觉关系对着干。然而，不同模块的两个等级或者维度之间的这样一些牵连感觉关系（synesthetic relations）的存在，可以被很好地被用于把一个感觉模块的某个等级所拥有的、更细微的差别，转秘给其他感觉模块的等级。我们现阶段对刺激的性质的不充分的知识，使得针对嗅觉使用差别阈值（differential thresholds）技术，尚无可能。但是，就像在颜色和声音之间一样，有听色能力（capacity of colour hearing）的人，可以很好地被用来测试，通过有意地让两种感官的联结甚至更加紧密，他们在某一种感官上拥有的更强的区分能力，能否转移到其他感官上去。
+</details>
+<br><br>
+
+7.49. It is evident that such a technique for the education of the senses might prove to be of considerable practical importance and should thus be studied even apart from its theoretical significance. It is, of course, more than likely that in such attempts it will be found that the crude approach suggested here is inadequate and that, before much can be accomplished in this direction, much more knowledge about the nature of the sensory order, that is about the interrelations between the dimensions of the various sense modalities, will have to be acquired.
+<br>
+
+<details>
+<summary></summary>
+很明显，这样一种感觉训练的手段，可能被证明有相当大的实用价值，因而，甚至撇开其理论意义，也应当加以研究。当然，事实上，在这种努力中，将会发现这里所建议的粗糙的方法是不够的，并且，在这个方向上能取得大的成就之前，需要获得关于感觉秩序的本质（也就是关于各种不同感觉模块的维度之间的相互关系）的更多知识。
+</details>
+<br><br>
+
+7.50. In addition to such attempts to teach new discriminations between stimuli which were already consciously perceived but not distinguished, the possibility should not be overlooked of attaching conscious values to impulses which did not possess them before. In this connexion perhaps stimuli acting inside the body might offer the most interesting field, and the new techniques of deep heating would seem to open possibilities which ought to be explored. Also the possibility of extending the range of the more familiar senses in this manner should not be disregarded. Although the upper and lower limits of the visible spectrum and the range of audible sounds may well be true physiological limits determined by the nature of the receptor organs, they may in part be centrally determined, and in this case be alterable by training. The considerable inter-individual differences between these limits rather suggest that this may be so, and even such reports as that a blind person has acquired the capacity of smelling colours<sup>[40]</sup> should not be dismissed as altogether impossible.
+<br>
+
+[40] J. T. Wiliams, 1922, p. 1333. This deserves examination, especially in view of the recent conclusions of Beck and Miles concerning the radiation character of olfactory stimulation.
+<br>
+
+<details>
+<summary></summary>
+除了尝试训练人们学习区分那些原本被有意识地感知到、但不能区别的刺激外，有种可能性也不容忽视，即把一些意识的含义（conscious value）附加到从前没有这些含义的脉冲上。在这个背景下，或许作用于身体内部的刺激提供了最有趣的领域，深层加热（deep heating）新技术看来打开了一个应该探索的新可能性。并且，以这种方式，扩展更熟悉的感觉的范围的可能性，也不应被忽视。尽管，可见光谱的上下限，以及可听见的声音的范围，很可能是由感受器官的性质所决定的真实的生理极限，但它们也可能是部分由中枢决定的，那么在此情况下，它们是可以通过训练改变的。不同个人之间在这些极限方面相当大的差异，一定程度暗示，事实可能就是如此，甚至如一个盲人获得了嗅颜色<sup>[40]</sup> 的能力这样的报告，也不应被当作完全不可能而加以抛弃。
+<br><br>
+[40] J. T. Williams，1922年，第1333页。这值得检验，特别对于Beck和Miles在近期结论中关于嗅觉刺激的分散特点。
+</details>
+<br><br>
+
+7.51. It is not at all improbable that man possesses a considerable number of 'reflex senses', as the action of the semicircular canals in controlling balance has been aptly described,<sup>[41]</sup> a sensitivity of the body for certain specific stimuli to which a specific response is effected at lower levels, but which have not occurred with sufficient regularity in the company of particular other stimuli to give them a distinct conscious quality. In all such instances it might be possible to raise these impulses to a conscious level by deliberately attaching to them that characteristic following which they did not have occasion to acquire in natural surroundings.
+<br>
+
+[41] E. Cyon, quoted by E. G. Boring, 1942, p.544.
+<br>
+
+<details>
+<summary></summary>
+并不是完全没有可能，人拥有一个相当大数量的“反射性感觉”，如半规管（译注：semicircular canals 在内耳中）在控制平衡方面的作用已经得到适当的描述<sup>[41]</sup>，这种作用是身体对某些在较低层次上激发一个特定反应的特定刺激的敏感性，但这些刺激没有充分有规律地与特的其他刺激的相随出现，从而无法给予它们以明确的意识的质。在所有这些情况下，有可能，通过有意地把那种特征性的跟随脉冲附着到这些脉冲，而把这些脉冲提升到一种意识的层次，而在自然环境下这些脉冲没有机会获得这些特征性跟随脉冲。
+<br><br>
+[41] E. Cyon，E. G. Boring引用，1942年，第544页。
+</details>
+<br><br>
