@@ -129,3 +129,127 @@
 [7] 目前可以查阅由德国人W. Metzger于1940年和V. von Weizsaecker于1941年撰写的作品。
 </details>
 <br><br>
+
+## 2. Older Theories Comprised as Special Cases
+
+<details>
+<summary></summary>
+旧的理论是特例
+</details>
+<br><br>
+
+7.10. There is no need here to mention again the various instances where our approach eliminates what now appear to be false questions. We can at once turn to the several instances where our theory embraces as special cases theories which in the past have been advanced in order to explain particular phenomena. Some of these instances have been noticed earlier and now need be mentioned only briefly.
+<br>
+
+<details>
+<summary></summary>
+这里，不需要再提及各种各样被我们的方法淘汰了的、现在看来是假的问题的例子。我们能够马上转向几种情况，在那里，我们的理论涵盖了一些理论，使之成为我们理论的特例，这些理论在过去是为了解释特定现象而提出的。这些例子中的有些已经在前面提过，现在稍作提及即可。
+</details>
+<br><br>
+
+7.11. The first instance of this kind which has been discussed earlier (3.40–3.45) is Berkeley's theory of spatial vision and the more general theories of space perception which have developed from it. The account of the determination of the spatial order of perception by the co-ordination between the various sense modalities and the kinesthetic sensations is of course merely one particular instance of the theory of the determination of sensory qualities developed here.
+<br>
+
+<details>
+<summary></summary>
+第一个此类例子，早前提到的（见3.40~3.45），就是贝克莱的空间视觉理论，以及在此基础上发展起来的更加一般的空间感知理论。用不同的感觉模块和运动知觉的感受的协调，来解释感知到的空间秩序，当然这只是我们这里的所发展的感觉质决定理论的一个特例。
+</details>
+<br><br>
+
+7.12. Another similar instance of an anticipation in a particular field which we have already mentioned is the James-Lange theory, of emotions. As has been shown before (4.70–4.72), this theory, carefully restated, might be regarded as a special case of our theory.
+<br>
+
+<details>
+<summary></summary>
+另一个相似的例子，是在特定领域——情感——中的预感，我们提到过，那就是詹姆斯-兰格理论。前面已经讨论过（见4.70~4.72），这个理论如果仔细重述的话，可以认为是我们的理论的一个特例。
+</details>
+<br><br>
+
+7.13. In the case at least of von Helmholtz the emphasis on the effect of experience in determining sensory qualities goes far beyond ascribing to experience the creation of their spatial order, and it probably is due mainly to his influence that it is to-day widely recognized that 'the manner in which we see things of the external world is sometimes affected by experience to an overwhelming extent' and that 'it is often difficult to decide which of our visual experiences are determined immediately by sensation and which, on the contrary, are determined by experience and practice.'<sup>[8]</sup> His conception of the 'unconscious inference'<sup>[9]</sup> by which stimuli which do not lead to conscious experience are yet utilized in the perception of a complex position, comes very close to the theory developed here. Yet von Helmholtz, like all later writers following on these lines, instead of drawing the conclusion that the factors to which he attributed 'overwhelming importance' in determining the sensory qualities might be the sole factors which determine them, in fact insisted that nothing could be recognized as sensation which is demonstrably due to experience<sup>[10]</sup>, thus giving, in fact, support to the conception of a pure core of sensation.
+<br>
+
+[8] I cannot now trace the source of this quotation, but similar statements can be found in many passages of Helmholtz, e.g, 1866 (1925) Ill. p. 12. W. Wundt's theory of 'assimilation,' which ought also to be mentioned in this connexion, is essentially a development of these ideas.
+<br>
+
+[9] H. von Helmholtz 1866 (1925) Ill, p. 4, where '*unbewusster Schluss*' is, however, inadequately translated as 'unconscious conclusions', The correct translation 'unconscious inference' is suggested by E. G. Boring.
+<br>
+
+[10] H. von Helmholtz 1866 (1925) III, p. 13.
+<br>
+
+<details>
+<summary></summary>
+至少在von Helmholtz这个例子中，对经验在决定感觉质中的效果的强调，远远超过了在感觉质的空间秩序创造中赋予的经验的地位，这可能主要是因为他的重要影响，直到今天人们还是广泛认为“我们看待外部世界事物的方式，有时受到经验的压倒性的影响”，以及“常常很难决定哪些视觉经验是直接由感觉决定，而哪些相反是由经验或者实践来决定的”<sup>[8]</sup>。他的“无意识推断”<sup>[9]</sup> 的概念认为，没有导致意识经验的刺激，通过无意识推断，仍可以用于复杂位置的知觉，这个理论跟这里的理论非常接近。然而von Helmholtz，就像所有后来沿着这条路线的作者一样，不是得出这样的结论：在感觉质的决定方面，被他赋予了“压倒一切重要性”的因素（译注：即上文说的经验），可能也是决定感觉质的唯一因素，事实上，他坚持没有任何可证明为来自经验的感觉<sup>[10]</sup>，因而在实际上给予了感觉的纯核（pure core）概念以支持。
+<br><br>
+[8] 目前我不能追索该引注的来源，但相似论述能在Helmholtz的许多段落中找到，如1866年（1925年）第三部分的第12页。W. Wundt的“同化”理论，在这种背景下也应当被提及，其本质是这些思想的一种发展。
+<br><br>
+[9] H. von Helmholtz 1866年（1925年）第三部分的第4页。然而，‘unbewusster Schluss’被不适当地翻译为“无意识的结论”，正确的翻译‘无意识推理’被E. C. Boring所建议。
+<br><br>
+[10] H. von Helmholtz 1866年（1925年）第三部分的第13页。
+</details>
+<br><br>
+
+7.14. The same applies to the group of theories which have furthest developed this line of thought, the *Reproduktionspsychologie* of B. Erdmann, R. Dodge, H. Henning and F. Schumann, which, with its stress on the 'residua' which determine sensory qualities, came very close to the position taken here, yet never ceased to distinguish between a 'stimulus component' and a 'residual component', the former of which still corresponds to the 'pure core' of sensation.<sup>[11]</sup>
+<br>
+
+[11] B. Erdmann, 1886, 1907 and especially 1920, pp. 7, 16, 18, 63–64, 74–75, and 127; R. Dodge, 1931, p. 126; H. Henning, 1917, p.198, 1924, pp. 303–304; F Schumann, 1908, Il, p. 19, 1922, pp.207, 216. It may be worth mentioning that the fullest exposition of this view, Erdmann's *Reproduktionspsychologie*, appeared in the same year, 1920, when the first draft of the present theory was completed.
+<br>
+
+<details>
+<summary></summary>
+同样的情形发生在沿着这条思路发展起来的关于思维的一组理论上，Erdmann、Dodge、Henning和Schumann等人的表征心理学（reproduktionspsychologie），这些理论强调“残余（residua）”决定感觉质，这跟我们的立场很接近，但是仍然从来没有停止过在“刺激的成分”“残余的成分”之间的区分，而前者仍然是对应于感觉的“纯核”。[11]
+<br><br>
+[11] B. Erdmann，1886年，1907年，特别是1920的第7页、第16页、第18页、第63页至第64页、第74页至第75页和第127页；R. Dodge，1931年的第126页；H. Henning，1917年的第198页，1924年的第303页至第304 页；F. Schumann，1908年的第二部分的第19页，1922年的第207页至第216页。或许值得提到的是，这个观点的最充分的阐释，Erdmann’s Reproduktions-psychologie，在同年出现，1920年，当时本理论的初稿已经完成。
+</details>
+<br><br>
+
+7.15. The relation which exists between our theory and the views of the gestalt school is of a somewhat different character and has already been discussed (3.70–3.79). As was then pointed out, the present approach may be regarded as an attempt to raise, with regard to all kinds of sensory experiences, the question which the gestalt school raised in connexion with the perception of configurations. And it seems to us, that in some respects at least, our theory may be regarded as a consistent development of the approach of the gestalt school.<sup>[12]</sup>
+<br>
+
+[12] This applies particularly to the formulation of the basic problems by K. Koffka, 1935.
+<br>
+
+<details>
+<summary></summary>
+我们的理论同格式塔学派的观点之间的关系，有稍微不同的特点，也已经讨论过（见3.70~3.79）。如已经指出的，目前的方法或许可以看成是对所有种类的感觉经验方面，尝试提问与探究，格式塔学派在探究完形（configuration）知觉时也提到相同的问题。在我们看来，至少在某些方面，我们的理论可以看成是对格式塔学派的方法的坚持和发展。<sup>[12]</sup>
+<br><br>
+[12] 这特别适用于由K.Koffka（1935年）作出的基本同题的表述。
+</details>
+<br><br>
+
+7.16. Another instance of a connexion between our theory and a familiar older view has not yet been explicitly mentioned: the obvious relations which exist between it and the basic ideas of the old association psychology. Our view agrees, of course, with associationism in the endeavour to trace all mental processes to connexions established by experience between certain elements. It differs from it by regarding the elements between which such connexions are established as not themselves mental in character but as material events which only through those connexions are arranged in a new order in which they obtain the specific significance characteristic of mental events (5.52).
+<br>
+
+<details>
+<summary></summary>
+本理论与一种熟知的较早观点的联系的另一个例子，还没有明确提出过：本理论和老的联合心理学（association psychology）的基本思想之间存在的明显关系。我们当然认同联合主义者在将所有心理过程追溯到经验在某些元素之间所建立起来的联结方面的努力。但与之不同的是，我们认为在其间建立联系的元素本身在性质上不是心理的，而是物质性的事件，这些物质性事件，仅仅通过那些联结，被安排在一个新秩序中，并在此秩序中获得了特定的、具有心理事件特征的意义。（见 5.52）
+</details>
+<br><br>
+
+7.17. This is a step which James Mill very nearly made when he briefly suggested that similarity ('resemblance') might be dispensed with as a 'principle of association' and be reduced to a 'particular case' of the 'law of frequency' of co-occurrence.<sup>[13]</sup> This promising beginning was however, cut short by the somewhat uncomprehending comment added to this passage by his son, who described the brief hint as 'perhaps the least successful attempt at simplification and generalization of the laws of mental phenomena, to be found in the work.' The only further development of this idea is to be found in the writings of the last of the old association psychologists, G. H. Lewes, which never seem to have received the attention which they deserve.<sup>[14]</sup>
+<br>
+
+[13] J. Mill, 1829 (1869), 1, p. in.
+<br>
+
+[14] G. H. Lewes, 1879.
+<br>
+
+<details>
+<summary></summary>
+这是James Mill几乎快要迈出的一步，他简略地建议，类似（“类同之处”）可以用“联合的原理（principle of association）”来处理，可以还原为同时发生的“概率法则”（law of frequency）的一个“特例”。<sup>[13]</sup> 然而，这个很有希望的开始，被他的儿子附在该段落后面、有点费解的评论所打断，他的儿子把这种简要建议描述为“或许是在该著作中发现的、在心理现象法则的简化和一般化方面，成功可能性最小的尝试”。对这个想法唯一的进一步发展可以在最后一位老联合心理学家G. H. Lewes 的著作中找到，而这些著作从未受到应有的注意。<sup>[14]</sup>
+<br><br>
+[13] J. Mill，1829年（1869年）第一部分的第3页。
+<br><br>
+[14] G. H. Lewes，1879年。
+</details>
+<br><br>
+
+7.18. Finally, we may perhaps once more mention that within the framework of this theory the conception of events which are mental but not conscious receives, for the first time so far as we are aware, a clear meaning. In consequence it provides a systematic place for whatever of the various theories of the unconscious will prove permanent additions to knowledge.
+<br>
+
+<details>
+<summary></summary>
+最后，我们或许要再一次提到，在这个理论框架内，那些是心理的而非有意识事件的概念，就我们所知，首次获得了一个明确的意义。结果，它为那些各种的无意识理论所证明为一些永久性知识贡献的任何东西，提供了一个系统性的地位。
+</details>
+<br><br>
