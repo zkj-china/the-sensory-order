@@ -692,3 +692,71 @@
 [41] E. Cyon，E. G. Boring引用，1942年，第544页。
 </details>
 <br><br>
+
+## 4. Possibilities of Experimental Refutation
+
+<details>
+<summary></summary>
+实验反驳的可能性
+</details>
+<br><br>
+
+7.52. It will assist further to define the content of our main thesis if we state briefly the main alternative theories whose confirmation would at the same time disprove the theory here developed.
+<br>
+
+<details>
+<summary></summary>
+如果我们概述的某些主要的可替代的理论的证实，将会证伪我们这里发展的理论，这将进一步有助于明确我们主要论点的内容。
+</details>
+<br><br>
+
+7.53. Disregarding all those theories which, like parallelism, assume the existence of some mind-substance and which are unverifiable almost by definition, the first of the alternative theories which might be mentioned is that of a cell-memory or of the 'storage' of impressions in the individual cell, such as underlies R. Semon's conception of the 'engram'.<sup>[42]</sup> This conception implies of course, the assumption that whatever it is that is thus stored possesses by itself the different attributes by which different sensory qualities are distinguished. Although it is difficult to see how this assumption could ever be experimentally verified, its confirmation would, of course, refute our theory and in fact eliminate the problem which the latter is intended to solve.
+<br>
+
+[42] R. Semon, 1909, 1912.
+<br>
+
+<details>
+<summary></summary>
+所有那些理论，比如平行主义，假设了某种大脑物质的存在，从而几乎在定义上就是不可以验证的，对这些理论我们将不加理会。我们在这里可能要提到的第一种替代的理论，是关于“细胞-记忆”（cell-memory），或者关于单个细胞中印象“存储”的理论，就像支持Semon的“记忆痕迹”概念的理论。<sup>[42]</sup> 这种概念当然暗含了一种假设，即：无论那些因此而被储存的是什么，它自身都拥有不同的属性，通过这些属性，不同的感觉质被区分了。虽然很难知道这个假设究竟怎样才能被验证，但如果它被证实，当然会对我们的理论构成反驳，并在实际上，排除了我们的理论想要解决的问题。
+<br><br>
+[42] R. Semon，1909年和1912年。
+</details>
+<br><br>
+
+7.54. A more direct refutation of our theory would be obtained by the discovery of such differences in the physical properties transmitted by the different nerve fibres that these could be said to correspond to the differences in the sensory qualities produced by those impulses—that is, if the theory of the specific energy of nerves in what we have called its illegitimate interpretation (1.33) should prove to be correct. It was by suggesting the search for such physiological differences between the individual impulses that the theoretical views widely held in the past have posed a problem to physiological research to which, if our view is correct, no answer can be found.
+<br>
+
+<details>
+<summary></summary>
+对我们的理论的一个更加直接的反驳，就是要发现不同神经纤维中所传递的脉冲的物理属性存在的一些差异，可以说是对应于这些脉冲所产生的感觉的质的差异——也就是说，如果我们所称的、神经的特殊能量理论的不当阐释（见1.33）被证明为正确的话。正是通过建议寻找单个脉冲之间的这样一些生理差异，这种过去广泛持有的理论观点，提出了一个生理学方面的研究问题。但如果我们的观点是正确的，这个问题是没有答案的。
+</details>
+<br><br>
+
+7.55. A special modern form of that theory is the resonance theory developed (for efferent nervous impulses) by P. Weiss<sup>[43]</sup> which suggests that it is not the fact of a transmission of impulses through special pathways but rather the character of the impulses in some fibres which determines that similar impulses are being set up in other distant fibres. This view, if proved correct for afferent impulses, would also disprove most of the present theory. The same would be true if the views of some modern gestaltists were confirmed, who seem to suggest that it is not the topological position of the group of impulses in the whole structure of connexions but the spatial configuration<sup>[44]</sup> of these impulses, irrespective of the particular fibres in which they occur, which counts.
+<br>
+
+[43] P. Weiss, 1941.
+<br>
+
+[44] W. Köhler and R. Held, 1949.
+<br>
+
+<details>
+<summary></summary>
+那个理论的一个特的现代形式是P.Weiss [43]（为传出神经脉冲）所发展的共鸣理论，该理论表示，并不是脉冲沿着特定路径传播这一事实，而是某些纤维中脉冲的性质，决定了相似的脉冲在其他较远的纤维上被激活。如果这个观点对于传入脉冲是正确的话，也将否定我们大部分的理论。同样，如果那些现代格式塔主义者的观点被证实，即，不管脉冲发生在哪个特定的纤维上，起作用的并不是一个脉冲组在整个联结结构中的拓扑位置，而是这些脉冲构成的空间完形 [44]，那么，这也是对我们理论的一种反驳。
+<br><br>
+[43] P. Weiss，1941年。
+<br><br>
+[44] W. Kohler和R. Held，1949年。
+</details>
+<br><br>
+
+7.56. Finally we might mention as a conceivable alternative theory, although it seems doubtful whether it has ever been carried to its ultimate consequences, the view that sensory discrimination is determined entirely by peripheral motor events. Although we do certainly not wish to minimize the importance of motor responses at all the various levels of the hierarchy of the central nervous system, it is difficult to see how they should ever make those central 'symbolic' or classificatory processes unnecessary with whose functions we were mainly concerned.
+<br>
+
+<details>
+<summary></summary>
+最后，我们还要提到一种可想象的替代理论，尽管它是否贯彻到底还值得怀疑。此观点是说，感觉的区分完全由外周运动事件所决定。尽管我们肯定不想贬低运动反应在中枢神经系统的等级结构中所有不同层次上的重要性，但是，很难明白它们究竟怎样使得那些中枢的“象征（symbolic）”或者分类的过程，变得不必要的，而这些分类过程的功能恰恰是我们主要关心的。
+</details>
+<br><br>
