@@ -91,7 +91,7 @@
 
 <details>
 <summary></summary>
-因此，约翰·洛克著名的经验主义的基本原则——只有之前感知过的，现在才能被认知（*nihil est in intellectu quod non antea fuerit in senus*）——就是不正确的，如果它的本意是指代有意识的感官经验的话。并且，这一原则也没有证明，所有我们知道的（*quod est in intellectu*）必须服从于感官经验证实或证伪的结论。从我们对感觉质的秩序形成的解释本身，可以看出，存在某些一般性的、所有的感官经验必须服从的原理（比如两种不同的颜色不能放在相同位置）——这样一些经验的不同部分之间的关系必须一直是真实的。
+因此，约翰·洛克著名的经验主义的基本原则——只有之前感知过的，现在才能被认知（nihil est in intellectu quod non antea fuerit in senus）——就是不正确的，如果它的本意是指代有意识的感官经验的话。并且，这一原则也没有证明，所有我们知道的（quod est in intellectu）必须服从于感官经验证实或证伪的结论。从我们对感觉质的秩序形成的解释本身，可以看出，存在某些一般性的、所有的感官经验必须服从的原理（比如两种不同的颜色不能放在相同位置）——这样一些经验的不同部分之间的关系必须一直是真实的。
 </details>
 <br><br>
 
@@ -101,5 +101,42 @@
 <details>
 <summary></summary>
 因此，至少在我们任一时刻所知晓的关于外部世界的知识，有某一部分不是从感官经验学习来的，而是隐含在我们能够获得这样的经验的一些方式中，它取决于由前感觉的连接建立的分类装置的秩序。我们当作外界事件质的属性而有意识地体验的东西，是由这些关系决定的。这些关系，虽然我们不能有意识地感知到，但是，它们影响我们对这些经验所作的一切反应，在这种意义上，这些关系隐含在这些质的区别中。
+</details>
+<br><br>
+
+8.11. All that we can perceive is thus determined by the order of sensory qualities which provides the 'categories' in terms of which sense experience can alone take place. Conscious experience, in particular, always refers to events defined in terms of relations to other events which do not occur in that particular experience.<sup>[1]</sup>
+<br>
+
+[1] K. Lorenz, 1943, p. 352.
+<br>
+
+<details>
+<summary></summary>
+因此，我们所有能感知的都是由感觉质的秩序决定的，而感觉质的秩序提供了感官经验得以能够单独发生的“类别（categories）”。特别地，意识到的经验，总是指这样一些事件，这些事件是按照它们与不发生在那种特定经验（译注：意识到的经验）中的其他事件的关系来界定的<sup>[1]</sup>。
+<br><br>
+[1] K. Lorenz，1943年，第352页。
+</details>
+<br><br>
+
+8.12. We thus possess 'knowledge' about the phenomenal world which, because it is in this manner implicit in all sensory experience, must be true of all that we can experience through our senses. This does not mean, however, that this knowledge must also be true of the physical world, that is, of the order of the stimuli which cause our sensations. While the conditions which make sense perception possible—the apparatus of classification which treats them as similar or different—must affect all sense perception, it does not for this reason also govern the order of the events in the physical world.
+<br>
+
+<details>
+<summary></summary>
+于是，我们获得了关于现象世界的“知识”，由于知识是以这种隐含的方式存在于所有的感知经验中，所以知识必须符合于我们通过感官所能够体验的一切。然而，这并不意味着这种知识必须符合于物理世界，也就是说，不必符合引起我们感觉的那些刺激的秩序。尽管，那些让感知成为可能的条件——将那些感知区分为相似或相异的分类器官——必然影响所有的感知，这个分类器官不会由于这个原因，也支配物理世界中事件的秩序。
+</details>
+<br><br>
+
+8.13. It requires a deliberate effort to divest oneself of the habitual assumption that all we have learned from experience must be true of the external (physical) world.<sup>[2]</sup> But since all we can ever learn from experience are generalizations about certain kinds of events, and since no number of particular instances can ever prove such a generalization, knowledge based entirely on experience may yet be entirely false. If the significance which a certain group of stimuli has acquired for us is based entirely on the fact that in the past they have regularly occurred in combination with certain other stimuli, this may or may not be an adequate basis for a classification which will enable us to make true predictions. We have earlier (5.20–5.24) given a number of reasons why we must expect that the classifications of events in the external world which our senses perform will not strictly correspond to a classification of these events based solely on the similarity or the differences of their behaviour towards each other.
+<br>
+
+[2] H. von Helmholtz, 1910 (1925), Ill, p. 14: 'Here we still have to explain how experience counteracts experience, and how illusions can be produced by factors derived from experiences, when it might seem *as if experience could not teach anything except what was true*. In this matter we must remember, as we intimated above, that the sensations are interpreted just as they arise when they are stimulated in the normal way, and when the organ of sense is used normally. (Italics ours.)
+<br>
+
+<details>
+<summary></summary>
+这需要作出一些刻意的努力，以摆脱一种习惯性的假设：我们从经验所习得的一切都必须符合于外部（物理）世界<sup>[2]</sup>。但是，由于我们曾经从经验所学到的一切，都是某些种类事件的一般化（generalization），并且，又由于任何数量的特定事实都不能证明这样的一般化，于是，完全基于经验的知识还是可能全部是虚假的。如果对我们而言某一组刺激所获得的意义，是完全基于过去它们（某一组的刺激）往往有规律地与其他特定的刺激联合发生，则这种情况未必能使我们（在未来）作出合理分类并据此进行准确的预测。之前（见5.20~5.24），我们已经给出了一些原因来说明，为什么我们必须预期到我们的感官对外部世界事件进行的一些分类，将不会严格对应于这些外部世界事件仅仅基于它们相互作用的行为的相似或相异所作的一种分类。
+<br><br>
+[2] H. Von Helmholtz，1910年（1925年），卷III，第14页：“当看上去似乎，经验除了教给我们真实的事情外，不能教会我们任何东西，这里我们仍然必须解释经验怎样抵消经验，以及幻觉可以被来源于经验的一些因素产生。在这一问题中，我们必须记住，正如我们上面暗示的，正当这些感觉以正常的方式受到刺激，以及感官被正常使用时，感觉出现时，那些感觉就被解释了。”
 </details>
 <br><br>
