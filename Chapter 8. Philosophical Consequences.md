@@ -900,3 +900,139 @@
 这一结论或许有另一种表达方式：只有当我们能够表明，一个心理过程，在整个心理事件的秩序中，所占据的位置，与那些物理事件在有机体的物理秩序中占据的位置完全等同，一个心理过程才能等同于（或“还原为”）一个特定物理过程。一个心理过程之所以是一个心理过程，因为它在心理过程的整个秩序中占据了一个特定位置（即因为它影响其他心理过程或被其他心理过程影响的方式），并且，只有在表明一个等价秩序怎样才能够从物理元素建立起来之后，秩序中这一位置才能被物理术语解释。我们只有达到这点，我们才能用存在于物理世界特定部分的秩序的陈述，来代替我们关于心理事件的知识。
 </details>
 <br><br>
+
+## 7. The Division of the Sciences and the 'Freedom of the Will'
+
+<details>
+<summary></summary>
+科学与“自由意志”的分工
+</details>
+<br><br>
+
+8.87. The conclusion to which our theory leads is thus that to us not only mind as a whole but also all individual mental processes must forever remain phenomena of a special kind which although produced by the same principles which we know to operate in the physical world, we shall never be able fully to explain in terms of physical laws. Those whom it pleases may express this by saying that in some ultimate sense mental phenomena are 'nothing but' physical processes; this, however, does not alter the fact that in discussing mental processes we will never be able to dispense with the use of mental terms, and that we shall have permanently to be content with a practical dualism, a dualism based not on any assertion of an objective difference between the two classes of events, but on the demonstrable limitations of the powers of our own mind fully to comprehend the unitary order to which they belong.
+<br>
+
+<details>
+<summary></summary>
+因此，我们理论产生的结论是，对我们来说，不仅是作为一个整体的心智，而且所有单个心理过程，都必须永远保持为一种特种类的现象，尽管它们是由我们所知道的物理世界中运行的相同原理产生的，但我们将永远不能用物理定律完全解释。那些喜欢此结论的人也许会说，就某种最终意义而言，心理现象“只是”物理过程而已。然而，这并不改变这一事实：在讨论心理过程中，我们将永远不能放弃使用心理术语，并且将不得不永远满足于一个实用的二元论，这种二元论不是基于两类事件存在的一个客观差异的任何判断，而是基于我们自己心智的力量在完全理解它们所属的统一秩序上所具有的明显的局限。
+</details>
+<br><br>
+
+8.88. From the fact that we shall never be able to achieve more than an 'explanation of the principle' by which the order of mental events is determined, it also follows that we shall never achieve a complete 'unification' of all sciences in the sense that all phenomena of which it treats can be described in physical terms.<sup>[14]</sup> In the study of human action, in particular, our starting point will always have to be our direct knowledge of the different kinds of mental events, which to us must remain irreducible entities.
+<br>
+
+[14] The term 'physical' must here be understood in the strict sense in which it has been defined in the first chapter and not be confused with the sense in which it is used, e.g., by O. Neurath or R. Carnap when they speak of the 'physical language'. In our sense their 'physical language', since it refers to the phenomena or sensory qualities of the objects, is not 'physical' at all. Their use of this term rather implies a metaphysical belief in the ultimate 'reality' and constancy of the phenomenal world for which there is little justification. Cf., O. Neurath, 1933 and R. Carnap, 1934.
+<br>
+
+<details>
+<summary></summary>
+我们只能取得一个决定心理事件秩序的“原理性解释”，由这一事实也可以得出，我们将永远不会达到所有科学的“统一”，因为这种“统一”的科学要求它处理的所有现象都能够用物理术语来描述<sup>[14]</sup>。特别地，在研究人类行为的过程中，我们的出发点将必须总是我们关于不同种类心理事件的直接知识，这些事件对我们来说必然是不可再还原的实体。
+<br><br>
+[14] “物理的”这一术语，在这里必须就它在第一章已经被定义的严格意义来被理解，不要与一些它被使用的某些意义相混淆，如，不要与O. Neurath 或R. Carnap在提及“物理语言”时所使用的意义相混淆。就我们的意义而言，他们的“物理语言”，由于涉及现象或物体的感觉的质，根本不是“物理的”。反而，他们对这个术语的使用，暗示在最终的“现实”里，有一个形而上学的信念，以及一个现象世界的恒常性，对此，几乎没有正当的理由。参阅O. Neurath，1933年和R. Carnap，1934年。
+</details>
+<br><br>
+
+8.89. The permanent cleavage between our knowledge of the physical world and our knowledge of mental events goes right through what is commonly regarded as the one subject of psychology. Since the theoretical psychology which has been sketched here can never be developed to the point at which it would enable us to substitute for the description of particular mental events descriptions in terms of particular physical events, and since it has therefore nothing to say about particular kinds of mental events, but is confined to describing the *kind* of physical processes by which the various types of mental processes can be produced, any discussion of mental events which is to get beyond such a mere 'explanation of the principle' will have to start from the mental entities which we know from direct experience.
+<br>
+
+<details>
+<summary></summary>
+我们物理世界的知识和心理事件的知识之间持久的分裂，恰好成为普遍认为是心理学的一个特定主题。由于我们这里所概述的理论心理学，绝不可能发展到这一境地——它能使我们用特定物理事件的描述来代替特定心理事件的描述。还有关于一些特定种类的心理事件，因此没有什么可说的，而只能限于描述能够产生各种类型的心理过程的物理过程的种类，因此，任何超越了这样一种仅有的“原理性解释”的、关于心理事件的详尽讨论，将必须从我们直接经验所知的那些心理实体开始。
+</details>
+<br><br>
+
+8.90. This does not mean that we may not be able in a different sense to 'explain' particular mental events: it merely means that the type of explanation at which we aim in the physical sciences is not applicable to mental events. We can still use our direct ('introspective') knowledge of mental events in order to 'understand,' and in some measure even to predict, the results to which mental processes will lead in certain conditions. But this introspective psychology, the part of psychology which lies on the other side of the great cleavage which divides it from the physical sciences, will always have to take our direct knowledge of the human mind for its starting point. It will derive its statements about some mental processes from its knowledge about other mental processes, but it will never be able to bridge the gap between the realm of the mental and the realm of the physical.
+<br>
+
+<details>
+<summary></summary>
+这并不意味着，我们不能在不同的意义上“解释”一些特定的心理事件：它仅仅意味着我们在物理科学中追求的那种类型的解释，并不能用于心理事件。我们仍能用我们关于心理事件的直接的（“内省的”）知识，以便“理解”，甚至能从某种程度上预测，心理过程在特定环境下将导致的一些结果。但是，这种内省心理学，作为心理学的一部分，处于将心理学与物理科学分开的鸿沟的另一边，将不得不总是把我们人类心智的直接知识，作为它的起点。它将从其他心理过程的知识，得出一些心理过程的判断，但是，它绝不能建立起心理领域和物理领域之间的桥梁。
+</details>
+<br><br>
+
+8.91. Such a *verstehende* psychology, which starts from our given knowledge of mental processes, will, however, never be able to explain why we must think thus and not otherwise, why we arrive at particular conclusions. Such an explanation would presuppose a knowledge of the physical conditions under which we would arrive at different conclusions. The assertion that we can explain our own knowledge involves also the belief that we can at any one moment of time both act on some knowledge and possess some additional knowledge about how the former is conditioned and determined. The whole idea of the mind explaining itself is a logical contradiction—nonsense in the literal meaning of the word—and a result of the prejudice that we must be able to deal with mental events in the same manner as we deal with physical events.<sup>[15]</sup>
+<br>
+
+[15] On this and the subject of the next paragraph cf., F. A. Hayek, 1944, pp. 31 *et seq*.
+<br>
+
+<details>
+<summary></summary>
+然而，这样一种始于我们给定的心理过程知识的理解心理学（verstehende psychology），将绝不能解释为什么我们必须这样思考而不是其他方式，以及我们为什么会得到一些特定结论。这样一个解释，预设了我们获得不同结论的一些物理条件的知识。我们声称我们能够解释我们自己的知识，这样的断言也涉及了这样的信念：我们在任一时刻，能够既按照某些知识行事，又掌握这些知识的运用条件和如何决定的额外知识。心智解释其自身的整个思想，是一个逻辑上的矛盾——这个词的字面意思是无意义的，它是我们必须能够用处理物理事件的同样方式来处理心理事件这样一个偏见的结果<sup>[15]</sup>。
+<br><br>
+[15] 这里的以及下一段的主体，参阅F. A. Hayek，1944年，第31页等。
+</details>
+<br><br>
+
+8.92. In particular, it would appear that the whole aim of the discipline known under the name of 'sociology of knowledge' which aims at explaining why people as a result of particular material circumstances hold particular views at particular moments, is fundamentally misconceived. It aims at precisely that kind of specific explanation of mental phenomena from physical facts which we have tried to show to be impossible. All we can hope to do in this field is to aim at an explanation of the principle such as is attempted by the general theory of knowledge or epistemology.
+<br>
+
+<details>
+<summary></summary>
+特别地，看起来，已知名为“知识社会学”这一学科的整个目的——旨在解释为什么人们由于特定物质环境的结果而会在一个特定时刻持有一些特定的观点——从根本上被错误设想了。知识社会学的目的，恰好就是从物理事实出发来提供一个关于心理现象的那种特定解释，这已为我们努力证明是不可能的。在这一领域，我们希望能做到的只是达到原理性解释的目的，比如，知识的一般理论或者认识论所进行的尝试。
+</details>
+<br><br>
+
+8.93. It may be noted in passing that these considerations also have some bearing on the age-old controversy about the 'freedom of the will'. Even though we may know the general principle by which all human action is causally determined by physical processes, this would not mean that to us a particular human action can ever be recognizable as the necessary result of a particular set of physical circumstances. To us human decisions must always appear as the result of the whole of a human personality—that means the whole of a person's mind—which, as we have seen, we cannot reduce to something else.<sup>[16]</sup>
+<br>
+
+[16] It may also be mentioned, although this has little immediate connexion with our main subject, that since the word 'free' has been formed to describe a certain subjective experience and can scarcely be defined except by reference to that experience, it could at most be asserted that the term is meaningless. But this would make any denial of the existence of free will as meaningless as its assertion.
+<br>
+
+<details>
+<summary></summary>
+可能顺便注意到，这些思考同样跟关于“自由意志”的陈年争论有一些关联。即使我们可能知道由一些物理过程决定所有人类行为的一般原理，但这并不意味着，对我们来说，一种特定人类行为，可以总是看作是一个特定的物理环境集合的必然结果。对我们而言，人类的决定必定总是表现为人类一种整体个性——那是指一个人的心智整体——的结果，正如我们所见的，它不能被我们还原为其他东西<sup>[16]</sup>。
+<br><br>
+[16] 也要提及的是，虽然这与我们的主题没有直接的关联，由于“自由”这一单词已经被构造来描述一个特定的主观经验，并且除了参考那种经验，它很少被定义，所以至多可以被断言，这个术语是无意义的。但是这使得对自由意志的存在的任何否定，就像与这种断言一样是无意义的。
+</details>
+<br><br>
+
+8.94. The recognition of the fact that for our understanding of human action familiar mental entities must always remain the last determinants to which we can penetrate, and that we cannot hope to replace them by physical facts, is, of course, of the greatest importance for all the disciplines which aim at an understanding and interpretation of human action. It means, in particular, that the devices developed by the natural sciences for the special purpose of replacing a description of the world in sensory or phenomenal terms by one in physical terms lose their *raison d'être* in the study of intelligible human action. This applies particularly to the endeavour to replace all qualitative statements by quantitative expressions or by descriptions which run exclusively in terms of explicit relations.<sup>[17]</sup>
+<br>
+
+[17] For a fuller discussion of this point see F. A. Hayek, 1942, p. 290 ff.
+<br>
+
+<details>
+<summary></summary>
+为了理解人类行为，我们所熟悉的心理实体必须一直保持为我们能洞察的最终决定因素，并且，我们不能期望用物理事实来代替它们。认识到这一事实，当然对所有致力于认识和解释人类行为的学科都是最重要的。特别地，它意味着，为了用物理术语描述的世界来代替用感觉或现象术语描述的世界这一特殊目的而由自然科学开发的那些设备<sup>[17]</sup>，在研究只能凭智力理解的人类行为中，失去了生存的理由（raison d'être）。
+<br><br>
+[17] 这一观点的更详细的讨论见F. A. Haryek，1942年，第290页。
+</details>
+<br><br>
+
+8.95. The impossibility of any complete 'unification' of all our scientific knowledge into an all comprehensive physical science has hardly less significance, however, for our understanding of the physical world than it has for our study of the consequences of human action. We have seen how in the physical sciences the aim is to build models of the connexions of the events in the external world by breaking up the classes known to us as sensory qualities and by replacing them by classes explicitly defined by the relations of the events to each other; also how, as this model of the physical world becomes more and more perfect, its application to any particular phenomenon in the sensory world becomes more and more uncertain. (8.17–8.26.)
+<br>
+
+<details>
+<summary></summary>
+然而，把我们所有的科学知识完全“统一”进一个全面综合的物理科学的不可能性，对我们理解物理世界的意义，丝毫不少于它对我们研究人类行为的效果的意义。在物理科学中，我们已经看到，如何通过打破我们已知的、作为一些感觉质的分类，并用事件之间相互关系所明确界定的分类来代替之，建立外部世界事件的联接所构成的模型，以及如何随着这个物理世界的模式变得越来越完善，它在任何感觉世界中的特定现象上的应用变得越来越不确定。（见8.17~8.26）
+</details>
+<br><br>
+
+8.96. A definite co-ordination of the model of the physical world thus constructed with the picture of the phenomenal world which our senses give us would require that we should be able to complete the task of the physical sciences by an operation which is the converse of their characteristic procedure (1.21): we should have to be able to show in what manner the different parts of our model of the physical world will be classified by our mind. In other words, a complete explanation of even the external world as we know it would presuppose a complete explanation of the working of our senses and our mind. If the latter is impossible, we shall also be unable to provide a full explanation of the phenomenal world.
+<br>
+
+<details>
+<summary></summary>
+如此构建的物理世界的模型，与我们的感觉给我们的现象世界的图景，两者之间的明确协调，需要我们能够通过一种与它们的特有程序（见1.21）相反的操作，来完成物理科学的任务：我们应该能够展示，我们的大脑以何种方式，对我们关于物理世界的模型的不同部分，进行分类。换言之，即使对我们所知的外部世界作全面的解释，就预设了对我们的感觉和心智工作的全面解释。如果后者是不可能的，我们将也不能提供一个关于现象世界的完全解释。
+</details>
+<br><br>
+
+8.97. Such a completion of the task of science, which would place us in a position to explain in detail the manner in which our sensory picture of the external world represents relations existing between the parts of this world, would mean that this reproduction of the world would have to include a reproduction of that reproduction (or a model of the model-object relation) which would have to include a reproduction of that reproduction of that reproduction, and so on *ad infinitum*. The impossibility of fully explaining any picture which our mind forms of the external world therefore also means that it is impossible ever fully to explain the 'phenomenal' external world. The very conception of such a completion of the task of science is a contradiction in terms. The quest of science is, therefore, by its nature a never-ending task in which every step ahead with necessity creates new problems.
+<br>
+
+<details>
+<summary></summary>
+这一科学任务的完成，要求我们去详细地解释，我们关于外部世界感觉的图景，以何种方式表征存在于这个世界各部分间的关系。这一科学任务的完成将意味着，对于世界的这种再现（reproduction），不得不包括那个再现的一个再现（或一个关于模型-对象关系的模型），而那个再现又必然包括那个再现的那个再现的一个再现，等等，无穷无尽（ad infinitum）。因此，完全解释我们心灵形成的外部世界的任一图景，都是不可能的，这种不可能性也意味着，永远不能完全解释“现象的”外部世界。正是这样一个科学任务的完成的概念，在术语上是一种矛盾。因此，对于科学的追求本质上是一项永无止境的工作，在这一工作中，每向前一步都必然产生新的问题。
+</details>
+<br><br>
+
+8.98. Our conclusion, therefore, must be that to us mind must remain forever a realm of its own which we can know only through directly experiencing it, but which we shall never be able fully to explain or to 'reduce' to something else. Even though we may know that mental events of the kind which we experience can be produced by the same forces which operate in the rest of nature, we shall never be able to say which are the particular physical events which 'correspond' to a particular mental event.
+<br>
+
+<details>
+<summary></summary>
+因此，我们的结论势必为，对于我们来说，心智必须永远保留一个它自己的领域，我们只能通过直接经验来认识这一领域，但是，我们永远无法完全解释这一领域，也无法把这一领域“还原”为其他某些东西。即使我们可能知道，我们所经历的某类心理事件，能够由在自然界其他部分也起作用的相同力量所产生，但是，我们将永远不能够说，哪些是“对应”于一个特定的心理事件的特定物理事件。
+</details>
+<br><br>
