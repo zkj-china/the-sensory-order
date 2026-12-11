@@ -595,3 +595,102 @@
 因此，所产生的特定结果，被认为是一个特定元索簇中某些元素同时发生的效果，如果我们知道它们（译注：那些元素）的出现，那么，这种元素簇能够让我们预测到结果。一旦我们已经形成了这样一个模式，我们就可以说，观察的结果取决于在实际情形中不同元素中的哪一个，以及如果这些元素中任何一个元素发生变化，观察的结果将如何被修饰；这就是解释让我们能够做到的事情。
 </details>
 <br><br>
+
+## 5. Explanation of the Principle
+
+<details>
+<summary></summary>
+原理性解释
+</details>
+<br><br>
+
+8.57. It follows from what has been said so far about explanation that it will always refer to classes of events, and that it will account only for those properties which are common to the elements of the class. Explanation is always generic in the sense that it always refers to features which are common to all phenomena of a certain kind, and it can never explain everything to be observed on a particular set of events.
+<br>
+
+<details>
+<summary></summary>
+由到目前为止关于解释所说的一切，可以得知，解释将总是指事件的一些类，它将只能解释某类元素所共有的那些属性。解释总是关于类的，这是说，它总是涉及某一种类的所有现象所共有的特征，并且它永远不能解释一个特定事件集合中观察到的每一件事情。
+</details>
+<br><br>
+
+8.58. But although all explanation must refer to the common features of a class of phenomena, there are evidently different degrees to which an explanation can be general, or to which it may approach to a full explanation of a particular set of events. The model may reproduce only the few common features of a great variety of phenomena, or it may reproduce a much larger number of features common to a smaller number of instances. In general, it will be true that the simpler the model, the wider will be the range of particular phenomena of which it reproduces one aspect, and the more complex the model, the more will its range of application be restricted.<sup>[11]</sup> In this respect the relation of the model to the object is similar to that between the connotation and the denotation (or the 'intension' and the 'extension') of a concept.
+<br>
+
+[11] Gf., M. Petrovitch, 1921, *passim*.
+<br>
+
+<details>
+<summary></summary>
+但是，尽管所有的解释都必须涉及一类现象的共同特征，显然，一个解释可能有着不同程度的一般性，或者说有不同程度的详细程度：从一般性解释到对一个事件的特定集合完全解释。某个模型可以再现（reproduce）许多种现象的仅仅几个共有特征，或者可以再现（reproduce）少量几个例子大量的共有特征。一般来说，模型越简单，它所再现的一个方面所涉及的现象范围就越广，模型越复杂，模型所适用的范围越受限制<sup>[11]</sup>。在这方面，模型与对象之间的关系，类似于一个概念的内涵与外延之间的关系（译注：内涵越多，外延越小）。
+<br><br>
+[11] 参阅M. Petrovitch，1921年，各处。
+</details>
+<br><br>
+
+8.59. Most explanations (or theories) with which we are familiar are intended to show a common principle which operates in a large number of particular instances which in other respects may differ widely from each other. We have referred already earlier (2.18–2.19) to such explanations as 'explanations of the principle'.<sup>[12]</sup> The difference between such explanations of the principle and more detailed explanations is, of course, merely one of the degree of their generality, and strictly speaking no explanation can be more than an explanation of the principle. It will be convenient, however, to reserve the name 'explanation of the principle' for explanations of a high degree of generality, and to contrast them with explanations of the detail.
+<br>
+
+[12] See also F. A.Hayek, 1942, p. 290.
+<br>
+
+<details>
+<summary></summary>
+我们所熟知的大多数解释（或理论），都旨在揭示一个共同的原理，该原理可应用于大量特定情形，而这些情形在其他方面相互间可能极不相同。之前（见2.18～2.19）我们已经把这样一些解释作为“原理性的解释” [12]。当然，这种“原理性的解释”与更仔细的解释仅仅是它们一般性程度有所不同，严格地讲，所有的解释都是一般性解释。然而，保留“原理性解释”作较高程度的一般性的解释的名称，并与细节性解释相对照，这样更方便一些。
+<br><br>
+[12] 同样查阅于F. A. Hayek，1942年，第290页。
+</details>
+<br><br>
+
+8.60. The usual kind of explanation which we give, e.g., of the functioning of a clockwork, will in our sense be merely an explanation of the principle. It will merely show how the kind of phenomena which we call clockworks are produced: the manner in which a pair of hands can be made to revolve at constant speeds, etc. In the same 'general' way most of us are familiar with the principles on which a steam engine, an atomic bomb, or certain kinds of simple organisms function, without therefore necessarily being able to give a sufficiently detailed explanation of any one of these objects so that we should be able to construct it or precisely to predict its behaviour. Even where we are able to construct one of these objects, say a clockwork, the knowledge of the principle involved will not be sufficient to predict more than certain general aspects of its operation. We should never be able, for instance, before we have built it, to predict precisely how fast it will move or precisely where its hands will be at a particular moment of time.
+<br>
+
+<details>
+<summary></summary>
+我们通常给出的解释，如，时钟机构运作的解释，就我们的意义而言，仅仅是原理性的解释。它仅仅展示了被我们称作时钟机构的那种现象怎样被产生：使得一对指针能够以固定速度旋转的方式，等等。在同样“一般的”方式下，我们多数人都熟悉蒸汽机、原子弹、或者特定种类的简单有机体功能原理，因而，没有必要能够对这些对象中的任何一个，给予充分的详尽解释，以便我们能够构造它，或者准确预测它的行为。即使我们能够建造其中一个物品的时候，比如时钟机构，涉及的原理性的知识，将只能预测时钟运转的某些一般方面。比如，在我们建造它之前，我们永远无法精确地预测它将运转得多么快或在某一特定时刻它的指针将在哪个位置。
+</details>
+<br><br>
+
+8.61. If in general we are not more aware of this distinction between explanations merely of the principle and more detailed explanations, this is because usually there will be no great difficulty about elaborating any explanation of the principle so as to make it approximate to almost any desired degree to the circumstances of a particular situation. By increasing the complexity of the model we can usually obtain a close reproduction of any particular feature in which we are interested.
+<br>
+
+<details>
+<summary></summary>
+假如我们一般不太注意仅仅是原理性的解释和更细节性解释之间的区别，这是因为通常没有很大的困难，去阐释任一原理性解释，以便使得解释几乎能以任一程度接近特定情形下的环境。通过增加模型的复杂程度，我们通常能够准确再现任一我们所感兴趣的特定特征。
+</details>
+<br><br>
+
+8.62. The distinction between the explanation of the principle on which a wide class of phenomena operate and the more detailed explanation of particular phenomena is reflected in the familiar distinction between the 'theoretical' and the more 'applied' parts of the different sciences. 'Theoretical physics', 'theoretical chemistry' or 'theoretical biology' are concerned with the explanation of the principles common to all phenomena which we call physical, chemical or biological.
+<br>
+
+<details>
+<summary></summary>
+适用于一大类现象的原理性解释和适合于特定现象的更细节解释之间的区别，反映在熟悉的不同学科的“理论的”和“应用的”部分之间的区别。“理论物理学”“理论化学”或者“理论生物学”都涉及我们称作物理的、化学的或生物的所有现象的共有的原理的解释。
+</details>
+<br><br>
+
+8.63. Strictly speaking we should, of course, not be entitled to speak at all of phenomena of a certain kind unless we know some common principles which apply to the explanation of the phenomena of that kind. The various ways in which atoms are combined into molecules, e.g., constitute the common principles of all the phenomena which we call chemical. It is quite possible that an observed phenomenon, supposed to be, say, chemical, such as a change in the colour of a certain substance, may on investigation prove to be an event of a different kind, e.g., an optical event, such as a change in the light falling on the substance.
+<br>
+
+<details>
+<summary></summary>
+严格地讲，除非我们知道某些应用于那类现象的解释的共同原理，否则，我们当然完全无资格谈及特定类的所有现象。比如，原子结合成分子的不同方式，构成了被我们称作化学的所有现象的共有原理。很可能，一个观察到的现象，被假定是化学现象，比如，特定物质在颜色上的改变，经过调查，证明却是属于一个不同种类的事件，比如说，一个光学事件，如照到该物质上的光线的变化。
+</details>
+<br><br>
+
+8.64. While it is true that a theoretical class of phenomena can be definitely established only after we have found a common principle of explanation applying to all its members, that is, a model of high degree of generality reproducing the features they all have in common, we will yet often know of a range of phenomena which seem to be similar in some respect and where we therefore expect to find a common principle of explanation without, however, as yet knowing such a principle. The difference between such *prima facie* or 'empirical' classes of phenomena and the theoretical classes derived from a common principle of explanation, is that the empirical class is limited to phenomena actually observed, while the theoretical class enables us to define the range over which phenomena of the kind in question may vary.
+<br>
+
+<details>
+<summary></summary>
+的确，只有在我们发现了一个应用于所有成员的共有的原理性的解释之后，也就是说，能够发现一个再现一个类的所有成员都共同拥有的特征的、高度一般性的模型之后，现象的一个理论类才能确切地建立起来，然而，即使还不知道这样一个普遍原理，我们将仍然经常知道一些看起来在某些方面相似的一类现象，我们因此期望在它们之间找到一个解释的共同原理。由现象构成的初看时真实的（prima facie）或“经验的”类，与由一个共有的解释原理导出的某些的理论上的类，两者之间的区别是，经验的类局限于实际观察到的现象，而理论上的类能使我们界定某个范围，在这个范围内，所研究那一类现象可以变化。
+</details>
+<br><br>
+
+8.65. The class of events which we call 'mental' has so far on the whole been an empirical class in this sense. What has been attempted here might be described as a sketch of a 'theoretical psychology' in the same sense in which we speak of theoretical physics or theoretical biology. We have attempted an explanation of the principle by which we may account for the peculiarities which are common to all processes which are commonly called mental. The question which arises now is how far in the sphere of mental processes we can hope to develop the explanation of the principle into more detailed explanations, especially into explanations that would enable us to predict the course of particular mental events.
+<br>
+
+<details>
+<summary></summary>
+我们称作“心理的”事件类，到目前为止，在这个意义上（译注：局限于观察到的现象），整体上是经验的类。就我们谈论的理论物理学或理论生物学的意义而言，我们这里所做的尝试可以描述为“理论心理学”梗概。我们已经尝试了一种原理性的解释，通过它，我们可以解释通常称作心理的所有过程共有的特性。现在的问题是，在心理过程领域中，我们能希望把原理性的解释，发展成为更详细的解释，特别是，成为能使我们预测特定心理事件的过程的解释，在这个方向上，我们能走多远。
+</details>
+<br><br>
