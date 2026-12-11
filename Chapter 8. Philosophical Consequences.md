@@ -694,3 +694,209 @@
 我们称作“心理的”事件类，到目前为止，在这个意义上（译注：局限于观察到的现象），整体上是经验的类。就我们谈论的理论物理学或理论生物学的意义而言，我们这里所做的尝试可以描述为“理论心理学”梗概。我们已经尝试了一种原理性的解释，通过它，我们可以解释通常称作心理的所有过程共有的特性。现在的问题是，在心理过程领域中，我们能希望把原理性的解释，发展成为更详细的解释，特别是，成为能使我们预测特定心理事件的过程的解释，在这个方向上，我们能走多远。
 </details>
 <br><br>
+
+## 6. The Limits of Explanation
+
+<details>
+<summary></summary>
+解释的局限
+</details>
+<br><br>
+
+8.66. It is by no means always and necessarily true that the achievement of an explanation of the principle on which the phenomena of a certain class operate enables us to proceed to explanations of the more concrete detail. There are several fields in which practical difficulties prevent us from thus elaborating known explanations of the principle to the point where they would enable us to predict particular events. This is often the case when the phenomena are very complex as in meteorology or biology; in these instances, the number of variables which would have to be taken into account is greater than that which can be ascertained or effectively manipulated by the human mind. While we may, e.g., possess full theoretical knowledge of the mechanism by which waves are formed and propagated on the surface of water, we shall probably never be able to predict the shape and movements of the wave that will form on the ocean at a particular place and moment of time.
+<br>
+
+<details>
+<summary></summary>
+某一类现象所遵循的原理性解释的获得，可以使我们能进一步走向更具体的细节解释，这绝不总是和必然是正确的。有一些领域中，实际的困难妨碍了我们将已知的原理性解释，阐释到能够使我们预测特定事件的程度。当现象非常复杂时，就像在气象学或生物学里，经常就是这样。在这种情况下，不得不考虑的变量数量，远远大于我们人脑能够弄清楚或有效操作的数量。尽管我们可以，比如说，掌握了水面上波浪形成和传递机理的充分理论知识，我们或许将永远不能预测在特定地点和时刻，在海洋中形成的波浪的形状和运动。
+</details>
+<br><br>
+
+8.67. Apart from these practical limits to explanation, which we may hope continuously to push further back, there also exists, however, an absolute limit to what the human brain can ever accomplish by way of explanation—a limit which is determined by the nature of the instrument of explanation itself, and which is particularly relevant to any attempt to explain particular mental processes.
+<br>
+
+<details>
+<summary></summary>
+然而，除了这些对解释的实际限制外（我们希望可以持续地进一步减少这种限制），也存在一个我们人脑通过解释的方式永远不能达到的绝对限制——这一限制是由解释工具自身的性质决定的，并与解释特定心理过程的任何尝试尤其相关。（译注：见 8.69）
+</details>
+<br><br>
+
+8.68. If our account of the process of explanation is correct, it would appear that any apparatus or organism which is to perform such operations must possess certain properties determined by the properties of the events which it is to explain. If explanation involves that kind of joint classification of many elements which we have described as 'model-building', the relation between the explaining agent and the explained object must satisfy such formal relations as must exist between any apparatus of classification and the individual objects which it classifies. (Cf. 5.77–5.91.)
+<br>
+
+<details>
+<summary></summary>
+如果我们对解释过程的说明是正确的，那么，看起来，任何将执行这种操作的装置或有机体，必须具有由待解释事件的属性所决定的某些特征。如果解释涉及那种被我们描述为“模型-构建（model-building）”的许多元素的联合分类，解释主体和解释对象之间的关系必须满足这样一种形式上的关系，就像必须存在于任何分类装置和被分类的一些单个对象之间的关系。（见5.77~5.91）
+</details>
+<br><br>
+
+8.69. The proposition which we shall attempt to establish is that any apparatus of classification must possess a structure of a higher degree of complexity than is possessed by the objects which it classifies, and that, therefore, the capacity of any explaining agent must be limited to objects with a structure possessing a degree of complexity lower than its own. If this is correct, it means that no explaining agent can ever explain objects of its own kind, or of its own degree of complexity, and, therefore, that the human brain can never fully explain its own operations. This statement possesses, probably, a high degree of *prima facie* plausibility. It is, however, of such importance and far-reaching consequences, that we must attempt a stricter proof.
+<br>
+
+<details>
+<summary></summary>
+我们将试图建立的命题是，任何一个分类装置都必须比被它分类的对象，拥有一个复杂程度更高的结构，因此，任何一个解释主体的能力必须是有限的，即限于解释具有比它自身结构复杂程度更低的对象。如果这是对的，它意味着任何解释主体都不能解释属于它自身种类的对象，或者不能解释和它自身复杂程度一样高的对象，因此，人脑永远不能完全解释它自身的运行。这一论述或许含有很高程度的直观（prima facie）上的合理性。然而，它有如此重要和深远的后果，以致我们必须尝试给出更严格的证明。
+</details>
+<br><br>
+
+8.70. We shall attempt such a demonstration at first for the simple processes of classification of individual elements, and later apply the same reasoning to those processes of joint classification which we have called model-building. Our first task must be to make clear what we mean when we speak of the 'degree of complexity' of the objects of classification and of the classifying apparatus. What we require is a measure of this degree of complexity which can be expressed in numerical terms.
+<br>
+
+<details>
+<summary></summary>
+我们将首先为单个元素分类的简单过程，尝试这样一个论证，之后，将同样的推理应用到那些被我们称为模型-构建（model-building）的联合分类过程。我们的首要任务必须是去弄清楚，在我们讲到分类对象和分类装置的“复杂程度”时，我们到底指什么。我们需要的是对这种复杂程度的一个测量，它能用数值形式表示。
+</details>
+<br><br>
+
+8.71. So far as the objects of classification are concerned, it is necessary in the first instance to remember that for our purposes we are not interested in all the properties which a physical object may possess in an objective sense, but only in those 'properties' according to which these objects are to be classified. For our purposes the complete classification of the object is its complete definition, containing all that with which we are concerned in respect to it.
+<br>
+
+<details>
+<summary></summary>
+只要涉及分类对象，首先有必要记住，出于我们的目的，我们不关心一个物理对象在客观意义上可能拥有的所有属性，而只关心这些对象将被分类所依据的那些“属性”。为了我们的目的，某个对象的完全分类，就是它自身的完全定义，这个完全定义包含了我们关心的关于这个对象的所有方面。
+</details>
+<br><br>
+
+8.72. The degree of complexity of the objects of classification may then be measured by the number of different classes under which it is subsumed, or the number of different 'heads' under which it is classified. This number expresses the maximum number of points with regard to which the response of the classifying apparatus to this object may differ from its responses to any one other object which it is also capable of classifying. If the object in question is classified under $n$ heads, it can evidently differ from any one other object that is classified by the same apparatus in $n$ different ways.
+<br>
+
+<details>
+<summary></summary>
+那么，对分类对象的复杂程度的测量可以通过分类对象包含在其中的不同类的数量，或者是分类对象可能被划入其中的不同的“标题（heads）”的数量来进行。这个数量表达了，分类工具对这一分类对象作出的反应，与它对任何一个其他分类对象作出的反应相比两者差异的可能最大值，而这里这一分类对象也可以作为分类主体对任何一个其他分类对象进行分类。如果我们正在讨论的对象被划入n个“标题”之下，该对象能够以n种不同的方式明显不同于被同样的分类装置分类的其他任一对象。
+</details>
+<br><br>
+
+8.73. In order that the classifying apparatus should be able to respond differently to any two objects which are classified differently under any one of these $n$ heads, this apparatus will clearly have to be capable of distinguishing between a number of classes much larger than $n$. If any individual object may or may not belong to any one of the $n$ classes $A$, $B$, $C$,... $N$, and if all individual objects differing from each other in their membership of any one of these classes are to be treated as members of separate classes, then the number of different classes of objects to which the classifying apparatus will have to be able to respond differently will, according to a simple theorem of combinatorial analysis, have to be $2^{n+1}$.
+<br>
+
+<details>
+<summary></summary>
+
+为了使分类装置能够对任意两个在这n个“标题”的任何一个标题之下的归类都不同的对象作出不同反应，显然，这个装置将必须有能力区分多于n类的对象。如果任意单个对象可以或可以不属于A，B，C … N的n类中任意一类，并且，如果一个对象在这些类中的任意一类中的成员隶属关系不同于任何其他单个对象，它将被当作一个单独类的成员（或者说，在这些类中任一类的隶属关系互不相同的所有单个对象将被当作一些单独类的成员），那么，根据简单组合分析定理，对象所构成的不同类的数量，也就是分类工具将必须能够作出不同反应的数量，将会达到 $2^{n+1}$。
+
+</details>
+<br><br>
+
+8.74. The number of different responses (or groups of responses), of which the classifying apparatus is capable, or the number of different classes it is able to form, will thus have to be of a definitely higher order of magnitude than the number of classes to which any individual object of classification can belong. This remains true when many of the individual classes to which a particular object belongs are mutually exclusive or disjunct, so that it can belong only to either $A_1$ or $A_2$  or $A_3$... and to either $B_1$ or $B_2$ or $B_3$... etc. If in such a case the number of variable 'attributes' which distinguish elements of $A_1$ from elements of $A_2$ and of $A_3$, and elements of $B_1$ from those of $B_2$ and $B_3$, etc., is $m$ and each of these $m$ different variable attributes may assume $n$ different 'values', although any one element will belong to at most $m$ different classes, the number of distinct combinations of attributes to which the classifying apparatus will have to respond will still be equal to $n^m$.
+<br>
+
+<details>
+<summary></summary>
+
+于是，分类工具能作出的不同反应（或反应的类）的数量，或者它能形成不同的类的数量，相比任一单个分类对象所属类的数量，必将明显地在一个更高的数量级上。当一个特定对象所属的某些单独类（individual classes）中的许多单独类之间存在相互排斥或分离，以至于它只能属于$A_1$，$A_2$，$A_3$ …中任意一类，以及属于$B_1$，$B_2$，$B_3$ …中任意一类等，此时上述结论仍然是正确的。如果在这样一个情形下，将$A_1$的元素与$A_2$的元素、$A_3$的元素区别开来以及将$B_1$的元素与$B_2$的元素、$B_3$的元素区别开，等等所需要的可变化“属性”的数量是m，并且，这m个不同的可变化属性中每一属性都假定有n个不同“值”，那么，即使任一元素将属于至多m个不同的类，分类装置将必须响应的、属性的不同组合数量将仍然是$n^m$。
+
+</details>
+<br><br>
+
+8.75. In the same way in which we have used the number of different classes to which any one element can be assigned as the measure of the degree of its complexity, we can use the number of different classes to which the classifying apparatus will have to respond differently as the measure of complexity of that apparatus. It is evidently this number which indicates the variety of ways in which any one scheme of classification for a given set of elements may differ from any other scheme of classification for the different schemes of classification which can be applied to the given set of elements. Such a scheme for classifying the different possible schemes of classification would in turn have to possess a degree of complexity as much greater than that of any of the latter as their degree of complexity exceeds the complexity of any one of the elements.
+<br>
+
+<details>
+<summary></summary>
+我们已经使用任一元素能归属的不同类的数量，来测量该元素自身的复杂度。运用同样的方式，我们能用分类工具将必须作出不同响应的、不同类的数量，来衡量该工具的复杂度。显然，正是这个数字指示了，对一套给定元素进行的任一分类方案，与对能够应用于该套元素的不同分类方案进行的任一其他分类方案相比，两者在分类方式上多样性的差异。这样一种对不同的可能分类方案而进行分类的方案，转而，必须要比任何一个可能的分类方案（译注：它的分类对象）拥有高得多的复杂度，正如这些不同的可能分类方案的复杂度，要高于任何一个被分类的元素的复杂度一样。
+</details>
+<br><br>
+
+8.76. What is true of the relationship between the degree of complexity of the different elements to be classified and that of the apparatus which can perform such classification, is, of course equally true of that kind of joint or simultaneous classification which we have called 'model-building'. It differs from the classification of individual elements merely by the fact that the range of possible differences between different constellations of such elements is already of a higher order of magnitude than the range of possible differences between the individual elements, and that in consequence any apparatus capable of building models of all the different possible constellations of such elements must be of an even higher order of complexity.
+<br>
+
+<details>
+<summary></summary>
+显然，被分类的不同元素的复杂度和实施分类的工具的复杂度，两者之间存在的那些关系，同样存在于那种我们称之为“模型-构建”的联合或同时分类。这种联合分类与对单个元素所进行的分类的不同仅仅表现在，这样一些元素所组成的不同元素簇或群之间可能的差异范围，已经是比单个元素之间可能的差异范围，高一个数量级了，因此，任何能够对这样一些元素所形成的所有可能的不同元素簇进行建模的工具，它必须具有甚至更高数量级的复杂度。
+</details>
+<br><br>
+
+8.77. An apparatus capable of building within itself models of different constellations of elements must be more complex, in our sense, than any particular constellation of such elements of which it can form a model, because, in addition to showing how any one of these elements will behave in a particular situation, it must be capable also of representing how any one of these elements would behave in any one of a large number of other situations. The 'new' result of the particular combination of elements which it is capable of predicting is derived from its capacity of predicting the behaviour of each element under varying conditions.
+<br>
+
+<details>
+<summary></summary>
+一个装置能够在其内部建立起不同元素群的一些模型，则该装置在我们所说的意义上必须比这些元素的任意一个特定群（对每个群，装置能形成一个模型）具有更大的复杂性，因为，除了展示这些元素中的任何一个将在特定环境下如何行动，装置必须也能表征其中这些元素中的任何一个，如何在大量的其他环境中行动。装置能够预测的、元素的特定组合的“新”结果，是源于它预测每一元素在变化条件下的行为的能力。
+</details>
+<br><br>
+
+8.78. The significance of these abstract considerations will become clearer if we consider as illustrations some instances in which this or a similar principle applies. The simplest illustration of the kind is probably provided by a machine designed to sort out certain objects according to some variable property. Such a machine will clearly have to be capable of indicating (or of differentially responding to) a greater number of different properties than any one of the objects to be sorted will possess. If, e.g., it is designed to sort out objects according to their length, any one object can possess only one length, while the machine must be capable of a different response to many different lengths.
+<br>
+
+<details>
+<summary></summary>
+如果我们用具有相同或相似原理的一些例子来阐述，那么，上述这些抽象论述的意义将变得更清晰。最简单的这类例子，可能是设计用来根据一些变化的属性挑选出某种物体的机器。这样一个机器很显然将必须能够指示（或差异化地应对）不同特性的数量，要比其中任一被挑选物体的属性数量多得多。例如，如果把机器设计成根据物体的长度来挑选物体，任一物体只能有一个长度，而这台机器则必须能对许多不同长度作出不同的反应。
+</details>
+<br><br>
+
+8.79. An analogous relationship, which makes it impossible to work out on any calculating machine the (finite) number of distinct operations which can be performed with it, exists between that number and the highest result which the machine can show. If that limit were, e.g., 999,999,999, there will already be 500,000,000 additions of two different figures giving 999,999,999 as a result, 499,999,999 pairs of different figures the addition of which gives 999,999,998 as a result, etc. etc., and therefore a very much larger number of different additions of pairs of figures only than the machine can show. To this would have to be added all additions of more than two figures and all the different instances of the other operations which the machine can perform. The number of distinct calculations it can perform therefore will be clearly of a higher order of magnitude than the highest figure it can enumerate.
+<br>
+
+<details>
+<summary></summary>
+计算器中可以显示的数字和最大运算结果之间的类似关系，使得在任一计算器上，不可能显示该机器所允许的不同运算的（有限）数量。如果计算器显示的数字限制是999,999,999，因此，给定999,999,999为结果，两个不同数字相加，就有500,000,000种组合；给定999,999,998为结果，就有499,999,999中组合，等等；因此，数字两两相加所形成的不同的组合数（译注：类似于不同要素的组合的数量），要远超过机器能展示的数字（译注：500,000,000 + 499,999,999 + ... >> 999,999,999）。更进一步，计算器所能进行的不同的计算的数量，还必须加上所有多于两个数字的加法，以及这台机器能执行的其他运算的所有不同例子。机器能够执行不同计算的数量，因此将明显地比它能显示的最大数字还要高一个数量级。
+</details>
+<br><br>
+
+8.80. Applying the same general principle to the human brain as an apparatus of classification it would appear to mean that, even though we may understand its *modus operandi* in general terms, or, in other words, possess an explanation of the principle on which it operates, we shall never, by means of the same brain, be able to arrive at a detailed explanation of its working in particular circumstances, or be able to predict what the results of its operations will be. To achieve this would require a brain of a higher order of complexity, though it might be built on the same general principles. Such a brain might be able to explain what happens in our brain, but it would in turn still be unable fully to explain its own operations, and so on.
+<br>
+
+<details>
+<summary></summary>
+将这同样的一般原理运用于作为分类装置的人脑，那么似乎意味着，即使我们能概括地理解大脑的运作方式（modus operandi），或者换一种说法，具备它所运行的原理的解释，但是，我们将永远无法通过同样的大脑，获得一种它在特定环境中运行的细节性解释，或者预期它运转的结果将是什么。为了达到这点，需要获得一个拥有更高级别复杂性的大脑，即使这一大脑是建立在同样一些一般原理之上。这样一个大脑，或许能解释发生在我们大脑中发生的一切，但是它转而仍然不能完全解释它自己的运行，依此类推。
+</details>
+<br><br>
+
+8.81. The impossibility of explaining the functioning of the human brain in sufficient detail to enable us to substitute a description in physical terms for a description in terms of mental qualities, applies thus only in so far as the human brain is itself to be used as the instrument of classification. It would not only not apply to a brain built on the same principle but possessing a higher order of complexity, but, paradoxical as this may sound, it also does not exclude the logical possibility that the knowledge of the principle on which the brain operates might enable us to build a machine fully reproducing the action of the brain and capable of predicting how the brain will act in different circumstances.
+<br>
+
+<details>
+<summary></summary>
+因此，只要还是把人脑自身作为分类的工具，就不可能对人类大脑机能作出足够详尽的解释从而使我们能够用物理术语的描述来代替基于心理质的描述。但是，这种不可能性不仅不适用于建立在相同原理、但拥有更高级别的复杂性的大脑上，而且听上去可能自相矛盾，它也没有排除这样一种逻辑上的可能性，即大脑运行原理的知识，也许可以能够使我们制造一个机器，它完全复制大脑的行为，并能够预测大脑在不同环境下如何反应。
+</details>
+<br><br>
+
+8.82. Such a machine, designed by the human mind yet capable of 'explaining' what the mind is incapable of explaining without its help, is not a self-contradictory conception in the sense in which the idea of the mind directly explaining its own operations involves a contradiction. The achievement of constructing such a machine would not differ in principle from that of constructing a calculating machine which enables us to solve problems which have not been solved before, and the results of whose operations we cannot, strictly speaking, predict beyond saying that they will be in accord with the principles built into the machine. In both instances our knowledge merely of the principle on which the machine operates will enable us to bring about results of which, before the machine produces them, we know only that they will satisfy certain conditions.
+<br>
+
+<details>
+<summary></summary>
+有这样一个机器，它是由人脑设计的，却能够“解释”人脑在不借助它的情况下所不能解释的东西，这个机器并不是一个自相矛盾的构想，因为如果大脑直接解释它自身的运行的想法，才构成了矛盾。实现这样一个机器的构建，在原理上和完成一个计算机器构建没有不同，计算机器使我们能解决以前不能解决的问题，并且关于机器运行的结果，严格地说我们只能预测到这些机器将按照安入其中的一些原理运行。在以上两个例子中，我们的仅仅关于机器运转原理的知识，将使我们能够带来某些结果：在机器产生这些结果之前，我们只知道这些结果会在某些条件下出现。
+</details>
+<br><br>
+
+8.83. It might appear at first as if this impossibility of a full explanation of mental processes would apply only to the mind as a whole, and not to particular mental processes, a full explanation of which might still enable us to substitute for the description of a particular mental process a fully equivalent statement about a set of physical events. Such a complete explanation of any particular mental process would, if it were possible, of course be something different from, and something more far-reaching than, the kind of partial explanation which we have called 'explanation of the principle'.
+<br>
+
+<details>
+<summary></summary>
+初看起来，这种对心理过程的完全解释的不可能性，似乎只适用于作为一个整体的心智，而不适用于一些特定的心理过程。一个关于某个特定心理过程的完全的解释，可能仍然能够使我们用一个完全等价的、关于一个物理事件集合的论述，来代替对一个特定心理过程的描述。这样一种关于特定心理过程的完全解释，如果是可能的，必然是某种不同于、且比那种我们称之为“原理性解释”的那种部分的解释影响更加深远的解释。
+</details>
+<br><br>
+
+8.84. In order to provide a full explanation of even one particular mental process, such an explanation would have to run entirely in physical terms, and would have to contain no references to any other mental events which were not also at the same time explained in physical terms. Such a possibility is ruled out, however, by the fact, that the mind as an order is a 'whole' in the strict sense of the term: the distinct character of mental entities and of their mode of operation is determined by their relations to (or their position in the system of) all other mental entities. No one of them can, therefore, be explained without at the same time explaining all the others, or the whole structure of relationships determining their character.
+<br>
+
+<details>
+<summary></summary>
+为了对哪怕只是一个特定心理过程提供一种完全解释，该解释也必须应该是完全用物理术语表述的，并且，其中不能参考任何其他不能用物理术语同时作出解释的心理事件。然而，这是不可能的，因为心灵作为一种秩序，就这一术语严格的意义而言，是一个“整体”——心理实体及其运行模式的独特特征，取决于这些心理实体与其他心理实体的关系（或者心理实体在其他心理实体组成的系统中的位置）。因此，在没有同时解释其他所有心理实体或者决定它们特征的整体关系结构的前提下，它们中任何一个都不能得到解释。
+</details>
+<br><br>
+
+8.85. So long as we cannot explain the mind as a whole, any attempt to explain particular mental processes must therefore contain references to other mental processes and will thus not achieve a full reduction to a description in physical terms. A full translation of the description of any set of events from the mental to the physical language would thus presuppose knowledge of the complete set of 'rules of correspondence'<sup>[13]</sup> by which the two languages are related, or a complete account of the orders prevailing in the two worlds.
+<br>
+
+[13] H. Margenau, 1950, pp. 60, 69, 450.
+<br>
+
+<details>
+<summary></summary>
+只要我们不能把心智作为一个整体来解释，那么，任何解释特定心理过程的尝试，必须包含有对其他心理过程的参照，因而，不能完全还原为物理术语的描述。因此，对任何事件集的描述，从心理语言到物理语言的完整翻译，预设了存在完整的一套“对应规则”<sup>[13]</sup> 的知识，通过这一整套对应规则，两种语言建立了关系，或者两种语言是对两个世界的普遍秩序的完全解释。
+<br><br>
+[13] H. Margenau，1950年，第60页，第69页，第450页。
+</details>
+<br><br>
+
+8.86. This conclusion may be expressed differently by saying that a mental process could be identified with (or 'reduced to') a particular physical process only if we were able to show that it occupies in the whole order of mental events a position which is identical with the position which the physical events occupy in the physical order of the organism. The former is a mental process because it occupies a certain position in the whole order of mental process (i.e., because of the manner in which it can affect, and be affected by, other mental processes), and this position in an order can be explained in physical terms only by showing how an equivalent order can be built up from physical elements. Only if we could achieve this could we substitute for our knowledge of mental events a statement of the order existing in a particular part of the physical world.
+<br>
+
+<details>
+<summary></summary>
+这一结论或许有另一种表达方式：只有当我们能够表明，一个心理过程，在整个心理事件的秩序中，所占据的位置，与那些物理事件在有机体的物理秩序中占据的位置完全等同，一个心理过程才能等同于（或“还原为”）一个特定物理过程。一个心理过程之所以是一个心理过程，因为它在心理过程的整个秩序中占据了一个特定位置（即因为它影响其他心理过程或被其他心理过程影响的方式），并且，只有在表明一个等价秩序怎样才能够从物理元素建立起来之后，秩序中这一位置才能被物理术语解释。我们只有达到这点，我们才能用存在于物理世界特定部分的秩序的陈述，来代替我们关于心理事件的知识。
+</details>
+<br><br>
