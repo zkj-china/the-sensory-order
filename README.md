@@ -103,7 +103,7 @@ By F. A. Hayek
 </details>
 <br><br>
 
-## Notes
+## 说明
 <br>
 
 - 原文中，明显的序号错误和拼写错误已更正；
