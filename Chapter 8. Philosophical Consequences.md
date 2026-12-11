@@ -497,3 +497,101 @@
 在这种特定的意义下，我们将不能连接起物理和心理现象的口，并且，出于一些实用目的，在这其中（译注：在这两者之间的缺口）采纳适合于不同科学的步骤，我们将不得不永远满足于一个二元论的世界观。然而，这又引起了一个更进一步的问题，这一问题必须在这一章剩余的章节更系统地加以考虑。
 </details>
 <br><br>
+
+## 4. The Nature of Explanation
+
+<details>
+<summary></summary>
+解释的本质
+</details>
+<br><br>
+
+8.48. What remains now is to restate briefly what the theory outlined in the preceding pages is meant to explain, and how far it can be expected to account for particular mental processes. This makes it necessary to make more precise than we have yet done what we mean by 'explanation'. This is a peculiarly relevant question since 'explanation' is itself one of the mental processes which the theory intends to explain.
+<br>
+
+<details>
+<summary></summary>
+现在剩下的是简略地重申，前面概述的理论所要解释的内容是什么，以及在解释一些特定心理过程上，该理论能够期望走多远。这使得有必要比我们已做的我们称之为“解释”工作，要解释得更精确一些。这是尤其相关的一个问题，因为“解释”本身是我们的理论要解释的一个心理过程。
+</details>
+<br><br>
+
+8.49. It has been suggested before (5.44–5.48) that explanation consists in the formation in the brain of a 'model' of the complex of events to be explained, a model the parts of which are defined by their position in a more comprehensive structure of relationships which constitutes the semi-permanent framework from which the representations of individual events receive their meaning.
+<br>
+
+<details>
+<summary></summary>
+之前已经提出过（见5.44~5.48），解释是由待解释的事件的联合体（complex）的一个“模型”在大脑中的形成过程所构成，这一模型的各部分是通过这些部分在一个更综合的关系结构中的位置而获得定义，而这一关系结构构成了半永久性的框架，通过这个半永久的框架，单个事件的表征获得了它们的意义。
+</details>
+<br><br>
+
+8.50. This notion of the 'model', which the brain is assumed to be capable of building, has, of course, been often used in this connexion,<sup>[10]</sup> and by itself it does not get us very far. Indeed, if it is conceived, as is usually the case, as a separate model of the particular phenomenon to be explained, it is not at all clear what is meant by it. The analogy with a mechanical model is not directly applicable. A mechanical model derives its significance from the fact that the properties of its individual parts are assumed to be known and in some respects to correspond to the properties of the parts of the phenomenon which it reproduces. It is from this knowledge of the different properties of the parts that we derive our knowledge of how the particular combination of these parts will function.
+<br>
+
+[10] See particularly K. J. W. Craik, 1943, and K. Lorenz, 1943, pp. 343 and 351.
+<br>
+
+<details>
+<summary></summary>
+当然，大脑被假定有能力构建的这样一个“模型”的概念，已经被经常用于这个方面（connexion）<sup>[10]</sup>，并且，通过模型的概念本身，它并不能帮助我们走得很远。确实，如果模型被认为，就像通常认为的那样，是待解释的特定现象的单独模型，那么完全不清楚模型意味着什么？（译注：大脑中每个现象的模型只有放在综合系统中才有意义，不可以单独出来）与一个机械模型相类比，也不是直接适用的。一个机械模型的意义来源于下面的事实：模型的单个部件的属性都被认为是已知的，并且在某些方面对应于机械模型所再生（reproduce）的现象的某些部分的属性。正是从这种关于这些部件的不同属性的知识，我们获得了这些部件的特定组合将如何工作的知识。
+<br><br>
+[10] 具体见K. J. W. Craik，1943年；K. Lorenz，1943年，第343 页和第351页。
+</details>
+<br><br>
+
+8.51. In general, the possibility of forming a model which explains anything presupposes that we have at our disposal distinct elements whose action in different circumstances is known irrespective of the particular model in which we use them. In the case of a mechanical model it is the physical properties of the individual parts which are supposed to be known. In a mathematical 'model' the 'properties' of the parts are defined by functions which show the values they will assume in different circumstances, and which are capable of being combined into various systems of equations which constitute the models.
+<br>
+
+<details>
+<summary></summary>
+一般说来，形成一个可以解释任何事情的模型的可能性，预先假定我们可以支配一些独特的元素，这些元素不管我们将其运用的特定模型是什么，其在不同情形下的行为是已知的。在一个机械模型的例子中，单个部件的一些物理属性假定为已知的。在一个数学“模型”中，部件的“属性”是由一些方程定义的，这些方程将显示这些属性在不同的情形下采取的值，并且，这些方程能够被组合进入组成那些模型的各种方程系统中。
+</details>
+<br><br>
+
+8.52. The weakness of the ordinary use of the concept of the model as an account of the process of explanation consists in the fact that this conception presupposes, but does not explain, the existence of the different mental entities from which such a model could be built. It does not explain in what sense or in which manner the parts of the model correspond to the parts of the original, or what are the properties of the elements from which the model is built.
+<br>
+
+<details>
+<summary></summary>
+在通常意义上使用模型概念，作为解释过程的说明，其弱点在于，该概念并没有解释而只是预设了用以建立模型的、不同心理实体的存在。它没有解释在何种意义上或以何种方式，该模型的一些部分，对应于原始对象的各个部分，或者说没有解释，用以建立模型的元素的属性是什么。
+</details>
+<br><br>
+
+8.53. The concept of a model that is being formed in the brain is helpful only after we have succeeded in accounting for the different properties of the parts from which it is built. Such an account is provided by the explanation of the determination of sensory (and other mental) qualities by their position in the more comprehensive semi-permanent structure of relationships, the 'map' of the world which past experience has created in the brain, which has been described in the preceding pages. It is the position of the impulse in the connected network of fibres which brings it about that its occurrence together with other impulses will produce certain further impulses. The formation of the model appears thus merely a particular case of that process of joint or simultaneous classification of a group of impulses of which each has its determined significance apart from the particular combination or model in which it now occurs.
+<br>
+
+<details>
+<summary></summary>
+只有在我们成功解释了构成模型的各部分不同属性之后，大脑中正在形成中的模型的概念才能有用。这样一个解释已经通过在前面章节描述过的感觉质（或其他心理质）的决定过程的解释而获得：过去经验在大脑中形成一种高度综合全面的半永久关系结构，即世界的“地图”，不同的感觉质（或其他心理质）取决于它们在这个更综合的、半永久的关系结构中的位置。正是某个受激发脉冲在的神经纤维联接网络中的位置，该脉冲和其他的脉冲一起发生时，将产生某些进一步的脉冲。因此，某个模型的形成仅仅表现为一组脉冲的联合分类或同时分类过程的一个特定例子，而这组脉冲中的每一个脉冲，除了发生于其中而形成特定组合或模型以外，还拥有其确定的意义。
+</details>
+<br><br>
+
+8.54. We can schematically represent this process of joint classification which produces a model in the following manner: the different elements, the mental qualities from which the model is built, are classes of impulses which we may call $A$, $B$, $C$, etc., and which are defined as an $a$ (member of $A$) producing $x$ (and perhaps some other impulses) when it occurs in company with $o$, $p$, ... , but producing $v$, $z$, ... when it occurs in company with $r$, $s$, ... etc., etc., and similarly for all members of the classes $B$, $C$, etc. In this definition any given class of impulses may, of course occur both in a 'primary' character, that is as an element of a class to be defined by the impulses which any element of this class will evoke, and in a 'secondary' character as an evoked impulse which determines the class to which some other impulses belong. (3.38, 3.55ff.) Impulses of the class $A$ will appear not only in statements like 'if ($a$, $o$, $p$) then $x$' and 'if ($a$, $r$, $s$) then ($y$, $z$ … )', but also in statements like 'if ($b$, $c$, $g$) then ($a$, $t$)' etc.
+<br>
+
+<details>
+<summary></summary>
+我们能概要地表述按下面方式产生了一个模型的这一联合分类过程：用以建立模型的不同的元素或者一些心理质，是一些脉冲类，我们取名为A，B，C等类，对于这些类的定义是这样进行的：一个脉冲为a（A的成员），当它的发生伴随着o，p，… 时，可以产生x（或许还有一些其他脉冲），但是当a的发生伴随着r，s，… 时，将产生v，z，…。类似地，可以界定在B，C等类的所有成员。当然，在这种定义中，任一给定的脉冲类，可能既以“初始”特征出现，即，作为一个类的一个元素，将由该类的任何一个元素所引发的脉冲来定义，也可能以“次级”特征出现，即，可以作为一个被激发的脉冲，决定一些其他脉冲所属于的类（3.38，3.55）。A类的脉冲将不仅出现在像“如果（a，o，p），那么x”以及“如果（a，r，s），那么（y，z …）”陈述中，而且也出现在像“如果（b，c，q），那么（a，t）”等陈述中。
+</details>
+<br><br>
+
+8.55. Given such a determination of the different significance of impulses of the different classes, it follows that any given combination of such impulses will produce impulses standing for other classes, and these in turn others, and so on, somewhat as in the following schematic representation:
+<br>
+
+<details>
+<summary></summary>
+给定不同类的脉冲的不同意义的这样一种决定方式，可以由此得知，这样一些脉冲的任一给定组合，将产生代表其他一些类的一些脉冲，这些脉冲又转而产生其他的，等等，其过程有些像以下所显示。
+</details>
+<br>
+
+![](images/8.55.png)
+
+<br>
+
+8.56. The particular result produced is thus recognized to be the effect of the simultaneous occurrence of certain elements in a particular constellation which, if we had known of their presence, would have enabled us to predict the result. Once we have formed such a model we are in a position to say on which of the various elements in the actual situation the observed result depends, and how it would be modified if any of these elements were changed; this is what an explanation enables us to do.
+<br>
+
+<details>
+<summary></summary>
+因此，所产生的特定结果，被认为是一个特定元索簇中某些元素同时发生的效果，如果我们知道它们（译注：那些元素）的出现，那么，这种元素簇能够让我们预测到结果。一旦我们已经形成了这样一个模式，我们就可以说，观察的结果取决于在实际情形中不同元素中的哪一个，以及如果这些元素中任何一个元素发生变化，观察的结果将如何被修饰；这就是解释让我们能够做到的事情。
+</details>
+<br><br>
